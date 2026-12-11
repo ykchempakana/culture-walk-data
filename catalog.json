@@ -505,7 +505,7 @@
       "title": "フィンランド スピリット サウナ",
       "start": "2026-10-31",
       "end": "2027-01-24",
-      "url": "https://museums.toyamaken.jp/exhibition/",
+      "url": "https://museums.toyamaken.jp/exhibition/%e3%83%95%e3%82%a3%e3%83%b3%e3%83%a9%e3%83%b3%e3%83%89-%e3%82%b9%e3%83%94%e3%83%aa%e3%83%83%e3%83%88-%e3%82%b5%e3%82%a6%e3%83%8a/",
       "free": false,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -516,7 +516,7 @@
       "title": "デザイン・コレクション展III期 「装い」のポスター",
       "start": "2026-09-25",
       "end": "2026-12-28",
-      "url": "https://museums.toyamaken.jp/exhibition/",
+      "url": "https://museums.toyamaken.jp/exhibition/%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3%e3%83%bb%e3%82%b3%e3%83%ac%e3%82%af%e3%82%b7%e3%83%a7%e3%83%b3%e5%b1%95iii%e6%9c%9f-3/",
       "free": false,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -527,7 +527,7 @@
       "title": "つぐ minä perhonen",
       "start": "2026-10-10",
       "end": "2026-12-22",
-      "url": "https://museums.toyamaken.jp/exhibition/",
+      "url": "https://museums.toyamaken.jp/exhibition/%e3%81%a4%e3%81%90-mina-perhonen/",
       "free": false,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -535,10 +535,10 @@
     {
       "id": "e9",
       "facilityId": "toyamaart",
-      "title": "富山県美術館開館10周年記念 シンシナティ美術館展",
+      "title": "富山県美術館開館10周年記念 シンシナティ美術館展 〜アメリカに渡ったヨーロッパの至宝〜",
       "start": "2027-01-23",
       "end": "2027-04-11",
-      "url": "https://museums.toyamaken.jp/museum/ceam029/",
+      "url": "https://museums.toyamaken.jp/exhibition/%e5%af%8c%e5%b1%b1%e7%9c%8c%e7%be%8e%e8%a1%93%e9%a4%a8%e9%96%8b%e9%a4%a810%e5%91%a8%e5%b9%b4%e8%a8%98%e5%bf%b5%e3%80%80%e3%82%b7%e3%83%b3%e3%82%b7%e3%83%8a%e3%83%86%e3%82%a3%e7%be%8e%e8%a1%93%e9%a4%a8/",
       "free": false,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -546,10 +546,10 @@
     {
       "id": "e10",
       "facilityId": "suiboku",
-      "title": "ちょっとだけわかる日本美術～水墨美術館編～",
+      "title": "ちょっとだけわかる日本美術~水墨美術館編~",
       "start": "2026-11-20",
       "end": "2027-01-17",
-      "url": "https://museums.toyamaken.jp/exhibition/",
+      "url": "https://museums.toyamaken.jp/exhibition/%e3%81%a1%e3%82%87%e3%81%a3%e3%81%a8%e3%81%a0%e3%81%91%e3%82%8f%e3%81%8b%e3%82%8b%e6%97%a5%e6%9c%ac%e7%be%8e%e8%a1%93%ef%bd%9e%e6%b0%b4%e5%a2%a8%e7%be%8e%e8%a1%93%e9%a4%a8%e7%b7%a8%ef%bd%9e/",
       "free": false,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -557,10 +557,10 @@
     {
       "id": "e11",
       "facilityId": "castle",
-      "title": "絵葉書と写真の富山",
+      "title": "企画展「絵葉書と写真の富山」",
       "start": "2026-12-19",
       "end": "2027-04-18",
-      "url": "https://museums.toyamaken.jp/museum/cehm026/",
+      "url": "https://museums.toyamaken.jp/exhibition/%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%8c%e7%b5%b5%e8%91%89%e6%9b%b8%e3%81%a8%e5%86%99%e7%9c%9f%e3%81%ae%e5%af%8c%e5%b1%b1%e3%80%8d/",
       "free": false,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -579,10 +579,10 @@
     {
       "id": "e13",
       "facilityId": "science",
-      "title": "みてみて！身近にくらす鳥たち",
+      "title": "企画展「みてみて!身近にくらす鳥たち」",
       "start": "2026-12-05",
       "end": "2027-02-21",
-      "url": "https://museums.toyamaken.jp/exhibition/",
+      "url": "https://museums.toyamaken.jp/exhibition/%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%8c%e3%81%bf%e3%81%a6%e3%81%bf%e3%81%a6%ef%bc%81%e8%ba%ab%e8%bf%91%e3%81%ab%e3%81%8f%e3%82%89%e3%81%99%e9%b3%a5%e3%81%9f%e3%81%a1%e3%80%8d/",
       "free": false,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -590,10 +590,10 @@
     {
       "id": "e14",
       "facilityId": "shinminato",
-      "title": "放生津八幡宮祭の曳山・築山",
+      "title": "ユネスコ無形文化遺産登録記念特別展「放生津八幡宮祭の曳山・築山」",
       "start": "2026-11-27",
       "end": "2027-02-07",
-      "url": "https://museums.toyamaken.jp/exhibition/",
+      "url": "https://museums.toyamaken.jp/exhibition/%e3%83%a6%e3%83%8d%e3%82%b9%e3%82%b3%e7%84%a1%e5%bd%a2%e6%96%87%e5%8c%96%e9%81%ba%e7%94%a3%e7%99%bb%e9%8c%b2%e8%a8%98%e5%bf%b5%e7%89%b9%e5%88%a5%e5%b1%95%e3%80%8c%e6%94%be%e7%94%9f%e6%b4%a5%e5%85%ab/",
       "free": false,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -604,7 +604,7 @@
       "title": "中谷靖彦絵本原画展 101号",
       "start": "2026-11-26",
       "end": "2027-01-31",
-      "url": "https://museums.toyamaken.jp/exhibition/",
+      "url": "https://museums.toyamaken.jp/exhibition/%e4%b8%ad%e8%b0%b7%e9%9d%96%e5%bd%a6%e7%b5%b5%e6%9c%ac%e5%8e%9f%e7%94%bb%e5%b1%95%e3%80%80101%e5%8f%b7/",
       "free": false,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -615,7 +615,7 @@
       "title": "第22回砺波市美術展",
       "start": "2026-11-21",
       "end": "2026-12-20",
-      "url": "https://museums.toyamaken.jp/exhibition/",
+      "url": "https://museums.toyamaken.jp/exhibition/%e7%ac%ac22%e5%9b%9e%e7%a0%ba%e6%b3%a2%e5%b8%82%e7%be%8e%e8%a1%93%e5%b1%95/",
       "free": false,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -626,7 +626,7 @@
       "title": "館蔵品展「新資料展」",
       "start": "2026-11-21",
       "end": "2027-01-11",
-      "url": "https://museums.toyamaken.jp/exhibition/",
+      "url": "https://museums.toyamaken.jp/exhibition/%e9%a4%a8%e8%94%b5%e5%93%81%e5%b1%95%e3%80%8c%e6%96%b0%e8%b3%87%e6%96%99%e5%b1%95%e3%80%8d/",
       "free": false,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -634,10 +634,10 @@
     {
       "id": "e18",
       "facilityId": "manyou",
-      "title": "折口信夫と『死者の書』と万葉びと",
+      "title": "特別企画展 折口信夫と『死者の書』と万葉びと",
       "start": "2026-08-26",
       "end": "2026-12-21",
-      "url": "https://museums.toyamaken.jp/exhibition/",
+      "url": "https://museums.toyamaken.jp/exhibition/%e7%89%b9%e5%88%a5%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%80%e6%8a%98%e5%8f%a3%e4%bf%a1%e5%a4%ab%e3%81%a8%e3%80%8e%e6%ad%bb%e8%80%85%e3%81%ae%e6%9b%b8%e3%80%8f%e3%81%a8%e4%b8%87%e8%91%89%e3%81%b3%e3%81%a8/",
       "free": false,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -648,7 +648,7 @@
       "title": "高橋敬市 写真展「立山・剱・薬師岳」",
       "start": "2026-11-14",
       "end": "2027-01-11",
-      "url": "https://museums.toyamaken.jp/exhibition/",
+      "url": "https://museums.toyamaken.jp/exhibition/%e9%ab%98%e6%a9%8b%e6%95%ac%e5%b8%82-%e5%86%99%e7%9c%9f%e5%b1%95%e3%80%8c%e7%ab%8b%e5%b1%b1%e3%83%bb%e5%89%b1%e3%83%bb%e8%96%ac%e5%b8%ab%e5%b2%b3%e3%80%8d/",
       "free": false,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -659,7 +659,7 @@
       "title": "花と緑のコンクール入賞作品展",
       "start": "2026-12-08",
       "end": "2026-12-23",
-      "url": "https://museums.toyamaken.jp/exhibition/",
+      "url": "https://museums.toyamaken.jp/exhibition/%e8%8a%b1%e3%81%a8%e7%b7%91%e3%81%ae%e3%82%b3%e3%83%b3%e3%82%af%e3%83%bc%e3%83%ab%e5%85%a5%e8%b3%9e%e4%bd%9c%e5%93%81%e5%b1%95-5/",
       "free": false,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -667,10 +667,10 @@
     {
       "id": "e21",
       "facilityId": "tate",
-      "title": "立山から南極へ―南極観測70年の始まりと今―",
+      "title": "特別展「立山から南極へ―南極観測70年の始まりと今―」",
       "start": "2026-10-10",
       "end": "2026-12-13",
-      "url": "https://museums.toyamaken.jp/exhibition/",
+      "url": "https://museums.toyamaken.jp/exhibition/%e7%89%b9%e5%88%a5%e5%b1%95%e3%80%8c%e7%ab%8b%e5%b1%b1%e3%81%8b%e3%82%89%e5%8d%97%e6%a5%b5%e3%81%b8%e2%80%95%e5%8d%97%e6%a5%b5%e8%a6%b3%e6%b8%ac70%e5%b9%b4%e3%81%ae%e5%a7%8b%e3%81%be%e3%82%8a%e3%81%a8/",
       "free": false,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -850,8 +850,526 @@
       "kind": "見学会",
       "free": false,
       "checked": "2026-12-11"
+    },
+    {
+      "facilityId": "manyou",
+      "title": "正月特別展示",
+      "start": "2026-12-23",
+      "end": "2027-01-25",
+      "url": "https://museums.toyamaken.jp/exhibition/%e6%ad%a3%e6%9c%88%e7%89%b9%e5%88%a5%e5%b1%95%e7%a4%ba-5/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-613c62a32e8d79161785"
+    },
+    {
+      "facilityId": "castle",
+      "title": "企画展「新収蔵作品展」",
+      "start": "2026-12-12",
+      "end": "2027-04-11",
+      "url": "https://museums.toyamaken.jp/exhibition/%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%8c%e6%96%b0%e5%8f%8e%e8%94%b5%e4%bd%9c%e5%93%81%e5%b1%95%e3%80%8d/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-a210bcb428447c02662d"
+    },
+    {
+      "facilityId": "toyamaart",
+      "title": "コレクション展III期 新収蔵作品展",
+      "start": "2026-10-15",
+      "end": "2026-12-28",
+      "url": "https://museums.toyamaken.jp/exhibition/%e3%82%b3%e3%83%ac%e3%82%af%e3%82%b7%e3%83%a7%e3%83%b3%e5%b1%95iii%e6%9c%9f-%e6%96%b0%e5%8f%8e%e8%94%b5%e4%bd%9c%e5%93%81%e5%b1%95/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-e407b79a9a3dcbee337b"
+    },
+    {
+      "facilityId": "toyamaart",
+      "title": "コレクション展III期",
+      "start": "2026-10-01",
+      "end": "2026-12-28",
+      "url": "https://museums.toyamaken.jp/exhibition/%e3%82%b3%e3%83%ac%e3%82%af%e3%82%b7%e3%83%a7%e3%83%b3%e5%b1%95iii%e6%9c%9f-3/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-0fc5c26fd701dcc02167"
+    },
+    {
+      "facilityId": "toyamaart",
+      "title": "瀧口修造コレクション展III期",
+      "start": "2026-09-25",
+      "end": "2026-12-28",
+      "url": "https://museums.toyamaken.jp/exhibition/%e7%80%a7%e5%8f%a3%e4%bf%ae%e9%80%a0%e3%82%b3%e3%83%ac%e3%82%af%e3%82%b7%e3%83%a7%e3%83%b3%e5%b1%95iii%e6%9c%9f%e3%80%80%e3%82%b7%e3%83%a2%e3%83%b3%e3%83%bb%e3%82%b4%e3%83%bc%e3%83%ab%e3%83%89-2/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-3de6bb221cfd2424f8dd"
+    },
+    {
+      "facilityId": "takaoka",
+      "title": "常設展「高岡ものがたり―楽しく知ろう!ひらめき・ミュージアム―」【通年開催】",
+      "start": "2026-04-01",
+      "end": "2027-03-31",
+      "url": "https://museums.toyamaken.jp/exhibition/%e5%b8%b8%e8%a8%ad%e5%b1%95%e3%80%8c%e9%ab%98%e5%b2%a1%e3%82%82%e3%81%ae%e3%81%8c%e3%81%9f%e3%82%8a%e2%80%95%e6%a5%bd%e3%81%97%e3%81%8f%e7%9f%a5%e3%82%8d%e3%81%86%ef%bc%81%e3%81%b2%e3%82%89%e3%82%81-5/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-eb2ecacd9ce2fe352c1a"
+    },
+    {
+      "facilityId": "manyou",
+      "title": "特別展示「第3回 藤原館長が選ぶ スマホで万葉集」",
+      "start": "2027-01-27",
+      "end": "2027-03-29",
+      "url": "https://museums.toyamaken.jp/exhibition/%e7%89%b9%e5%88%a5%e5%b1%95%e7%a4%ba%e3%80%8c%e7%ac%ac3%e5%9b%9e%e3%80%80%e8%97%a4%e5%8e%9f%e9%a4%a8%e9%95%b7%e3%81%8c%e9%81%b8%e3%81%b6%e3%80%80%e3%82%b9%e3%83%9e%e3%83%9b%e3%81%a7%e4%b8%87%e8%91%89/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-1a15a65cf7349bd8d60a"
+    },
+    {
+      "facilityId": "plant",
+      "title": "令和8年度 植物園研究発表展",
+      "start": "2027-01-22",
+      "end": "2027-02-17",
+      "url": "https://museums.toyamaken.jp/exhibition/%e4%bb%a4%e5%92%8c%ef%bc%98%e5%b9%b4%e5%ba%a6%e3%80%80%e6%a4%8d%e7%89%a9%e5%9c%92%e7%a0%94%e7%a9%b6%e7%99%ba%e8%a1%a8%e5%b1%95/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-84a8074f180cdd4d3c4a"
+    },
+    {
+      "facilityId": "camera",
+      "title": "長田達明 写真展「モノクロの世界と光の彩」",
+      "start": "2027-01-16",
+      "end": "2027-02-14",
+      "url": "https://museums.toyamaken.jp/exhibition/%e9%95%b7%e7%94%b0%e9%81%94%e6%98%8e-%e5%86%99%e7%9c%9f%e5%b1%95%e3%80%8c%e3%83%a2%e3%83%8e%e3%82%af%e3%83%ad%e3%81%ae%e4%b8%96%e7%95%8c%e3%81%a8%e5%85%89%e3%81%ae%e5%bd%a9%e3%80%8d/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-36b4bfa878cdf021a08f"
+    },
+    {
+      "facilityId": "plant",
+      "title": "第29回 私の植物写真展",
+      "start": "2027-01-15",
+      "end": "2027-02-17",
+      "url": "https://museums.toyamaken.jp/exhibition/%e7%ac%ac29%e5%9b%9e-%e7%a7%81%e3%81%ae%e6%a4%8d%e7%89%a9%e5%86%99%e7%9c%9f%e5%b1%95/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-c8150a03df55bc6f5609"
+    },
+    {
+      "facilityId": "tate",
+      "title": "写真展「素晴らしい自然を」",
+      "start": "2027-01-09",
+      "end": "2027-02-07",
+      "url": "https://museums.toyamaken.jp/exhibition/%e5%86%99%e7%9c%9f%e5%b1%95%e3%80%8c%e7%b4%a0%e6%99%b4%e3%82%89%e3%81%97%e3%81%84%e8%87%aa%e7%84%b6%e3%82%92%e3%80%8d-5/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-8ab6339464e2b496696f"
+    },
+    {
+      "facilityId": "tonami",
+      "title": "つくろう!あそほう!こどもびじゅつかん in winter",
+      "start": "2027-01-09",
+      "end": "2027-02-23",
+      "url": "https://museums.toyamaken.jp/exhibition/%e3%81%a4%e3%81%8f%e3%82%8d%e3%81%86%ef%bc%81%e3%81%82%e3%81%9d%e3%81%bb%e3%81%86%ef%bc%81%e3%81%93%e3%81%a9%e3%82%82%e3%81%b3%e3%81%98%e3%82%85%e3%81%a4%e3%81%8b%e3%82%93%e3%80%80in-winter/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-07a7273efcb50d4df002"
+    },
+    {
+      "facilityId": "plant",
+      "title": "第14回 新春カトレヤ展",
+      "start": "2027-01-08",
+      "end": "2027-01-11",
+      "url": "https://museums.toyamaken.jp/exhibition/%e7%ac%ac14%e5%9b%9e-%e6%96%b0%e6%98%a5%e3%82%ab%e3%83%88%e3%83%ac%e3%83%a4%e5%b1%95/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-e06078fe3d63b9c058cf"
+    },
+    {
+      "facilityId": "tate",
+      "title": "公募写真展「レンズが見た立山・立山カルデラ―大地と人の記憶―」",
+      "start": "2027-02-27",
+      "end": "2027-04-04",
+      "url": "https://museums.toyamaken.jp/exhibition/%e5%85%ac%e5%8b%9f%e5%86%99%e7%9c%9f%e5%b1%95%e3%80%8c%e3%83%ac%e3%83%b3%e3%82%ba%e3%81%8c%e8%a6%8b%e3%81%9f%e7%ab%8b%e5%b1%b1%e3%83%bb%e7%ab%8b%e5%b1%b1%e3%82%ab%e3%83%ab%e3%83%87%e3%83%a9%e2%80%95-6/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-eff4b790ee117adf00d0"
+    },
+    {
+      "facilityId": "plant",
+      "title": "第14回クリスマスローズ展",
+      "start": "2027-02-26",
+      "end": "2027-02-28",
+      "url": "https://museums.toyamaken.jp/exhibition/%e7%ac%ac14%e5%9b%9e%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%ad%e3%83%bc%e3%82%ba%e5%b1%95/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-5ccf16c9b0581a779528"
+    },
+    {
+      "facilityId": "camera",
+      "title": "ワンダーフォト写真展2026-2027富山県写真家協会作品 ワンダーフォトコンテスト2026‐2027全応募作品など",
+      "start": "2027-02-20",
+      "end": "2027-03-28",
+      "url": "https://museums.toyamaken.jp/exhibition/%e3%83%af%e3%83%b3%e3%83%80%e3%83%bc%e3%83%95%e3%82%a9%e3%83%88%e5%86%99%e7%9c%9f%e5%b1%952026-2027%e5%af%8c%e5%b1%b1%e7%9c%8c%e5%86%99%e7%9c%9f%e5%ae%b6%e5%8d%94%e4%bc%9a%e4%bd%9c%e5%93%81%e3%80%80/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-5f12e12a5f780e095be3"
+    },
+    {
+      "facilityId": "tate",
+      "title": "火山博巡回展「昭和新山の物語 ―三松正夫から三松三朗ヘ―」",
+      "start": "2027-02-13",
+      "end": "2027-04-04",
+      "url": "https://museums.toyamaken.jp/exhibition/%e7%81%ab%e5%b1%b1%e5%8d%9a%e5%b7%a1%e5%9b%9e%e5%b1%95%e3%80%8c%e6%98%ad%e5%92%8c%e6%96%b0%e5%b1%b1%e3%81%ae%e7%89%a9%e8%aa%9e-%e2%80%95%e4%b8%89%e6%9d%be%e6%ad%a3%e5%a4%ab%e3%81%8b%e3%82%89%e4%b8%89/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-aa0fefee03a6cc315217"
+    },
+    {
+      "facilityId": "shinminato",
+      "title": "企画展「丸山幸一の仕事」",
+      "start": "2027-02-13",
+      "end": "2027-04-18",
+      "url": "https://museums.toyamaken.jp/exhibition/%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%8c%e4%b8%b8%e5%b1%b1%e5%b9%b8%e4%b8%80%e3%81%ae%e4%bb%95%e4%ba%8b%e3%80%8d/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-9c8da76e7f3e2abcd9c8"
+    },
+    {
+      "facilityId": "ehon",
+      "title": "くさかみなこ×はしもとみお絵本の世界 102号",
+      "start": "2027-02-06",
+      "end": "2027-03-30",
+      "url": "https://museums.toyamaken.jp/exhibition/%e3%81%8f%e3%81%95%e3%81%8b%e3%81%bf%e3%81%aa%e3%81%93x%e3%81%af%e3%81%97%e3%82%82%e3%81%a8%e3%81%bf%e3%81%8a%e7%b5%b5%e6%9c%ac%e3%81%ae%e4%b8%96%e7%95%8c%e3%80%80102%e5%8f%b7/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-1322f21f40b3dca87044"
+    },
+    {
+      "facilityId": "takaoka",
+      "title": "館蔵品展「昔の道具とくらし」",
+      "start": "2027-02-06",
+      "end": "2027-03-31",
+      "url": "https://museums.toyamaken.jp/exhibition/%e9%a4%a8%e8%94%b5%e5%93%81%e5%b1%95%e3%80%8c%e6%98%94%e3%81%ae%e9%81%93%e5%85%b7%e3%81%a8%e3%81%8f%e3%82%89%e3%81%97%e3%80%8d-11/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-b742df82529270130c3a"
+    },
+    {
+      "facilityId": "21",
+      "title": "牛嶋均 さわひらき ともにある風景",
+      "start": "2026-09-08",
+      "end": "2027-04-18",
+      "url": "https://www.kanazawa21.jp/exhibition/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-9ed340c72058bfac3f48"
+    },
+    {
+      "facilityId": "21",
+      "title": "NEUTRAL COLORS NEW CIRCUIT / ニュー・サーキット",
+      "start": "2026-09-15",
+      "end": "2027-04-18",
+      "url": "https://www.kanazawa21.jp/exhibition/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-05458981b689b7d00dd7"
+    },
+    {
+      "facilityId": "21",
+      "title": "第87回一水会金沢展",
+      "start": "2026-12-16",
+      "end": "2026-12-20",
+      "url": "https://www.kanazawa21.jp/exhibition/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-df5ff33ad1d1a7aafd94"
+    },
+    {
+      "facilityId": "21",
+      "title": "金沢市小中学校合同展",
+      "start": "2027-01-05",
+      "end": "2027-01-17",
+      "url": "https://www.kanazawa21.jp/exhibition/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-bbe2c28d8ee81f83387c"
+    },
+    {
+      "facilityId": "21",
+      "title": "令和9年石川県書きぞめ展覧会",
+      "start": "2027-02-05",
+      "end": "2027-02-07",
+      "url": "https://www.kanazawa21.jp/exhibition/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-2b000449d90963bd0fbe"
+    },
+    {
+      "facilityId": "21",
+      "title": "令和8年度金沢美術工芸大学大学院博士後期課程研究発表展・修士課程修了制作展",
+      "start": "2027-02-17",
+      "end": "2027-02-22",
+      "url": "https://www.kanazawa21.jp/exhibition/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-07e9b549ac057b1d3efc"
+    },
+    {
+      "facilityId": "21",
+      "title": "令和8年度金沢美術工芸大学卒業制作展",
+      "start": "2027-02-25",
+      "end": "2027-03-01",
+      "url": "https://www.kanazawa21.jp/exhibition/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-3d5e4c3ce119d3ccbd98"
+    },
+    {
+      "facilityId": "21",
+      "title": "第1回 ゆらもじ ─ 守破離 游 展",
+      "start": "2027-03-09",
+      "end": "2027-03-14",
+      "url": "https://www.kanazawa21.jp/exhibition/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-c67fd0c90f27d9ecd28d"
     }
   ],
   "checked": "2026-12-11",
-  "revision": 2
+  "revision": 1796973704,
+  "collection": {
+    "attempted": "2026-12-11T16:21:44+09:00",
+    "facilities": {
+      "camera": {
+        "status": "取得あり",
+        "count": 3,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "suiboku": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "shinminato": {
+        "status": "取得あり",
+        "count": 2,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "toyamaart": {
+        "status": "取得あり",
+        "count": 6,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "glass": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "ehon": {
+        "status": "取得あり",
+        "count": 2,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "tate": {
+        "status": "取得あり",
+        "count": 4,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "tonami": {
+        "status": "取得あり",
+        "count": 2,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "castle": {
+        "status": "取得あり",
+        "count": 2,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "plant": {
+        "status": "取得あり",
+        "count": 5,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "takaoka": {
+        "status": "取得あり",
+        "count": 3,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "manyou": {
+        "status": "取得あり",
+        "count": 3,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "science": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "21": {
+        "status": "取得あり",
+        "count": 11,
+        "attempted": "2026-12-11",
+        "detail": "公式ページ・対応形式のみ"
+      },
+      "ishibi": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "公式ページ・対応形式のみ"
+      },
+      "rek": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "公式ページ・対応形式のみ"
+      },
+      "honda": {
+        "status": "取得エラー",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "404 Client Error: Not Found Blog for url: http://www.honda-museum.jp/"
+      },
+      "daisetz": {
+        "status": "取得エラー",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+      },
+      "minzoku": {
+        "status": "取得エラー",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+      },
+      "nakamura": {
+        "status": "取得エラー",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+      },
+      "gold": {
+        "status": "取得エラー",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+      },
+      "phon": {
+        "status": "取得エラー",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+      },
+      "saisei": {
+        "status": "取得エラー",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+      },
+      "ijin": {
+        "status": "取得エラー",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+      },
+      "arch": {
+        "status": "取得エラー",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+      },
+      "yumeji": {
+        "status": "取得エラー",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+      },
+      "edo": {
+        "status": "取得エラー",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+      },
+      "komatsu": {
+        "status": "取得エラー",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "HTTPSConnectionPool(host='komatsu-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='komats"
+      },
+      "kutani": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "公式ページ・対応形式のみ"
+      },
+      "kama": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "公式ページ・対応形式のみ"
+      },
+      "kanazu": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "公式ページ・対応形式のみ"
+      },
+      "fukuihist": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "公式ページ・対応形式のみ"
+      },
+      "fukuiart": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "公式ページ・対応形式のみ"
+      },
+      "fukuinat": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-11",
+        "detail": "公式ページ・対応形式のみ"
+      }
+    },
+    "method": "weekly-github-actions"
+  }
 }
