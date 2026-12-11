@@ -9,7 +9,7 @@ from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parent
 JST=dt.timezone(dt.timedelta(hours=9))
 TODAY=dt.datetime.now(JST).date()
-AGENT='CultureWalkCatalog/2.1 (personal noncommercial exhibition index)'
+AGENT='CultureWalkCatalog/2.2 (personal noncommercial exhibition index)'
 TOYAMA='https://museums.toyamaken.jp/exhibition/'
 TOYAMA_IDS={'tonami','takaoka','manyou','camera','toyamaart','glass','suiboku','castle','science','shinminato','ehon','plant','tate'}
 # Adapted from the published page layout, rather than guessing dates from arbitrary text.
@@ -59,8 +59,32 @@ def fetch(url):
         PAGE_CACHE[url]=_fetch(url)
     return PAGE_CACHE[url]
 
+def valid_url(url):
+    # A browser link must be an absolute HTTP(S) URL, not an action such as javascript:.
+    if not isinstance(url,str) or any(c.isspace() or ord(c)<32 for c in url):return False
+    try:
+        u=urlparse(url)
+        return u.scheme in ('http','https') and bool(u.hostname) and not u.username and not u.password and (u.port is None or 0<u.port<=65535)
+    except ValueError:return False
+
+def repair_event_urls(events,facilities):
+    # Repair already published invalid links without changing event IDs, dates or titles.
+    # The Kanazu annual schedule is the original source for this known placeholder.
+    fallback={'kanazu':'https://sosaku.jp/event/schedule/'}
+    facilities_by_id={f['id']:f.get('url') for f in facilities}
+    for e in events:
+        if valid_url(e.get('url')):continue
+        dest=fallback.get(e.get('facilityId'),facilities_by_id.get(e.get('facilityId')))
+        if not valid_url(dest):raise ValueError('No safe source URL for '+str(e.get('id')))
+        print('Repaired event link:',e.get('id'),dest)
+        e['url']=dest
+
 def row(fid,title,a,b,url,kind='展覧会',free=False):
     title=clean(title)
+    if not valid_url(url):return None
+    try:
+        if dt.date.fromisoformat(a).isoformat()!=a or dt.date.fromisoformat(b).isoformat()!=b:return None
+    except (ValueError,TypeError):return None
     if not (5<=len(title)<=200 and a and b and a<=b and b>=TODAY.isoformat() and a<= (TODAY+dt.timedelta(days=370)).isoformat()):return None
     if re.search(r'休館日|開館時間|展示替え休館|年間展示スケジュール|開催中/開催予定の|これまでの展覧会',title):return None
     return dict(facilityId=fid,title=title,start=a,end=b,url=url,kind=kind,free=free,checked=TODAY.isoformat())
@@ -346,6 +370,7 @@ def kanazu(soup,url):
         ds=flexible(text.split('会場')[0],fiscal=fiscal)
         for a,b,_ in ds:
             link=h.find('a',href=True);dest=urljoin(url,link['href']) if link else url
+            if not valid_url(dest):dest=url
             e=row('kanazu',title,a,b,dest)
             if e:rows.append(e)
     return rows
@@ -435,8 +460,9 @@ def main():
         if n:note(fid,'取得あり',n,'・'.join(sorted(labels))+('（公式取得失敗、代替あり）' if direct_error else ''))
         elif direct_error:note(fid,'取得エラー',detail='代替情報なし / '+direct_error)
         else:note(fid,'情報未確認',detail='対応形式で日付付き情報なし'+('（代替サイト一部失敗）' if errors.get(fid) else ''))
+    repair_event_urls(events,facilities)
     # Even a failed run publishes diagnostics, but never replaces previous event data with an empty list.
-    data['collection']={'attempted':dt.datetime.now(JST).isoformat(timespec='seconds'),'facilities':status,'method':'weekly-github-actions-v2.1','sourceErrors':{k:list(dict.fromkeys(v))[:5] for k,v in errors.items()}}
+    data['collection']={'attempted':dt.datetime.now(JST).isoformat(timespec='seconds'),'facilities':status,'method':'weekly-github-actions-v2.2','sourceErrors':{k:list(dict.fromkeys(v))[:5] for k,v in errors.items()}}
     if any(x['status']=='取得あり' for x in status.values()):data['checked']=TODAY.isoformat()
     data['revision']=max(int(data.get('revision',2))+1,int(time.time()))
     temp=path.with_suffix('.tmp');temp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');temp.replace(path)

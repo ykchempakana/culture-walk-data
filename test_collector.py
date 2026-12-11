@@ -53,4 +53,28 @@ class ExtraSourcesTests(unittest.TestCase):
  def test_merge_prefix(self):
   e=[dict(id='original',facilityId='21',title='花と緑の作品展',start=self.a,end=self.b,kind='展覧会',free=False)]
   merge(e,[dict(facilityId='21',title='企画展「花と緑の作品展」',start=self.a,end=self.b,kind='展覧会',free=False)]);self.assertEqual(len(e),1);self.assertEqual(e[0]['id'],'original')
+class LinkSafetyTests(unittest.TestCase):
+ def test_reject_non_web_links(self):
+  from collector import row,valid_url
+  a=TODAY.isoformat()
+  for url in ["javascript:alert('Coming This Winter');",'data:text/html,abc','//example.org','https://','https://example.org:99999','https://user:pass@example.org/']:
+   self.assertFalse(valid_url(url));self.assertIsNone(row('kanazu','自然と光の美術展',a,a,url))
+  self.assertTrue(valid_url('https://sosaku.jp/event/schedule/'))
+ def test_kanazu_placeholder(self):
+  from collector import kanazu
+  y=TODAY.year if TODAY.month>=4 else TODAY.year-1
+  s=BeautifulSoup(f"""<h2>{y}年4月〜{y+1}年3月</h2><h3><a href="javascript:alert('Coming This Winter');">akari image - あかり‘と’ 光の森 LIGHT IN NATURE</a></h3><p>{TODAY.month}月{TODAY.day}日～{TODAY.month}月{TODAY.day}日</p><p>会場：美術館</p>""",'html.parser')
+  r=kanazu(s,'https://sosaku.jp/event/schedule/');self.assertEqual(len(r),1);self.assertEqual(r[0]['url'],'https://sosaku.jp/event/schedule/')
+ def test_repair_existing(self):
+  from collector import repair_event_urls
+  e={'id':'auto-8c5a0f75a984648bf898','facilityId':'kanazu','title':'akari image - あかり‘と’ 光の森 LIGHT IN NATURE','start':'2027-01-16','end':'2027-03-07','url':"javascript:alert('Coming This Winter');"}
+  expected={**e,'url':'https://sosaku.jp/event/schedule/'}
+  repair_event_urls([e],[]);self.assertEqual(e,expected)
+ def test_repair_general(self):
+  from collector import repair_event_urls
+  es=[{'id':'x','facilityId':'f','url':'#'},{'id':'y','facilityId':'f','url':'https://example.org/event'}]
+  repair_event_urls(es,[{'id':'f','url':'https://example.org/'}]);self.assertEqual(es[0]['url'],'https://example.org/');self.assertEqual(es[1]['url'],'https://example.org/event')
+ def test_invalid_date(self):
+  from collector import row
+  self.assertIsNone(row('kanazu','自然と光の美術展','2027-02-30','2027-03-07','https://example.org/'))
 if __name__=='__main__':unittest.main()
