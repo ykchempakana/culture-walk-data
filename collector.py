@@ -9,7 +9,7 @@ from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parent
 JST=dt.timezone(dt.timedelta(hours=9))
 TODAY=dt.datetime.now(JST).date()
-AGENT='CultureWalkCatalog/2.2 (personal noncommercial exhibition index)'
+AGENT='CultureWalkCatalog/3.0 (personal noncommercial exhibition index)'
 TOYAMA='https://museums.toyamaken.jp/exhibition/'
 TOYAMA_IDS={'tonami','takaoka','manyou','camera','toyamaart','glass','suiboku','castle','science','shinminato','ehon','plant','tate'}
 # Adapted from the published page layout, rather than guessing dates from arbitrary text.
@@ -17,6 +17,7 @@ HEADING_IDS={'21','daisetz','arch','gold','yumeji','nakamura'}
 ROBOTS={}
 HOST_ERRORS={}
 PAGE_CACHE={}
+STARTED=time.monotonic()
 SESSION=requests.Session(); SESSION.headers['User-Agent']=AGENT
 
 def norm(s): return unicodedata.normalize('NFKC',str(s)).strip()
@@ -37,6 +38,7 @@ def dates(text):
         if a and b and a<=b:yield a,b,m
 
 def _fetch(url):
+    if time.monotonic()-STARTED>1050:raise RuntimeError("巡回時間上限のため今回は未確認")
     u=urlparse(url); base=f'{u.scheme}://{u.netloc}'
     if base in HOST_ERRORS:raise RuntimeError(HOST_ERRORS[base])
     if base not in ROBOTS:
@@ -106,7 +108,7 @@ def toyama(soup,url,facilities):
             if not (tail.startswith('(') and tail.endswith(')')):continue
             fid=names.get(compact(tail[1:-1]));
             if not fid:continue
-            e=row(fid,title,a,b,urljoin(url,link['href']))
+            e=row(fid,title,a,b,urljoin(url,link['href']), '常設展' if re.search(r'常設展|常設展示',title) else eventkind(title))
             if e:rows.append(e)
             break
     return rows
@@ -188,7 +190,7 @@ def merge(events, rows):
         if old:
             old.update({**e,'id':old['id'],'free':old.get('free',False) or e['free']})
         else:
-            eid='auto-'+hashlib.sha256(f"{e['facilityId']}|{key}|{e['start']}".encode()).hexdigest()[:20]
+            eid=e.get('id') or 'auto-'+hashlib.sha256(f"{e['facilityId']}|{key}|{e['start']}".encode()).hexdigest()[:20]
             if not any(o['id']==eid for o in events):events.append({**e,'id':eid})
 
 # V2.1: additional public sources. No TLS downgrade, no search API.
@@ -423,10 +425,96 @@ def extra_sources(facilities):
             run({'komatsu'},'こまつ観光ナビ',link,komatsu_detail)
         return []
     run({'komatsu'},'こまつ観光ナビ・一覧','https://www.komatsuguide.jp/event/index_1_2_1.html',komatsu_index)
+    run({'rek'},'歴博・ゼミナール','https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026022706',rek_lectures)
+    run({'rek'},'歴博・年間展示','https://www.ishikawa-rekihaku.jp/exhibition/schedule.html',rek_schedule)
+    run({f['id'] for f in facilities if f.get('region')=='福井'},'福井ミュージアムズ','https://fukui-archive.com/',lambda s,u:fukui_topics(s,u,facilities))
     return rows,attempted,errors
+
+def extend_facilities(data, seed):
+    existing={f['id']:f for f in data['facilities']}
+    for f in seed['facilities']:
+        if f['id'] not in existing: data['facilities'].append(dict(f)); existing[f['id']]=data['facilities'][-1]
+    for fid,meta in seed.get('metadata',{}).items():
+        if fid in existing: existing[fid].update(meta)
+    if not data.get('v3SeedApplied'):
+        # Preserve matching pre-existing event IDs.
+        merge(data['events'],seed.get('initialEvents',[]))
+        cm={(c['facilityId'],c['start'],c['end']):c for c in seed.get('initialClosures',[])}
+        cm.update({(c['facilityId'],c['start'],c['end']):c for c in data.get('closures',[])})
+        data['closures']=list(cm.values());data['v3SeedApplied']=True
+    for f in data['facilities']:
+        if f.get('sourceGroup')=='toyama':TOYAMA_IDS.add(f['id'])
+        if f.get('sourceGroup')=='manabi':MANABI_IDS.add(f['id'])
+
+def fiscal_year(soup):
+    for h in soup.find_all(['h1','h2','h3','h4','caption']):
+        m=re.search(r'(令和)?(\d{1,4})年度',clean(h.get_text(' ',strip=True)))
+        if m:
+            y=int(m[2])+(2018 if m[1] else 0)
+            if 2000<=y<=2100:return y
+    return None
+
+def rek_lectures(soup,url):
+    fiscal=fiscal_year(soup); out=[]
+    if not fiscal:return out
+    for tr in soup.find_all('tr'):
+        cells=[clean(c.get_text(' ',strip=True)) for c in tr.find_all('td',recursive=False)]
+        if len(cells)!=4 or not cells[0].isdigit():continue
+        ds=flexible(cells[1],fiscal,single=True)
+        if len(ds)!=1 or ds[0][0]!=ds[0][1]:continue
+        a,b,_=ds[0]; title=cells[3]
+        if not valid_title(title):continue
+        e=row('rek','れきはくゼミナール：'+title,a,b,url,'講演',False)
+        if e:out.append(e)
+    return out
+
+def rek_schedule(soup,url):
+    fiscal=fiscal_year(soup);out=[]
+    if not fiscal:return out
+    for h in soup.find_all('h4'):
+        title=clean(h.get_text(' ',strip=True)); text=section(h,('h1','h2','h3','h4'))
+        for a,b,_ in flexible(text[:100],fiscal):
+            if valid_title(title) and (e:=row('rek',title,a,b,url)):out.append(e)
+            break
+    return out
+
+def closure_rows(soup,url,fid):
+    out=[]
+    if fid=='ishibi':
+        # Limit to explicitly labeled annual closure section, not hours or fee dates.
+        h=next((h for h in soup.find_all(['h3','h4','h5']) if '今年度の休館日' in clean(h.get_text(' ',strip=True))),None)
+        if not h:return out
+        text=section(h,('h1','h2','h3','h4','h5'))
+    else:
+        text=field_after(soup,['日程','日　程']) or ''
+        if not text or '休館日' not in clean(soup.get_text(' ',strip=True)):return out
+    for a,b,_ in flexible(text):
+        if b>=TODAY.isoformat():out.append(dict(facilityId=fid,start=a,end=b,title='公式休館日（美術館は展示室閉室の場合あり）' if fid=='ishibi' else '全館休館日',url=url,checked=TODAY.isoformat()))
+    return out
+
+def fukui_topics(soup,url,facilities):
+    # Use a detail page only when event date is explicitly labeled; never publication dates.
+    allowed={f['id'] for f in facilities if f.get('region')=='福井'};out=[];seen=set()
+    for a in soup.find_all('a',href=True):
+        t=clean(a.get_text(' ',strip=True));fid=fid_for(t,facilities,allowed);dest=urljoin(url,a['href'])
+        if not fid or not valid_url(dest) or dest in seen or not re.search('展覧会|企画展|特別展|講演|講座|体験|シンポジウム',t):continue
+        if len(seen)>=12:break
+        seen.add(dest)
+        try:
+            detail,actual=fetch(dest);field=field_after(detail,['開催期間','開催日','会期','日時','開催日時'])
+            title=page_title(detail)
+            if not field or not title or not valid_title(title):continue
+            for x,y,_ in flexible(field,single=True):
+                e=row(fid,title,x,y,actual,eventkind(title))
+                if e:out.append(e)
+        except Exception as ex:print('fukui detail unavailable',str(ex)[:100])
+    return out
 
 def main():
     path=ROOT/'catalog.json'; data=json.loads(path.read_text(encoding='utf-8')); facilities=data['facilities']; events=data['events']; status={}
+    seed=ROOT/'facilities-v3.json'
+    if seed.exists():extend_facilities(data,json.loads(seed.read_text(encoding='utf-8')))
+    else:raise RuntimeError('facilities-v3.json がありません')
     def note(fid,state,count=0,detail=''):
         status[fid]={'status':state,'count':count,'attempted':TODAY.isoformat(),'detail':detail[:160]}
     # Three calendar months; never infer missing events are absent.
@@ -439,6 +527,13 @@ def main():
             toy.extend(r)
         except Exception as ex:failures.append(str(ex))
     merge(events,toy)
+    # Resolve association directory links to individual member pages when exact names match.
+    try:
+        directory,base=fetch('https://museums.toyamaken.jp/area/')
+        names={compact(a.get_text(' ',strip=True)):urljoin(base,a['href']) for a in directory.find_all('a',href=True) if '/museum/' in urljoin(base,a['href']) and valid_url(urljoin(base,a['href']))}
+        for f in facilities:
+            if f.get('sourceGroup')=='toyama' and compact(f['name']) in names:f['url']=names[compact(f['name'])];f['directory']=True
+    except Exception as ex:print('association directory unavailable',str(ex)[:120])
     for fid in TOYAMA_IDS:
         n=len({(e['title'],e['start']) for e in toy if e['facilityId']==fid});note(fid,'取得あり' if n else '取得エラー' if failures else '情報未確認',n,'富山県博物館協会（一部取得失敗）' if failures else '富山県博物館協会')
     extra,attempted,errors=extra_sources(facilities)
@@ -450,7 +545,10 @@ def main():
         # Retain primary sources; prefer their links when available.
         direct_error=None;direct_ok=False
         try:
-            soup,url=fetch(f['url']);direct=structured(soup,url,fid)
+            if f.get('directory'):
+                direct=[]
+            else:
+                soup,url=fetch(f['url']);direct=structured(soup,url,fid)
             if fid in HEADING_IDS:direct+=heading_events(soup,url,fid)
             rs+=direct;direct_ok=True
             if direct:labels.add('公式ページ')
@@ -461,8 +559,19 @@ def main():
         elif direct_error:note(fid,'取得エラー',detail='代替情報なし / '+direct_error)
         else:note(fid,'情報未確認',detail='対応形式で日付付き情報なし'+('（代替サイト一部失敗）' if errors.get(fid) else ''))
     repair_event_urls(events,facilities)
+    # Refresh only authoritative closure sections; preserve previous values on failure.
+    closures=data.get('closures',[])
+    for fid,url in [('rek','https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026022701'),('ishibi','https://www.ishibi.pref.ishikawa.jp/guide/hours/')]:
+        try:
+            soup,dest=fetch(url);new=closure_rows(soup,dest,fid)
+            if new:
+                closures=[c for c in closures if not(c['facilityId']==fid and c['url']==dest)]+new
+        except Exception as ex:print('closure source unavailable',str(ex)[:120])
+    data['closures']=closures
+    for e in events:
+        if re.search(r'^常設展|^常設展示',e['title']):e['kind']='常設展'
     # Even a failed run publishes diagnostics, but never replaces previous event data with an empty list.
-    data['collection']={'attempted':dt.datetime.now(JST).isoformat(timespec='seconds'),'facilities':status,'method':'weekly-github-actions-v2.2','sourceErrors':{k:list(dict.fromkeys(v))[:5] for k,v in errors.items()}}
+    data['collection']={'attempted':dt.datetime.now(JST).isoformat(timespec='seconds'),'facilities':status,'method':'weekly-github-actions-v3.0','sourceErrors':{k:list(dict.fromkeys(v))[:5] for k,v in errors.items()}}
     if any(x['status']=='取得あり' for x in status.values()):data['checked']=TODAY.isoformat()
     data['revision']=max(int(data.get('revision',2))+1,int(time.time()))
     temp=path.with_suffix('.tmp');temp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');temp.replace(path)

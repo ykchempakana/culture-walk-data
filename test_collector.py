@@ -77,4 +77,21 @@ class LinkSafetyTests(unittest.TestCase):
  def test_invalid_date(self):
   from collector import row
   self.assertIsNone(row('kanazu','自然と光の美術展','2027-02-30','2027-03-07','https://example.org/'))
+class V3Tests(unittest.TestCase):
+ def test_lecture_fiscal_year(self):
+  from unittest.mock import patch
+  from collector import rek_lectures
+  s=BeautifulSoup('<h3>令和8年度</h3><table><tr><td>8</td><td>1月16日（土）</td><td>学芸員</td><td>板碑にみる中世能登の宗教文化</td></tr></table>','html.parser')
+  with patch('collector.TODAY',dt.date(2026,12,12)):
+   r=rek_lectures(s,'https://example.org/');self.assertEqual(r[0]['start'],'2027-01-16');self.assertEqual(r[0]['kind'],'講演')
+ def test_closure(self):
+  from unittest.mock import patch
+  from collector import closure_rows
+  s=BeautifulSoup('<h3>休館日</h3><h4>今年度の休館日</h4><ul><li>2026年12月29日(火)～2027年1月3日(日)</li></ul><h3>観覧料</h3>','html.parser')
+  with patch('collector.TODAY',dt.date(2026,12,12)):
+   r=closure_rows(s,'https://example.org/','ishibi');self.assertEqual(len(r),1);self.assertEqual(r[0]['end'],'2027-01-03')
+ def test_seed_keeps_old(self):
+  from collector import extend_facilities
+  d={'facilities':[{'id':'original','name':'旧施設'}],'events':[]};seed={'facilities':[{'id':'v3-001','name':'追加施設'}]}
+  extend_facilities(d,seed);extend_facilities(d,seed);self.assertEqual(len(d['facilities']),2);self.assertEqual(d['facilities'][0]['id'],'original')
 if __name__=='__main__':unittest.main()
