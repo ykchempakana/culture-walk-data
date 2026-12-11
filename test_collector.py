@@ -12,4 +12,45 @@ class Tests(unittest.TestCase):
   a=TODAY.isoformat().replace('-','/');b=(TODAY+dt.timedelta(days=5)).isoformat().replace('-','/');s=BeautifulSoup(f'<h3>展覧会案内</h3><h4>企画展「花の美術」</h4><p>{a}～{b}</p>','html.parser');self.assertEqual(len(heading_events(s,'https://example.org/','daisetz')),1)
  def test_unchanged_id(self):
   a=TODAY.isoformat(); e=[dict(id='old',facilityId='21',title='第76回美術展',start=a,end=a,kind='展覧会',free=True)];merge(e,[dict(facilityId='21',title='第７６回美術展',start=a,end=a,kind='展覧会',free=False)]);self.assertEqual(len(e),1);self.assertEqual(e[0]['id'],'old')
+class ExtraSourcesTests(unittest.TestCase):
+ def setUp(self):
+  self.a=TODAY.isoformat();self.b=(TODAY+dt.timedelta(days=10)).isoformat();self.span=f'{self.a} ～ {self.b}';self.fac=[{'id':'nakamura','name':'金沢市立中村記念美術館'},{'id':'saisei','name':'室生犀星記念館'},{'id':'kama','name':'九谷焼窯跡展示館'}]
+ def soup(self,x):return BeautifulSoup(x,'html.parser')
+ def test_manabi_summary(self):
+  from collector import manabi_summary
+  s=self.soup(f'<h2>中村記念美術館</h2><h3>【企画展「工芸の美」】</h3><p>会場：中村記念美術館</p><p>開催日：{self.span}</p><h3>毎日の実演</h3><p>会場：中村記念美術館</p><p>開催日：毎日３回</p><h3>別の展示</h3><p>会場：未登録施設</p><p>開催日：{self.span}</p>')
+  r=manabi_summary(s,'https://example.org/',self.fac);self.assertEqual(len(r),1);self.assertEqual(r[0]['facilityId'],'nakamura');self.assertEqual(r[0]['end'],self.b)
+ def test_manabi_detail(self):
+  from collector import manabi_detail
+  s=self.soup(f'<h1>企画展「犀星の書」</h1><h2>開催期間</h2><p>{self.span}<br>休館日：火曜</p><h2>会場</h2><p>室生犀星記念館</p><h2>参加費</h2><p>310円</p>')
+  self.assertEqual(manabi_detail(s,'https://example.org/',self.fac)[0]['facilityId'],'saisei')
+ def test_association(self):
+  from collector import association
+  s=self.soup(f'<h3>展覧会</h3><p>特別展「歴史と文化」</p><p>説明</p><ul><li>開催期間：{self.span}</li></ul><h3>展覧会</h3><p>日付なしの展覧会</p>')
+  self.assertEqual(len(association(s,'https://example.org/','honda')),1)
+ def test_kaga(self):
+  from collector import kaga
+  s=self.soup(f'<h2>九谷焼窯跡展示館</h2><h3>■秋期企画展 九谷焼の歴史</h3><h4>【会期】</h4><p>{self.span}</p><h4>【場所】</h4><p>展示棟</p>')
+  self.assertEqual(len(kaga(s,'https://example.org/',self.fac)),1)
+ def test_dated_link(self):
+  from collector import dated_links
+  s=self.soup(f'<a href="/exhibition/exhibition/archives/1">開催予定 美術の歴史展 {self.span}</a><a href="/news/archives/1">更新日 {self.a}</a>')
+  self.assertEqual(len(dated_links(s,'https://example.org/','fukuiart',r'/exhibition/.*/archives/')),1)
+ def test_flex(self):
+  from collector import flexible
+  self.assertEqual([(a,b) for a,b,_ in flexible('2027.1/23（土）～2027.3/22（月）')],[('2027-01-23','2027-03-22')]);self.assertEqual([(a,b) for a,b,_ in flexible('令和8年12月4日～12月25日')],[('2026-12-04','2026-12-25')]);self.assertFalse(flexible('毎週日曜3回',single=True));self.assertFalse(flexible('12月4日～12月25日'))
+ def test_kanazu(self):
+  from collector import kanazu
+  y=TODAY.year if TODAY.month>=4 else TODAY.year-1
+  s=self.soup(f'<h2>{y}年4月〜{y+1}年3月</h2><h3>自然と光の美術展</h3><p>{TODAY.month}月{TODAY.day}日～{TODAY.month}月{TODAY.day}日</p><p>会場：美術館</p><h2>イベント・他</h2>')
+  self.assertEqual(len(kanazu(s,'https://example.org/')),1)
+ def test_natural(self):
+  from collector import natural_detail
+  s=self.soup(f'<h2>企画展「自然の歴史」</h2><h2>開催期間</h2><p>{self.span}</p><h2>会場</h2><p>福井市自然史博物館</p>');self.assertEqual(len(natural_detail(s,'https://example.org/')),1)
+ def test_komatsu(self):
+  from collector import komatsu_detail
+  s=self.soup(f'<h1>【企画展】宮本三郎 景色を望む</h1><p>【日時】</p><p>{self.span}</p><p>【入場料】</p><p>300円</p>');self.assertEqual(len(komatsu_detail(s,'https://example.org/')),1)
+ def test_merge_prefix(self):
+  e=[dict(id='original',facilityId='21',title='花と緑の作品展',start=self.a,end=self.b,kind='展覧会',free=False)]
+  merge(e,[dict(facilityId='21',title='企画展「花と緑の作品展」',start=self.a,end=self.b,kind='展覧会',free=False)]);self.assertEqual(len(e),1);self.assertEqual(e[0]['id'],'original')
 if __name__=='__main__':unittest.main()
