@@ -469,10 +469,10 @@
     {
       "id": "e3",
       "facilityId": "ishibi",
-      "title": "茶道美術名品展",
+      "title": "コレクション展:古美術 茶道美術名品展",
       "start": "2026-12-12",
       "end": "2027-01-24",
-      "url": "https://www.ishibi.pref.ishikawa.jp/",
+      "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17400-4-2-3-3-3-3-3-2/",
       "free": false,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -480,10 +480,10 @@
     {
       "id": "e4",
       "facilityId": "ishibi",
-      "title": "第37回志賀町を描く美術展金沢展",
+      "title": "各種団体展 FREE 第37回志賀町を描く美術展金沢展 ※17時閉室",
       "start": "2026-12-12",
       "end": "2026-12-15",
-      "url": "https://www.ishibi.pref.ishikawa.jp/",
+      "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17448-3/",
       "free": true,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -678,7 +678,7 @@
     {
       "id": "e22",
       "facilityId": "kanazu",
-      "title": "土田ヒロミ写真展「記憶と記録」",
+      "title": "アートドキュメント2026 土田ヒロミ写真展 「記憶と記録 -ヒロシマ・ベルリン・エルサレム・私-」",
       "start": "2026-10-24",
       "end": "2026-12-13",
       "url": "https://sosaku.jp/event/2026/tsuchida/",
@@ -711,10 +711,10 @@
     {
       "id": "e25",
       "facilityId": "honda",
-      "title": "「豊臣兄弟！」の時代と加賀本多家",
+      "title": "秋季特別展「『豊臣兄弟!』の時代と加賀本多家」",
       "start": "2026-09-18",
       "end": "2026-12-15",
-      "url": "https://www.hot-ishikawa.jp/kenrokuen-bunkanomori/event/detail_31092.html",
+      "url": "https://www.j-muse.or.jp/introduction/detail/?mid=2325",
       "free": false,
       "kind": "展覧会",
       "checked": "2026-12-11"
@@ -722,7 +722,7 @@
     {
       "id": "e26",
       "facilityId": "fukuinat",
-      "title": "アンモナイト －ヒツジの角が貝になる－",
+      "title": "企画展「アンモナイト -ヒツジの角が貝になる-」(自然史博物館)",
       "start": "2026-12-11",
       "end": "2027-02-07",
       "url": "https://www.city.fukui.lg.jp/kankou/kankou/jouhou/p073576.html",
@@ -733,10 +733,10 @@
     {
       "id": "nakamura-2026-12-15",
       "facilityId": "nakamura",
-      "title": "工芸にみる雪月花 ～日本の美を愉しむ～",
+      "title": "企画展「工芸にみる雪月花~日本の美を愉しむ~」",
       "start": "2026-12-15",
       "end": "2027-03-07",
-      "url": "https://www.kanazawa-museum.jp/nakamura/exhibit/index.html",
+      "url": "https://manabi-kanazawa.jp/archives/news/7781",
       "kind": "展覧会",
       "free": false,
       "checked": "2026-12-11"
@@ -744,10 +744,10 @@
     {
       "id": "gold-2026-12-12",
       "facilityId": "gold",
-      "title": "キラリ、冬。福のかがやき",
+      "title": "令和8年度冬季コレクション展「キラリ、冬。福のかがやき」",
       "start": "2026-12-12",
       "end": "2027-03-07",
-      "url": "https://www.kanazawa-museum.jp/kinpaku/exhibit/index.htm",
+      "url": "https://www.j-muse.or.jp/introduction/detail/?mid=2278",
       "kind": "展覧会",
       "free": false,
       "checked": "2026-12-11"
@@ -766,10 +766,10 @@
     {
       "id": "arch-2026-11-07",
       "facilityId": "arch",
-      "title": "坂 茂と奥能登　災害支援の歩み",
+      "title": "第14回企画展「坂 茂と奥能登 災害支援の歩み」",
       "start": "2026-11-07",
       "end": "2027-05-09",
-      "url": "https://www.kanazawa-museum.jp/architecture/exhibition/index.html",
+      "url": "https://www.j-muse.or.jp/introduction/detail/?mid=5760",
       "kind": "展覧会",
       "free": false,
       "checked": "2026-12-11"
@@ -777,10 +777,10 @@
     {
       "id": "saisei-2026-11-14",
       "facilityId": "saisei",
-      "title": "犀星 書 俳句 -人は紙に字をかく-",
+      "title": "企画展「犀星 書 俳句 ―人は紙に字をかく―」",
       "start": "2026-11-14",
       "end": "2027-02-21",
-      "url": "https://www.kanazawa-museum.jp/saisei/",
+      "url": "https://manabi-kanazawa.jp/archives/event/8157",
       "kind": "展覧会",
       "free": false,
       "checked": "2026-12-11"
@@ -799,10 +799,10 @@
     {
       "id": "yumeji-2026-07-08",
       "facilityId": "yumeji",
-      "title": "アウト・オブ・民藝－夢二、湯けむり、ユートピア編",
+      "title": "特別展「アウト・オブ・民藝-夢二・湯けむり・ユートピア編-」",
       "start": "2026-07-08",
       "end": "2026-12-13",
-      "url": "https://www.kanazawa-museum.jp/yumeji/exhibit/index.html",
+      "url": "https://manabi-kanazawa.jp/archives/news/7781",
       "kind": "展覧会",
       "free": false,
       "checked": "2026-12-11"
@@ -1158,12 +1158,199 @@
       "free": false,
       "checked": "2026-12-11",
       "id": "auto-c67fd0c90f27d9ecd28d"
+    },
+    {
+      "facilityId": "castle",
+      "title": "企画展「新収蔵作品展」",
+      "start": "2026-12-12",
+      "end": "2027-04-11",
+      "url": "https://museums.toyamaken.jp/exhibition/%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%8c%e6%96%b0%e5%8f%8e%e8%94%b5%e4%bd%9c%e5%93%81%e5%b1%95%e3%80%8d/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-2ae1a8c2b2f50a9168cc"
+    },
+    {
+      "facilityId": "21",
+      "title": "PANCETTA 「縁→遠→演→円→延」 GOÉNプロジェクト",
+      "start": "2026-09-29",
+      "end": "2027-02-28",
+      "url": "https://manabi-kanazawa.jp/archives/news/7781",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-de86d424b9426a35ca8f"
+    },
+    {
+      "facilityId": "21",
+      "title": "金沢卯辰山工芸工房研修者作品展",
+      "start": "2027-03-17",
+      "end": "2027-03-21",
+      "url": "https://manabi-kanazawa.jp/archives/news/7781",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-3a984a9eb7b2e684be87"
+    },
+    {
+      "facilityId": "ishibi",
+      "title": "前田育徳会尊経閣文庫分館 前田家の茶道具",
+      "start": "2026-12-12",
+      "end": "2027-01-24",
+      "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17400-4-2-3-3-3-3-3/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-fcb4c8f39d9f3c7f16c4"
+    },
+    {
+      "facilityId": "ishibi",
+      "title": "コレクション展:絵画・彫刻 優品選",
+      "start": "2026-12-12",
+      "end": "2027-01-24",
+      "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17400-4-2-3-3-3-3-3-2-2/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-b947a8eef0bffea1d177"
+    },
+    {
+      "facilityId": "ishibi",
+      "title": "コレクション展:書 近現代の書",
+      "start": "2026-12-12",
+      "end": "2027-01-24",
+      "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17400-4-2-3-3-3-3-3-2-3/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-c554b5c1b29f15d7e5f5"
+    },
+    {
+      "facilityId": "ishibi",
+      "title": "コレクション展:工芸 めでたいかたち、はなやかなもよう",
+      "start": "2026-12-12",
+      "end": "2027-01-24",
+      "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17400-4-2-3-3-3-3-3-2-3-2/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-da48ce4c7c4c6157dcf4"
+    },
+    {
+      "facilityId": "ishibi",
+      "title": "各種団体展 FREE 第51回全国高等学校総合文化祭 美術・工芸部門プレ大会",
+      "start": "2026-12-19",
+      "end": "2026-12-23",
+      "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17448-2/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-b7af1bbf44b3468e8481"
+    },
+    {
+      "facilityId": "minzoku",
+      "title": "着物で旗源平",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "url": "https://manabi-kanazawa.jp/archives/event/8227",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-970e3de4a884dc4de624"
+    },
+    {
+      "facilityId": "edo",
+      "title": "お正月飾りを手作りで",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "url": "https://manabi-kanazawa.jp/archives/event/8099",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-406ba76f0d80da9391b5"
+    },
+    {
+      "facilityId": "kutani",
+      "title": "特別展 九谷焼の春夏秋冬",
+      "start": "2026-10-17",
+      "end": "2027-01-17",
+      "url": "https://www.city.kaga.ishikawa.jp/ed/bunka_shinko/16804.html",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-2ab9acff022ed85fef77"
+    },
+    {
+      "facilityId": "kama",
+      "title": "秋期企画展 九谷吉田屋窯山代移窯200年記念 九谷焼吉田屋窯展",
+      "start": "2026-10-07",
+      "end": "2027-01-18",
+      "url": "https://www.city.kaga.ishikawa.jp/ed/bunka_shinko/16804.html",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-bfd02e2817b05f21a12c"
+    },
+    {
+      "facilityId": "kanazu",
+      "title": "akari image - あかり‘と’ 光の森 LIGHT IN NATURE",
+      "start": "2027-01-16",
+      "end": "2027-03-07",
+      "url": "javascript:alert('Coming This Winter');",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-8c5a0f75a984648bf898"
+    },
+    {
+      "facilityId": "fukuihist",
+      "title": "写真展「秀吉と越前の武将たち」",
+      "start": "2026-10-17",
+      "end": "2026-12-22",
+      "url": "https://www.j-muse.or.jp/introduction/detail/?mid=2370",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-6e9c7742ba34e2efb0a9"
+    },
+    {
+      "facilityId": "fukuihist",
+      "title": "寄贈記念公開「ナニモノ!?シャチホコ」",
+      "start": "2026-11-26",
+      "end": "2027-02-23",
+      "url": "https://www.j-muse.or.jp/introduction/detail/?mid=2370",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-f412905cf9ec79a67d7f"
+    },
+    {
+      "facilityId": "fukuiart",
+      "title": "Hello Kitty展 ーわたしが変わるとキティも変わるー",
+      "start": "2027-01-23",
+      "end": "2027-03-22",
+      "url": "https://fukui-kenbi.pref.fukui.lg.jp/exhibition/exhibition/archives/164",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-573e37ed3d45643af4cd"
+    },
+    {
+      "facilityId": "fukuiart",
+      "title": "ことば⇔え",
+      "start": "2027-03-31",
+      "end": "2027-04-25",
+      "url": "https://fukui-kenbi.pref.fukui.lg.jp/exhibition/exhibition/archives/143",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-11",
+      "id": "auto-bf9375f9f1212f1b30c4"
     }
   ],
   "checked": "2026-12-11",
-  "revision": 1796973704,
+  "revision": 1796974907,
   "collection": {
-    "attempted": "2026-12-11T16:21:44+09:00",
+    "attempted": "2026-12-11T16:41:47+09:00",
     "facilities": {
       "camera": {
         "status": "取得あり",
@@ -1171,7 +1358,25 @@
         "attempted": "2026-12-11",
         "detail": "富山県博物館協会"
       },
-      "suiboku": {
+      "toyamaart": {
+        "status": "取得あり",
+        "count": 6,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "science": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "tate": {
+        "status": "取得あり",
+        "count": 4,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "glass": {
         "status": "取得あり",
         "count": 1,
         "attempted": "2026-12-11",
@@ -1183,33 +1388,9 @@
         "attempted": "2026-12-11",
         "detail": "富山県博物館協会"
       },
-      "toyamaart": {
+      "plant": {
         "status": "取得あり",
-        "count": 6,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "glass": {
-        "status": "取得あり",
-        "count": 1,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "ehon": {
-        "status": "取得あり",
-        "count": 2,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "tate": {
-        "status": "取得あり",
-        "count": 4,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "tonami": {
-        "status": "取得あり",
-        "count": 2,
+        "count": 5,
         "attempted": "2026-12-11",
         "detail": "富山県博物館協会"
       },
@@ -1219,15 +1400,9 @@
         "attempted": "2026-12-11",
         "detail": "富山県博物館協会"
       },
-      "plant": {
+      "ehon": {
         "status": "取得あり",
-        "count": 5,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "takaoka": {
-        "status": "取得あり",
-        "count": 3,
+        "count": 2,
         "attempted": "2026-12-11",
         "detail": "富山県博物館協会"
       },
@@ -1237,139 +1412,152 @@
         "attempted": "2026-12-11",
         "detail": "富山県博物館協会"
       },
-      "science": {
+      "suiboku": {
         "status": "取得あり",
         "count": 1,
         "attempted": "2026-12-11",
         "detail": "富山県博物館協会"
       },
+      "takaoka": {
+        "status": "取得あり",
+        "count": 3,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "tonami": {
+        "status": "取得あり",
+        "count": 2,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
       "21": {
         "status": "取得あり",
-        "count": 11,
+        "count": 14,
         "attempted": "2026-12-11",
-        "detail": "公式ページ・対応形式のみ"
+        "detail": "まなびの広場・個別情報・まなびの広場・施設一覧・公式ページ"
       },
       "ishibi": {
-        "status": "情報未確認",
-        "count": 0,
+        "status": "取得あり",
+        "count": 7,
         "attempted": "2026-12-11",
-        "detail": "公式ページ・対応形式のみ"
+        "detail": "石川県立美術館・展覧会"
       },
       "rek": {
         "status": "情報未確認",
         "count": 0,
         "attempted": "2026-12-11",
-        "detail": "公式ページ・対応形式のみ"
+        "detail": "対応形式で日付付き情報なし"
       },
       "honda": {
-        "status": "取得エラー",
-        "count": 0,
+        "status": "取得あり",
+        "count": 1,
         "attempted": "2026-12-11",
-        "detail": "404 Client Error: Not Found Blog for url: http://www.honda-museum.jp/"
+        "detail": "日本博物館協会（公式取得失敗、代替あり）"
       },
       "daisetz": {
         "status": "取得エラー",
         "count": 0,
         "attempted": "2026-12-11",
-        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+        "detail": "代替情報なし / HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_A"
       },
       "minzoku": {
-        "status": "取得エラー",
-        "count": 0,
+        "status": "取得あり",
+        "count": 1,
         "attempted": "2026-12-11",
-        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+        "detail": "まなびの広場・個別情報（公式取得失敗、代替あり）"
       },
       "nakamura": {
-        "status": "取得エラー",
-        "count": 0,
+        "status": "取得あり",
+        "count": 1,
         "attempted": "2026-12-11",
-        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+        "detail": "まなびの広場・施設一覧（公式取得失敗、代替あり）"
       },
       "gold": {
-        "status": "取得エラー",
-        "count": 0,
+        "status": "取得あり",
+        "count": 1,
         "attempted": "2026-12-11",
-        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+        "detail": "日本博物館協会（公式取得失敗、代替あり）"
       },
       "phon": {
         "status": "取得エラー",
         "count": 0,
         "attempted": "2026-12-11",
-        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+        "detail": "代替情報なし / HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_A"
       },
       "saisei": {
-        "status": "取得エラー",
-        "count": 0,
+        "status": "取得あり",
+        "count": 1,
         "attempted": "2026-12-11",
-        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+        "detail": "まなびの広場・個別情報（公式取得失敗、代替あり）"
       },
       "ijin": {
         "status": "取得エラー",
         "count": 0,
         "attempted": "2026-12-11",
-        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+        "detail": "代替情報なし / HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_A"
       },
       "arch": {
-        "status": "取得エラー",
-        "count": 0,
+        "status": "取得あり",
+        "count": 1,
         "attempted": "2026-12-11",
-        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+        "detail": "日本博物館協会（公式取得失敗、代替あり）"
       },
       "yumeji": {
-        "status": "取得エラー",
-        "count": 0,
+        "status": "取得あり",
+        "count": 1,
         "attempted": "2026-12-11",
-        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+        "detail": "まなびの広場・施設一覧（公式取得失敗、代替あり）"
       },
       "edo": {
-        "status": "取得エラー",
-        "count": 0,
+        "status": "取得あり",
+        "count": 1,
         "attempted": "2026-12-11",
-        "detail": "HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAND"
+        "detail": "まなびの広場・個別情報（公式取得失敗、代替あり）"
       },
       "komatsu": {
         "status": "取得エラー",
         "count": 0,
         "attempted": "2026-12-11",
-        "detail": "HTTPSConnectionPool(host='komatsu-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='komats"
+        "detail": "代替情報なし / HTTPSConnectionPool(host='komatsu-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(hos"
       },
       "kutani": {
-        "status": "情報未確認",
-        "count": 0,
+        "status": "取得あり",
+        "count": 1,
         "attempted": "2026-12-11",
-        "detail": "公式ページ・対応形式のみ"
+        "detail": "加賀市・文化施設イベント"
       },
       "kama": {
-        "status": "情報未確認",
-        "count": 0,
+        "status": "取得あり",
+        "count": 1,
         "attempted": "2026-12-11",
-        "detail": "公式ページ・対応形式のみ"
+        "detail": "加賀市・文化施設イベント"
       },
       "kanazu": {
-        "status": "情報未確認",
-        "count": 0,
+        "status": "取得あり",
+        "count": 2,
         "attempted": "2026-12-11",
-        "detail": "公式ページ・対応形式のみ"
+        "detail": "金津創作の森・年間予定"
       },
       "fukuihist": {
-        "status": "情報未確認",
-        "count": 0,
+        "status": "取得あり",
+        "count": 2,
         "attempted": "2026-12-11",
-        "detail": "公式ページ・対応形式のみ"
+        "detail": "日本博物館協会"
       },
       "fukuiart": {
-        "status": "情報未確認",
-        "count": 0,
+        "status": "取得あり",
+        "count": 2,
         "attempted": "2026-12-11",
-        "detail": "公式ページ・対応形式のみ"
+        "detail": "福井県立美術館・展覧会"
       },
       "fukuinat": {
-        "status": "情報未確認",
-        "count": 0,
+        "status": "取得あり",
+        "count": 1,
         "attempted": "2026-12-11",
-        "detail": "公式ページ・対応形式のみ"
+        "detail": "福井市・企画展"
       }
     },
-    "method": "weekly-github-actions"
+    "method": "weekly-github-actions-v2.1",
+    "sourceErrors": {}
   }
 }
