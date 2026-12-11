@@ -1296,7 +1296,7 @@
       "title": "akari image - あかり‘と’ 光の森 LIGHT IN NATURE",
       "start": "2027-01-16",
       "end": "2027-03-07",
-      "url": "javascript:alert('Coming This Winter');",
+      "url": "https://sosaku.jp/event/schedule/",
       "kind": "展覧会",
       "free": false,
       "checked": "2026-12-11",
@@ -1348,31 +1348,25 @@
     }
   ],
   "checked": "2026-12-11",
-  "revision": 1796974907,
+  "revision": 1796976163,
   "collection": {
-    "attempted": "2026-12-11T16:41:47+09:00",
+    "attempted": "2026-12-11T17:02:43+09:00",
     "facilities": {
-      "camera": {
-        "status": "取得あり",
-        "count": 3,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "toyamaart": {
-        "status": "取得あり",
-        "count": 6,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "science": {
-        "status": "取得あり",
-        "count": 1,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
       "tate": {
         "status": "取得あり",
         "count": 4,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "shinminato": {
+        "status": "取得あり",
+        "count": 2,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "takaoka": {
+        "status": "取得あり",
+        "count": 3,
         "attempted": "2026-12-11",
         "detail": "富山県博物館協会"
       },
@@ -1382,7 +1376,13 @@
         "attempted": "2026-12-11",
         "detail": "富山県博物館協会"
       },
-      "shinminato": {
+      "toyamaart": {
+        "status": "取得あり",
+        "count": 6,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "ehon": {
         "status": "取得あり",
         "count": 2,
         "attempted": "2026-12-11",
@@ -1400,7 +1400,19 @@
         "attempted": "2026-12-11",
         "detail": "富山県博物館協会"
       },
-      "ehon": {
+      "suiboku": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "science": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-11",
+        "detail": "富山県博物館協会"
+      },
+      "tonami": {
         "status": "取得あり",
         "count": 2,
         "attempted": "2026-12-11",
@@ -1412,21 +1424,9 @@
         "attempted": "2026-12-11",
         "detail": "富山県博物館協会"
       },
-      "suiboku": {
-        "status": "取得あり",
-        "count": 1,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "takaoka": {
+      "camera": {
         "status": "取得あり",
         "count": 3,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "tonami": {
-        "status": "取得あり",
-        "count": 2,
         "attempted": "2026-12-11",
         "detail": "富山県博物館協会"
       },
@@ -1533,10 +1533,10 @@
         "detail": "加賀市・文化施設イベント"
       },
       "kanazu": {
-        "status": "取得あり",
-        "count": 2,
+        "status": "取得エラー",
+        "count": 0,
         "attempted": "2026-12-11",
-        "detail": "金津創作の森・年間予定"
+        "detail": "代替情報なし / HTTPSConnectionPool(host='sosaku.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='sosak"
       },
       "fukuihist": {
         "status": "取得あり",
@@ -1557,7 +1557,11 @@
         "detail": "福井市・企画展"
       }
     },
-    "method": "weekly-github-actions-v2.1",
-    "sourceErrors": {}
+    "method": "weekly-github-actions-v2.2",
+    "sourceErrors": {
+      "kanazu": [
+        "金津創作の森・年間予定: HTTPSConnectionPool(host='sosaku.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='sosaku.jp', port=443) at 0x70da6c29fe90>, 'Connection to sosaku.jp timed out. (connect timeout=12)'))"
+      ]
+    }
   }
 }
