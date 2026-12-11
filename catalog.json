@@ -24,7 +24,8 @@
       "lon": 136.6621,
       "url": "https://www.ishibi.pref.ishikawa.jp/",
       "hidden": false,
-      "indoor": true
+      "indoor": true,
+      "hoursUrl": "https://www.ishibi.pref.ishikawa.jp/guide/hours/"
     },
     {
       "id": "rek",
@@ -37,7 +38,10 @@
       "lon": 136.6637,
       "url": "https://www.ishikawa-rekihaku.jp/",
       "hidden": false,
-      "indoor": true
+      "indoor": true,
+      "permanent": "石川の歴史・民俗を紹介する常設展示",
+      "permanentUrl": "https://ishikawa-rekihaku.jp/exhibition/collection.html",
+      "hoursUrl": "https://ishikawa-rekihaku.jp/info/"
     },
     {
       "id": "honda",
@@ -441,6 +445,1286 @@
       "url": "https://www.city.fukui.lg.jp/kankou/kankou/jouhou/p073576.html",
       "hidden": true,
       "indoor": true
+    },
+    {
+      "id": "v3-001",
+      "name": "泉鏡花記念館",
+      "city": "金沢市",
+      "region": "石川",
+      "category": "文学・哲学",
+      "minutes": 20,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.kanazawa-museum.jp/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "manabi"
+    },
+    {
+      "id": "v3-002",
+      "name": "徳田秋聲記念館",
+      "city": "金沢市",
+      "region": "石川",
+      "category": "文学・哲学",
+      "minutes": 20,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.kanazawa-museum.jp/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "manabi"
+    },
+    {
+      "id": "v3-003",
+      "name": "金沢文芸館",
+      "city": "金沢市",
+      "region": "石川",
+      "category": "文学・哲学",
+      "minutes": 20,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.kanazawa-museum.jp/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "manabi"
+    },
+    {
+      "id": "v3-004",
+      "name": "前田土佐守家資料館",
+      "city": "金沢市",
+      "region": "石川",
+      "category": "歴史・郷土",
+      "minutes": 20,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.kanazawa-museum.jp/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "manabi"
+    },
+    {
+      "id": "v3-005",
+      "name": "金沢市老舗記念館",
+      "city": "金沢市",
+      "region": "石川",
+      "category": "歴史・郷土",
+      "minutes": 20,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.kanazawa-museum.jp/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "manabi"
+    },
+    {
+      "id": "v3-006",
+      "name": "成巽閣",
+      "city": "金沢市",
+      "region": "石川",
+      "category": "建築・庭園",
+      "minutes": 20,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.seisonkaku.com/",
+      "hidden": false,
+      "indoor": false,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-007",
+      "name": "金沢大学資料館",
+      "city": "金沢市",
+      "region": "石川",
+      "category": "歴史・郷土",
+      "minutes": 30,
+      "lat": null,
+      "lon": null,
+      "url": "https://museum.w3.kanazawa-u.ac.jp/",
+      "hidden": true,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-008",
+      "name": "石川県西田幾多郎記念哲学館",
+      "city": "かほく市",
+      "region": "石川",
+      "category": "文学・哲学",
+      "minutes": 40,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.nishidatetsugakukan.org/",
+      "hidden": true,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-009",
+      "name": "小松市立博物館",
+      "city": "小松市",
+      "region": "石川",
+      "category": "歴史・郷土",
+      "minutes": 50,
+      "lat": null,
+      "lon": null,
+      "url": "https://komatsu-museum.jp/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-010",
+      "name": "小松市立本陣記念美術館",
+      "city": "小松市",
+      "region": "石川",
+      "category": "美術・写真",
+      "minutes": 50,
+      "lat": null,
+      "lon": null,
+      "url": "https://komatsu-museum.jp/",
+      "hidden": false,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-011",
+      "name": "日本自動車博物館",
+      "city": "小松市",
+      "region": "石川",
+      "category": "科学・産業",
+      "minutes": 55,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.motorcar-museum.jp/",
+      "hidden": false,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-012",
+      "name": "石川県立白山ろく民俗資料館",
+      "city": "白山市",
+      "region": "石川",
+      "category": "歴史・郷土",
+      "minutes": 50,
+      "lat": null,
+      "lon": null,
+      "url": "https://museum.bunka.go.jp/?id=1",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-013",
+      "name": "白山市立博物館",
+      "city": "白山市",
+      "region": "石川",
+      "category": "歴史・郷土",
+      "minutes": 30,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.hakusan-museum.jp/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-014",
+      "name": "白山市立松任中川一政記念美術館",
+      "city": "白山市",
+      "region": "石川",
+      "category": "美術・写真",
+      "minutes": 30,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.hakusan-museum.jp/",
+      "hidden": false,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-015",
+      "name": "石川県ふれあい昆虫館",
+      "city": "白山市",
+      "region": "石川",
+      "category": "自然",
+      "minutes": 40,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.furekon.jp/",
+      "hidden": false,
+      "indoor": false,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-016",
+      "name": "能美市九谷焼美術館「五彩館」",
+      "city": "能美市",
+      "region": "石川",
+      "category": "伝統工芸",
+      "minutes": 45,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.kutaniyaki.or.jp/",
+      "hidden": true,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-017",
+      "name": "能美ふるさとミュージアム",
+      "city": "能美市",
+      "region": "石川",
+      "category": "歴史・郷土",
+      "minutes": 45,
+      "lat": null,
+      "lon": null,
+      "url": "https://museum.bunka.go.jp/?id=1",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-018",
+      "name": "いしかわ動物園",
+      "city": "能美市",
+      "region": "石川",
+      "category": "自然",
+      "minutes": 45,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.ishikawazoo.jp/",
+      "hidden": false,
+      "indoor": false,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-019",
+      "name": "加賀市中谷宇吉郎雪の科学館",
+      "city": "加賀市",
+      "region": "石川",
+      "category": "科学・産業",
+      "minutes": 65,
+      "lat": null,
+      "lon": null,
+      "url": "https://yukinokagakukan.kagashi-ss.com/",
+      "hidden": false,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-020",
+      "name": "加賀市美術館",
+      "city": "加賀市",
+      "region": "石川",
+      "category": "美術・写真",
+      "minutes": 65,
+      "lat": null,
+      "lon": null,
+      "url": "https://kagabi.kagashi-ss.com/",
+      "hidden": false,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-021",
+      "name": "無限庵",
+      "city": "加賀市",
+      "region": "石川",
+      "category": "建築・庭園",
+      "minutes": 75,
+      "lat": null,
+      "lon": null,
+      "url": "https://mugenan.com/",
+      "hidden": false,
+      "indoor": false,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-022",
+      "name": "羽咋市歴史民俗資料館",
+      "city": "羽咋市",
+      "region": "石川",
+      "category": "歴史・郷土",
+      "minutes": 60,
+      "lat": null,
+      "lon": null,
+      "url": "https://museum.bunka.go.jp/?id=1",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-023",
+      "name": "石川県七尾美術館",
+      "city": "七尾市",
+      "region": "石川",
+      "category": "美術・写真",
+      "minutes": 90,
+      "lat": null,
+      "lon": null,
+      "url": "https://nanao-art-museum.jp/",
+      "hidden": false,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-024",
+      "name": "石川県能登島ガラス美術館",
+      "city": "七尾市",
+      "region": "石川",
+      "category": "伝統工芸",
+      "minutes": 100,
+      "lat": null,
+      "lon": null,
+      "url": "https://nanao-af.jp/",
+      "hidden": true,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-025",
+      "name": "のとじま臨海公園水族館",
+      "city": "七尾市",
+      "region": "石川",
+      "category": "自然",
+      "minutes": 100,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.notoaqua.jp/",
+      "hidden": false,
+      "indoor": false,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-026",
+      "name": "石川県輪島漆芸美術館",
+      "city": "輪島市",
+      "region": "石川",
+      "category": "伝統工芸",
+      "minutes": 135,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.art.city.wajima.ishikawa.jp/",
+      "hidden": true,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "other"
+    },
+    {
+      "id": "v3-027",
+      "name": "朝日町立ふるさと美術館",
+      "city": "朝日町",
+      "region": "富山",
+      "category": "美術・写真",
+      "minutes": 130,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/eaam001/",
+      "hidden": false,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-028",
+      "name": "朝日町埋蔵文化財保存活用施設　まいぶんKAN",
+      "city": "朝日町",
+      "region": "富山",
+      "category": "歴史・郷土",
+      "minutes": 130,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/eahm078/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-029",
+      "name": "百河豚美術館",
+      "city": "朝日町",
+      "region": "富山",
+      "category": "美術・写真",
+      "minutes": 130,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/eaam002/",
+      "hidden": false,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-030",
+      "name": "魚津水族博物館（魚津水族館）",
+      "city": "魚津市",
+      "region": "富山",
+      "category": "自然",
+      "minutes": 110,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/eazb011/",
+      "hidden": false,
+      "indoor": false,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-031",
+      "name": "魚津埋没林博物館",
+      "city": "魚津市",
+      "region": "富山",
+      "category": "自然",
+      "minutes": 110,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/easn010/",
+      "hidden": false,
+      "indoor": false,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-032",
+      "name": "魚津歴史民俗博物館",
+      "city": "魚津市",
+      "region": "富山",
+      "category": "歴史・郷土",
+      "minutes": 110,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/eahm012/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-033",
+      "name": "うなづき友学館（黒部市歴史民俗資料館）",
+      "city": "黒部市",
+      "region": "富山",
+      "category": "歴史・郷土",
+      "minutes": 120,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/eahm004/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-034",
+      "name": "黒部市美術館",
+      "city": "黒部市",
+      "region": "富山",
+      "category": "美術・写真",
+      "minutes": 120,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/eaam008/",
+      "hidden": false,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-035",
+      "name": "黒部市吉田科学館",
+      "city": "黒部市",
+      "region": "富山",
+      "category": "科学・産業",
+      "minutes": 120,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/easn007/",
+      "hidden": false,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-036",
+      "name": "セレネ美術館",
+      "city": "黒部市",
+      "region": "富山",
+      "category": "美術・写真",
+      "minutes": 135,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/eaam006/",
+      "hidden": false,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-037",
+      "name": "立山町歴史交流ステーション日なた",
+      "city": "立山町",
+      "region": "富山",
+      "category": "歴史・郷土",
+      "minutes": 110,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/eahm017/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-038",
+      "name": "富山県［立山博物館］",
+      "city": "立山町",
+      "region": "富山",
+      "category": "歴史・郷土",
+      "minutes": 120,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/eahm018/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-039",
+      "name": "富山市大山歴史民俗資料館",
+      "city": "富山市",
+      "region": "富山",
+      "category": "歴史・郷土",
+      "minutes": 100,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/cehm037/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-040",
+      "name": "滑川市立博物館",
+      "city": "滑川市",
+      "region": "富山",
+      "category": "歴史・郷土",
+      "minutes": 105,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/eahm014/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-041",
+      "name": "西田美術館",
+      "city": "上市町",
+      "region": "富山",
+      "category": "美術・写真",
+      "minutes": 105,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/eaam015/",
+      "hidden": false,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-042",
+      "name": "入善町 下山芸術の森 発電所美術館",
+      "city": "入善町",
+      "region": "富山",
+      "category": "美術・写真",
+      "minutes": 125,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/eaam003/",
+      "hidden": false,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-043",
+      "name": "ほたるいかミュージアム",
+      "city": "滑川市",
+      "region": "富山",
+      "category": "自然",
+      "minutes": 105,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/easn013/",
+      "hidden": false,
+      "indoor": false,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-044",
+      "name": "富山市猪谷関所館",
+      "city": "富山市",
+      "region": "富山",
+      "category": "歴史・郷土",
+      "minutes": 100,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/cehm044/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-045",
+      "name": "ギャルリ・ミレー",
+      "city": "富山市",
+      "region": "富山",
+      "category": "美術・写真",
+      "minutes": 85,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/ceam073/",
+      "hidden": false,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-046",
+      "name": "桂樹舎和紙文庫",
+      "city": "富山市",
+      "region": "富山",
+      "category": "伝統工芸",
+      "minutes": 90,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/cehm040/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-047",
+      "name": "高志の国文学館",
+      "city": "富山市",
+      "region": "富山",
+      "category": "文学・哲学",
+      "minutes": 85,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/cehm069/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-048",
+      "name": "秋水美術館",
+      "city": "富山市",
+      "region": "富山",
+      "category": "美術・写真",
+      "minutes": 85,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/ceam076/",
+      "hidden": false,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-049",
+      "name": "富山県埋蔵文化財センター",
+      "city": "富山市",
+      "region": "富山",
+      "category": "歴史・郷土",
+      "minutes": 85,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/cehm033/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-050",
+      "name": "富山県民会館美術館",
+      "city": "富山市",
+      "region": "富山",
+      "category": "美術・写真",
+      "minutes": 85,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/ceam025/",
+      "hidden": false,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-051",
+      "name": "富山県立イタイイタイ病資料館",
+      "city": "富山市",
+      "region": "富山",
+      "category": "歴史・郷土",
+      "minutes": 85,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/cehm080/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-052",
+      "name": "富山市民俗民芸村",
+      "city": "富山市",
+      "region": "富山",
+      "category": "歴史・郷土",
+      "minutes": 85,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/cehm032/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-053",
+      "name": "富山市八尾曳山展示館",
+      "city": "富山市",
+      "region": "富山",
+      "category": "歴史・郷土",
+      "minutes": 90,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/cehm041/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-054",
+      "name": "高岡市美術館",
+      "city": "高岡市",
+      "region": "富山",
+      "category": "美術・写真",
+      "minutes": 65,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/nwam049/",
+      "hidden": false,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-055",
+      "name": "高岡市福岡歴史民俗資料館",
+      "city": "高岡市",
+      "region": "富山",
+      "category": "歴史・郷土",
+      "minutes": 55,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/nwhm053/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-056",
+      "name": "氷見市立博物館",
+      "city": "氷見市",
+      "region": "富山",
+      "category": "歴史・郷土",
+      "minutes": 75,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/nwhm055/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-057",
+      "name": "氷見市海浜植物園",
+      "city": "氷見市",
+      "region": "富山",
+      "category": "自然",
+      "minutes": 75,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/nwzb056/",
+      "hidden": false,
+      "indoor": false,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-058",
+      "name": "井波彫刻総合会館",
+      "city": "南砺市",
+      "region": "富山",
+      "category": "伝統工芸",
+      "minutes": 60,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/swam066/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-059",
+      "name": "小矢部市美術館　アートハウスおやべ",
+      "city": "小矢部市",
+      "region": "富山",
+      "category": "美術・写真",
+      "minutes": 45,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/nwam077/",
+      "hidden": false,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-060",
+      "name": "砺波郷土資料館",
+      "city": "砺波市",
+      "region": "富山",
+      "category": "歴史・郷土",
+      "minutes": 55,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/swhm059/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-061",
+      "name": "となみ散居村ミュージアム",
+      "city": "砺波市",
+      "region": "富山",
+      "category": "歴史・郷土",
+      "minutes": 55,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/swhm061/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-062",
+      "name": "南砺市立福光美術館",
+      "city": "南砺市",
+      "region": "富山",
+      "category": "美術・写真",
+      "minutes": 50,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/swam065/",
+      "hidden": false,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-063",
+      "name": "南砺市埋蔵文化財センター",
+      "city": "南砺市",
+      "region": "富山",
+      "category": "歴史・郷土",
+      "minutes": 55,
+      "lat": null,
+      "lon": null,
+      "url": "https://museums.toyamaken.jp/museum/swhm068/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "toyama"
+    },
+    {
+      "id": "v3-064",
+      "name": "吉崎御坊蓮如上人記念館",
+      "city": "あわら市",
+      "region": "福井",
+      "category": "歴史・郷土",
+      "minutes": 85,
+      "lat": null,
+      "lon": null,
+      "url": "https://honganjifoundation.org/",
+      "hidden": true,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "fukui"
+    },
+    {
+      "id": "v3-065",
+      "name": "あわら市郷土歴史資料館",
+      "city": "あわら市",
+      "region": "福井",
+      "category": "歴史・郷土",
+      "minutes": 85,
+      "lat": null,
+      "lon": null,
+      "url": "https://fukui-archive.com/museums/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "fukui"
+    },
+    {
+      "id": "v3-066",
+      "name": "越前市武生公会堂記念館",
+      "city": "越前市",
+      "region": "福井",
+      "category": "歴史・郷土",
+      "minutes": 130,
+      "lat": null,
+      "lon": null,
+      "url": "https://fukui-archive.com/museums/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "fukui"
+    },
+    {
+      "id": "v3-067",
+      "name": "大野市歴史博物館",
+      "city": "大野市",
+      "region": "福井",
+      "category": "歴史・郷土",
+      "minutes": 140,
+      "lat": null,
+      "lon": null,
+      "url": "https://fukui-archive.com/museums/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "fukui"
+    },
+    {
+      "id": "v3-068",
+      "name": "福井県立若狭歴史博物館",
+      "city": "小浜市",
+      "region": "福井",
+      "category": "歴史・郷土",
+      "minutes": 180,
+      "lat": null,
+      "lon": null,
+      "url": "https://wakahaku.pref.fukui.lg.jp/",
+      "hidden": true,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "fukui"
+    },
+    {
+      "id": "v3-069",
+      "name": "勝山城博物館",
+      "city": "勝山市",
+      "region": "福井",
+      "category": "歴史・郷土",
+      "minutes": 115,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.katsuyamajyou.com/",
+      "hidden": true,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "fukui"
+    },
+    {
+      "id": "v3-070",
+      "name": "福井県立恐竜博物館",
+      "city": "勝山市",
+      "region": "福井",
+      "category": "自然",
+      "minutes": 115,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.dinosaur.pref.fukui.jp/",
+      "hidden": false,
+      "indoor": false,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "fukui"
+    },
+    {
+      "id": "v3-071",
+      "name": "坂井市龍翔博物館",
+      "city": "坂井市",
+      "region": "福井",
+      "category": "歴史・郷土",
+      "minutes": 95,
+      "lat": null,
+      "lon": null,
+      "url": "https://ryusho-museum.jp/",
+      "hidden": true,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "fukui"
+    },
+    {
+      "id": "v3-072",
+      "name": "鯖江市まなべの館",
+      "city": "鯖江市",
+      "region": "福井",
+      "category": "歴史・郷土",
+      "minutes": 125,
+      "lat": null,
+      "lon": null,
+      "url": "https://fukui-archive.com/museums/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "fukui"
+    },
+    {
+      "id": "v3-073",
+      "name": "敦賀市立博物館",
+      "city": "敦賀市",
+      "region": "福井",
+      "category": "歴史・郷土",
+      "minutes": 155,
+      "lat": null,
+      "lon": null,
+      "url": "https://tsuruga-municipal-museum.jp/",
+      "hidden": true,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "fukui"
+    },
+    {
+      "id": "v3-074",
+      "name": "福井県立こども歴史文化館",
+      "city": "福井市",
+      "region": "福井",
+      "category": "歴史・郷土",
+      "minutes": 105,
+      "lat": null,
+      "lon": null,
+      "url": "https://fukui-archive.com/museums/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "fukui"
+    },
+    {
+      "id": "v3-075",
+      "name": "福井市美術館（アートラボふくい）",
+      "city": "福井市",
+      "region": "福井",
+      "category": "美術・写真",
+      "minutes": 105,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.art.museum.city.fukui.fukui.jp/",
+      "hidden": false,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "fukui"
+    },
+    {
+      "id": "v3-076",
+      "name": "福井市立郷土歴史博物館",
+      "city": "福井市",
+      "region": "福井",
+      "category": "歴史・郷土",
+      "minutes": 105,
+      "lat": null,
+      "lon": null,
+      "url": "https://www.history.museum.city.fukui.fukui.jp/",
+      "hidden": true,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "fukui"
+    },
+    {
+      "id": "v3-077",
+      "name": "福井県立一乗谷朝倉氏遺跡博物館",
+      "city": "福井市",
+      "region": "福井",
+      "category": "歴史・郷土",
+      "minutes": 110,
+      "lat": null,
+      "lon": null,
+      "url": "https://asakura-museum.pref.fukui.lg.jp/",
+      "hidden": true,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "fukui"
+    },
+    {
+      "id": "v3-078",
+      "name": "若狭三方縄文博物館",
+      "city": "若狭町",
+      "region": "福井",
+      "category": "歴史・郷土",
+      "minutes": 175,
+      "lat": null,
+      "lon": null,
+      "url": "https://fukui-archive.com/museums/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "fukui"
+    },
+    {
+      "id": "v3-079",
+      "name": "福井県年縞博物館",
+      "city": "若狭町",
+      "region": "福井",
+      "category": "科学・産業",
+      "minutes": 175,
+      "lat": null,
+      "lon": null,
+      "url": "https://varve-museum.pref.fukui.lg.jp/",
+      "hidden": false,
+      "indoor": true,
+      "directory": false,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "fukui"
+    },
+    {
+      "id": "v3-080",
+      "name": "若狭町歴史文化館",
+      "city": "若狭町",
+      "region": "福井",
+      "category": "歴史・郷土",
+      "minutes": 180,
+      "lat": null,
+      "lon": null,
+      "url": "https://fukui-archive.com/museums/",
+      "hidden": true,
+      "indoor": true,
+      "directory": true,
+      "timeEstimate": "市町村単位の概算",
+      "sourceGroup": "fukui"
     }
   ],
   "events": [
@@ -453,7 +1737,7 @@
       "url": "https://www.kanazawa21.jp/exhibition/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e2",
@@ -464,7 +1748,7 @@
       "url": "https://www.kanazawa21.jp/exhibition/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e3",
@@ -475,7 +1759,7 @@
       "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17400-4-2-3-3-3-3-3-2/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e4",
@@ -486,7 +1770,7 @@
       "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17448-3/",
       "free": true,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e5",
@@ -508,7 +1792,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e3%83%95%e3%82%a3%e3%83%b3%e3%83%a9%e3%83%b3%e3%83%89-%e3%82%b9%e3%83%94%e3%83%aa%e3%83%83%e3%83%88-%e3%82%b5%e3%82%a6%e3%83%8a/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e7",
@@ -519,7 +1803,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3%e3%83%bb%e3%82%b3%e3%83%ac%e3%82%af%e3%82%b7%e3%83%a7%e3%83%b3%e5%b1%95iii%e6%9c%9f-3/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e8",
@@ -530,7 +1814,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e3%81%a4%e3%81%90-mina-perhonen/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e9",
@@ -541,7 +1825,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e5%af%8c%e5%b1%b1%e7%9c%8c%e7%be%8e%e8%a1%93%e9%a4%a8%e9%96%8b%e9%a4%a810%e5%91%a8%e5%b9%b4%e8%a8%98%e5%bf%b5%e3%80%80%e3%82%b7%e3%83%b3%e3%82%b7%e3%83%8a%e3%83%86%e3%82%a3%e7%be%8e%e8%a1%93%e9%a4%a8/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e10",
@@ -552,7 +1836,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e3%81%a1%e3%82%87%e3%81%a3%e3%81%a8%e3%81%a0%e3%81%91%e3%82%8f%e3%81%8b%e3%82%8b%e6%97%a5%e6%9c%ac%e7%be%8e%e8%a1%93%ef%bd%9e%e6%b0%b4%e5%a2%a8%e7%be%8e%e8%a1%93%e9%a4%a8%e7%b7%a8%ef%bd%9e/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e11",
@@ -563,7 +1847,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%8c%e7%b5%b5%e8%91%89%e6%9b%b8%e3%81%a8%e5%86%99%e7%9c%9f%e3%81%ae%e5%af%8c%e5%b1%b1%e3%80%8d/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e12",
@@ -585,7 +1869,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%8c%e3%81%bf%e3%81%a6%e3%81%bf%e3%81%a6%ef%bc%81%e8%ba%ab%e8%bf%91%e3%81%ab%e3%81%8f%e3%82%89%e3%81%99%e9%b3%a5%e3%81%9f%e3%81%a1%e3%80%8d/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e14",
@@ -596,7 +1880,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e3%83%a6%e3%83%8d%e3%82%b9%e3%82%b3%e7%84%a1%e5%bd%a2%e6%96%87%e5%8c%96%e9%81%ba%e7%94%a3%e7%99%bb%e9%8c%b2%e8%a8%98%e5%bf%b5%e7%89%b9%e5%88%a5%e5%b1%95%e3%80%8c%e6%94%be%e7%94%9f%e6%b4%a5%e5%85%ab/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e15",
@@ -607,7 +1891,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e4%b8%ad%e8%b0%b7%e9%9d%96%e5%bd%a6%e7%b5%b5%e6%9c%ac%e5%8e%9f%e7%94%bb%e5%b1%95%e3%80%80101%e5%8f%b7/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e16",
@@ -618,7 +1902,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e7%ac%ac22%e5%9b%9e%e7%a0%ba%e6%b3%a2%e5%b8%82%e7%be%8e%e8%a1%93%e5%b1%95/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e17",
@@ -629,7 +1913,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e9%a4%a8%e8%94%b5%e5%93%81%e5%b1%95%e3%80%8c%e6%96%b0%e8%b3%87%e6%96%99%e5%b1%95%e3%80%8d/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e18",
@@ -640,7 +1924,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e7%89%b9%e5%88%a5%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%80%e6%8a%98%e5%8f%a3%e4%bf%a1%e5%a4%ab%e3%81%a8%e3%80%8e%e6%ad%bb%e8%80%85%e3%81%ae%e6%9b%b8%e3%80%8f%e3%81%a8%e4%b8%87%e8%91%89%e3%81%b3%e3%81%a8/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e19",
@@ -651,7 +1935,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e9%ab%98%e6%a9%8b%e6%95%ac%e5%b8%82-%e5%86%99%e7%9c%9f%e5%b1%95%e3%80%8c%e7%ab%8b%e5%b1%b1%e3%83%bb%e5%89%b1%e3%83%bb%e8%96%ac%e5%b8%ab%e5%b2%b3%e3%80%8d/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e20",
@@ -662,7 +1946,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e8%8a%b1%e3%81%a8%e7%b7%91%e3%81%ae%e3%82%b3%e3%83%b3%e3%82%af%e3%83%bc%e3%83%ab%e5%85%a5%e8%b3%9e%e4%bd%9c%e5%93%81%e5%b1%95-5/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e21",
@@ -673,7 +1957,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e7%89%b9%e5%88%a5%e5%b1%95%e3%80%8c%e7%ab%8b%e5%b1%b1%e3%81%8b%e3%82%89%e5%8d%97%e6%a5%b5%e3%81%b8%e2%80%95%e5%8d%97%e6%a5%b5%e8%a6%b3%e6%b8%ac70%e5%b9%b4%e3%81%ae%e5%a7%8b%e3%81%be%e3%82%8a%e3%81%a8/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e22",
@@ -684,7 +1968,7 @@
       "url": "https://sosaku.jp/event/2026/tsuchida/",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e23",
@@ -717,7 +2001,7 @@
       "url": "https://www.j-muse.or.jp/introduction/detail/?mid=2325",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "e26",
@@ -728,7 +2012,7 @@
       "url": "https://www.city.fukui.lg.jp/kankou/kankou/jouhou/p073576.html",
       "free": false,
       "kind": "展覧会",
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "nakamura-2026-12-15",
@@ -739,7 +2023,7 @@
       "url": "https://manabi-kanazawa.jp/archives/news/7781",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "gold-2026-12-12",
@@ -750,7 +2034,7 @@
       "url": "https://www.j-muse.or.jp/introduction/detail/?mid=2278",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "daisetz-2026-11-11",
@@ -772,7 +2056,7 @@
       "url": "https://www.j-muse.or.jp/introduction/detail/?mid=5760",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "saisei-2026-11-14",
@@ -783,7 +2067,7 @@
       "url": "https://manabi-kanazawa.jp/archives/event/8157",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "saisei-2027-01-16",
@@ -805,7 +2089,7 @@
       "url": "https://manabi-kanazawa.jp/archives/news/7781",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11"
+      "checked": "2026-12-12"
     },
     {
       "id": "daisetz-2026-12-26",
@@ -859,7 +2143,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e6%ad%a3%e6%9c%88%e7%89%b9%e5%88%a5%e5%b1%95%e7%a4%ba-5/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-613c62a32e8d79161785"
     },
     {
@@ -881,7 +2165,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e3%82%b3%e3%83%ac%e3%82%af%e3%82%b7%e3%83%a7%e3%83%b3%e5%b1%95iii%e6%9c%9f-%e6%96%b0%e5%8f%8e%e8%94%b5%e4%bd%9c%e5%93%81%e5%b1%95/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-e407b79a9a3dcbee337b"
     },
     {
@@ -892,7 +2176,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e3%82%b3%e3%83%ac%e3%82%af%e3%82%b7%e3%83%a7%e3%83%b3%e5%b1%95iii%e6%9c%9f-3/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-0fc5c26fd701dcc02167"
     },
     {
@@ -903,7 +2187,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e7%80%a7%e5%8f%a3%e4%bf%ae%e9%80%a0%e3%82%b3%e3%83%ac%e3%82%af%e3%82%b7%e3%83%a7%e3%83%b3%e5%b1%95iii%e6%9c%9f%e3%80%80%e3%82%b7%e3%83%a2%e3%83%b3%e3%83%bb%e3%82%b4%e3%83%bc%e3%83%ab%e3%83%89-2/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-3de6bb221cfd2424f8dd"
     },
     {
@@ -912,7 +2196,7 @@
       "start": "2026-04-01",
       "end": "2027-03-31",
       "url": "https://museums.toyamaken.jp/exhibition/%e5%b8%b8%e8%a8%ad%e5%b1%95%e3%80%8c%e9%ab%98%e5%b2%a1%e3%82%82%e3%81%ae%e3%81%8c%e3%81%9f%e3%82%8a%e2%80%95%e6%a5%bd%e3%81%97%e3%81%8f%e7%9f%a5%e3%82%8d%e3%81%86%ef%bc%81%e3%81%b2%e3%82%89%e3%82%81-5/",
-      "kind": "展覧会",
+      "kind": "常設展",
       "free": false,
       "checked": "2026-12-11",
       "id": "auto-eb2ecacd9ce2fe352c1a"
@@ -925,7 +2209,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e7%89%b9%e5%88%a5%e5%b1%95%e7%a4%ba%e3%80%8c%e7%ac%ac3%e5%9b%9e%e3%80%80%e8%97%a4%e5%8e%9f%e9%a4%a8%e9%95%b7%e3%81%8c%e9%81%b8%e3%81%b6%e3%80%80%e3%82%b9%e3%83%9e%e3%83%9b%e3%81%a7%e4%b8%87%e8%91%89/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-1a15a65cf7349bd8d60a"
     },
     {
@@ -936,7 +2220,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e4%bb%a4%e5%92%8c%ef%bc%98%e5%b9%b4%e5%ba%a6%e3%80%80%e6%a4%8d%e7%89%a9%e5%9c%92%e7%a0%94%e7%a9%b6%e7%99%ba%e8%a1%a8%e5%b1%95/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-84a8074f180cdd4d3c4a"
     },
     {
@@ -947,7 +2231,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e9%95%b7%e7%94%b0%e9%81%94%e6%98%8e-%e5%86%99%e7%9c%9f%e5%b1%95%e3%80%8c%e3%83%a2%e3%83%8e%e3%82%af%e3%83%ad%e3%81%ae%e4%b8%96%e7%95%8c%e3%81%a8%e5%85%89%e3%81%ae%e5%bd%a9%e3%80%8d/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-36b4bfa878cdf021a08f"
     },
     {
@@ -958,7 +2242,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e7%ac%ac29%e5%9b%9e-%e7%a7%81%e3%81%ae%e6%a4%8d%e7%89%a9%e5%86%99%e7%9c%9f%e5%b1%95/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-c8150a03df55bc6f5609"
     },
     {
@@ -969,7 +2253,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e5%86%99%e7%9c%9f%e5%b1%95%e3%80%8c%e7%b4%a0%e6%99%b4%e3%82%89%e3%81%97%e3%81%84%e8%87%aa%e7%84%b6%e3%82%92%e3%80%8d-5/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-8ab6339464e2b496696f"
     },
     {
@@ -980,7 +2264,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e3%81%a4%e3%81%8f%e3%82%8d%e3%81%86%ef%bc%81%e3%81%82%e3%81%9d%e3%81%bb%e3%81%86%ef%bc%81%e3%81%93%e3%81%a9%e3%82%82%e3%81%b3%e3%81%98%e3%82%85%e3%81%a4%e3%81%8b%e3%82%93%e3%80%80in-winter/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-07a7273efcb50d4df002"
     },
     {
@@ -991,7 +2275,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e7%ac%ac14%e5%9b%9e-%e6%96%b0%e6%98%a5%e3%82%ab%e3%83%88%e3%83%ac%e3%83%a4%e5%b1%95/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-e06078fe3d63b9c058cf"
     },
     {
@@ -1002,7 +2286,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e5%85%ac%e5%8b%9f%e5%86%99%e7%9c%9f%e5%b1%95%e3%80%8c%e3%83%ac%e3%83%b3%e3%82%ba%e3%81%8c%e8%a6%8b%e3%81%9f%e7%ab%8b%e5%b1%b1%e3%83%bb%e7%ab%8b%e5%b1%b1%e3%82%ab%e3%83%ab%e3%83%87%e3%83%a9%e2%80%95-6/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-eff4b790ee117adf00d0"
     },
     {
@@ -1013,7 +2297,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e7%ac%ac14%e5%9b%9e%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%ad%e3%83%bc%e3%82%ba%e5%b1%95/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-5ccf16c9b0581a779528"
     },
     {
@@ -1024,7 +2308,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e3%83%af%e3%83%b3%e3%83%80%e3%83%bc%e3%83%95%e3%82%a9%e3%83%88%e5%86%99%e7%9c%9f%e5%b1%952026-2027%e5%af%8c%e5%b1%b1%e7%9c%8c%e5%86%99%e7%9c%9f%e5%ae%b6%e5%8d%94%e4%bc%9a%e4%bd%9c%e5%93%81%e3%80%80/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-5f12e12a5f780e095be3"
     },
     {
@@ -1035,7 +2319,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e7%81%ab%e5%b1%b1%e5%8d%9a%e5%b7%a1%e5%9b%9e%e5%b1%95%e3%80%8c%e6%98%ad%e5%92%8c%e6%96%b0%e5%b1%b1%e3%81%ae%e7%89%a9%e8%aa%9e-%e2%80%95%e4%b8%89%e6%9d%be%e6%ad%a3%e5%a4%ab%e3%81%8b%e3%82%89%e4%b8%89/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-aa0fefee03a6cc315217"
     },
     {
@@ -1046,7 +2330,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%8c%e4%b8%b8%e5%b1%b1%e5%b9%b8%e4%b8%80%e3%81%ae%e4%bb%95%e4%ba%8b%e3%80%8d/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-9c8da76e7f3e2abcd9c8"
     },
     {
@@ -1057,7 +2341,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e3%81%8f%e3%81%95%e3%81%8b%e3%81%bf%e3%81%aa%e3%81%93x%e3%81%af%e3%81%97%e3%82%82%e3%81%a8%e3%81%bf%e3%81%8a%e7%b5%b5%e6%9c%ac%e3%81%ae%e4%b8%96%e7%95%8c%e3%80%80102%e5%8f%b7/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-1322f21f40b3dca87044"
     },
     {
@@ -1068,7 +2352,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e9%a4%a8%e8%94%b5%e5%93%81%e5%b1%95%e3%80%8c%e6%98%94%e3%81%ae%e9%81%93%e5%85%b7%e3%81%a8%e3%81%8f%e3%82%89%e3%81%97%e3%80%8d-11/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-b742df82529270130c3a"
     },
     {
@@ -1079,7 +2363,7 @@
       "url": "https://www.kanazawa21.jp/exhibition/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-9ed340c72058bfac3f48"
     },
     {
@@ -1090,7 +2374,7 @@
       "url": "https://www.kanazawa21.jp/exhibition/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-05458981b689b7d00dd7"
     },
     {
@@ -1101,7 +2385,7 @@
       "url": "https://www.kanazawa21.jp/exhibition/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-df5ff33ad1d1a7aafd94"
     },
     {
@@ -1112,7 +2396,7 @@
       "url": "https://www.kanazawa21.jp/exhibition/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-bbe2c28d8ee81f83387c"
     },
     {
@@ -1123,7 +2407,7 @@
       "url": "https://www.kanazawa21.jp/exhibition/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-2b000449d90963bd0fbe"
     },
     {
@@ -1134,7 +2418,7 @@
       "url": "https://www.kanazawa21.jp/exhibition/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-07e9b549ac057b1d3efc"
     },
     {
@@ -1145,7 +2429,7 @@
       "url": "https://www.kanazawa21.jp/exhibition/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-3d5e4c3ce119d3ccbd98"
     },
     {
@@ -1156,7 +2440,7 @@
       "url": "https://www.kanazawa21.jp/exhibition/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-c67fd0c90f27d9ecd28d"
     },
     {
@@ -1178,7 +2462,7 @@
       "url": "https://manabi-kanazawa.jp/archives/news/7781",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-de86d424b9426a35ca8f"
     },
     {
@@ -1189,7 +2473,7 @@
       "url": "https://manabi-kanazawa.jp/archives/news/7781",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-3a984a9eb7b2e684be87"
     },
     {
@@ -1200,7 +2484,7 @@
       "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17400-4-2-3-3-3-3-3/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-fcb4c8f39d9f3c7f16c4"
     },
     {
@@ -1211,7 +2495,7 @@
       "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17400-4-2-3-3-3-3-3-2-2/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-b947a8eef0bffea1d177"
     },
     {
@@ -1222,7 +2506,7 @@
       "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17400-4-2-3-3-3-3-3-2-3/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-c554b5c1b29f15d7e5f5"
     },
     {
@@ -1233,7 +2517,7 @@
       "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17400-4-2-3-3-3-3-3-2-3-2/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-da48ce4c7c4c6157dcf4"
     },
     {
@@ -1244,7 +2528,7 @@
       "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17448-2/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-b7af1bbf44b3468e8481"
     },
     {
@@ -1255,7 +2539,7 @@
       "url": "https://manabi-kanazawa.jp/archives/event/8227",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-970e3de4a884dc4de624"
     },
     {
@@ -1266,7 +2550,7 @@
       "url": "https://manabi-kanazawa.jp/archives/event/8099",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-406ba76f0d80da9391b5"
     },
     {
@@ -1277,7 +2561,7 @@
       "url": "https://www.city.kaga.ishikawa.jp/ed/bunka_shinko/16804.html",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-2ab9acff022ed85fef77"
     },
     {
@@ -1288,7 +2572,7 @@
       "url": "https://www.city.kaga.ishikawa.jp/ed/bunka_shinko/16804.html",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-bfd02e2817b05f21a12c"
     },
     {
@@ -1299,7 +2583,7 @@
       "url": "https://sosaku.jp/event/schedule/",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-8c5a0f75a984648bf898"
     },
     {
@@ -1310,7 +2594,7 @@
       "url": "https://www.j-muse.or.jp/introduction/detail/?mid=2370",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-6e9c7742ba34e2efb0a9"
     },
     {
@@ -1321,7 +2605,7 @@
       "url": "https://www.j-muse.or.jp/introduction/detail/?mid=2370",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-f412905cf9ec79a67d7f"
     },
     {
@@ -1332,7 +2616,7 @@
       "url": "https://fukui-kenbi.pref.fukui.lg.jp/exhibition/exhibition/archives/164",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-573e37ed3d45643af4cd"
     },
     {
@@ -1343,225 +2627,1170 @@
       "url": "https://fukui-kenbi.pref.fukui.lg.jp/exhibition/exhibition/archives/143",
       "kind": "展覧会",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-bf9375f9f1212f1b30c4"
+    },
+    {
+      "id": "v3-rek-0",
+      "facilityId": "rek",
+      "title": "れきはくゼミナール:下級実務役人からみる藩機構―加賀藩執筆役の分析(仮)―",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "url": "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026022706",
+      "kind": "講演",
+      "free": true,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "v3-rek-1",
+      "facilityId": "rek",
+      "title": "れきはくゼミナール:板碑にみる中世能登の宗教文化(仮)",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "url": "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026022706",
+      "kind": "講演",
+      "free": true,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "v3-rek-2",
+      "facilityId": "rek",
+      "title": "れきはくゼミナール:加賀守護富樫氏を追う",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "url": "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026022706",
+      "kind": "講演",
+      "free": true,
+      "checked": "2026-12-12"
+    },
+    {
+      "facilityId": "v3-054",
+      "title": "第13回クリエイティブ・たかおか〜未来に輝く 高岡市児童生徒作品展〜",
+      "start": "2026-12-19",
+      "end": "2027-01-11",
+      "url": "https://museums.toyamaken.jp/exhibition/%e7%ac%ac13%e5%9b%9e%e3%82%af%e3%83%aa%e3%82%a8%e3%82%a4%e3%83%86%e3%82%a3%e3%83%96%e3%83%bb%e3%81%9f%e3%81%8b%e3%81%8a%e3%81%8b%e3%80%9c%e6%9c%aa%e6%9d%a5%e3%81%ab%e8%bc%9d%e3%81%8f%e3%80%80%e9%ab%98/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-a9ec548f30b1b3cc3261"
+    },
+    {
+      "facilityId": "v3-059",
+      "title": "アートの実験空間2026-27 長田 堅二郎展",
+      "start": "2026-12-12",
+      "end": "2027-01-11",
+      "url": "https://museums.toyamaken.jp/exhibition/%e3%82%a2%e3%83%bc%e3%83%88%e3%81%ae%e5%ae%9f%e9%a8%93%e7%a9%ba%e9%96%932026-27%e3%80%80%e9%95%b7%e7%94%b0-%e5%a0%85%e4%ba%8c%e9%83%8e%e5%b1%95/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-d15f39d41b26eac4580f"
+    },
+    {
+      "facilityId": "v3-041",
+      "title": "収蔵作品 ハンガリー近代絵画展(後期)",
+      "start": "2026-12-05",
+      "end": "2027-01-24",
+      "url": "https://museums.toyamaken.jp/exhibition/%e5%8f%8e%e8%94%b5%e4%bd%9c%e5%93%81%e3%80%80%e3%83%8f%e3%83%b3%e3%82%ac%e3%83%aa%e3%83%bc%e8%bf%91%e4%bb%a3%e7%b5%b5%e7%94%bb%e5%b1%95%ef%bc%88%e5%be%8c%e6%9c%9f%ef%bc%89/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-92dec0dc09c5e9cc6a29"
+    },
+    {
+      "facilityId": "v3-047",
+      "title": "第3回 しあわせを伝えよう! 絵てがみ展",
+      "start": "2026-12-05",
+      "end": "2026-12-28",
+      "url": "https://museums.toyamaken.jp/exhibition/%e7%ac%ac%ef%bc%93%e5%9b%9e-%e3%81%97%e3%81%82%e3%82%8f%e3%81%9b%e3%82%92%e4%bc%9d%e3%81%88%e3%82%88%e3%81%86-%e7%b5%b5%e3%81%a6%e3%81%8c%e3%81%bf%e5%b1%95/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-eb03d438051b91cb8afb"
+    },
+    {
+      "facilityId": "v3-045",
+      "title": "企画展 池田衣絵 イラストレーション展「ある日の道草」",
+      "start": "2026-12-03",
+      "end": "2027-02-07",
+      "url": "https://museums.toyamaken.jp/exhibition/%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%80%e6%b1%a0%e7%94%b0%e8%a1%a3%e7%b5%b5%e3%80%80%e3%82%a4%e3%83%a9%e3%82%b9%e3%83%88%e3%83%ac%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3%e5%b1%95%e3%80%8c%e3%81%82%e3%82%8b/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-b429c80900ddcb41908c"
+    },
+    {
+      "facilityId": "v3-037",
+      "title": "長島勝正コレクション展 ―観光絵馬―(仮)",
+      "start": "2026-12-01",
+      "end": "2027-01-31",
+      "url": "https://museums.toyamaken.jp/exhibition/%e9%95%b7%e5%b3%b6%e5%8b%9d%e6%ad%a3%e3%82%b3%e3%83%ac%e3%82%af%e3%82%b7%e3%83%a7%e3%83%b3%e5%b1%95%e3%80%80%e2%80%95%e8%a6%b3%e5%85%89%e7%b5%b5%e9%a6%ac%e2%80%95%ef%bc%88%e4%bb%ae%ef%bc%89/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-821edfbb56eabf57fcee"
+    },
+    {
+      "facilityId": "v3-027",
+      "title": "企画展 愛しのあの子展",
+      "start": "2026-11-28",
+      "end": "2027-02-14",
+      "url": "https://museums.toyamaken.jp/exhibition/%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%80%e6%84%9b%e3%81%97%e3%81%ae%e3%81%82%e3%81%ae%e5%ad%90%e5%b1%95/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-a631a443cd9475f0a59a"
+    },
+    {
+      "facilityId": "v3-035",
+      "title": "化石を学ぶ",
+      "start": "2026-11-15",
+      "end": "2027-02-15",
+      "url": "https://museums.toyamaken.jp/exhibition/%e5%8c%96%e7%9f%b3%e3%82%92%e5%ad%a6%e3%81%b6/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-a200273ffcd657ffb475"
+    },
+    {
+      "facilityId": "v3-040",
+      "title": "企画展 ~郷土の画家 堀江春霽展~(仮題)",
+      "start": "2026-11-14",
+      "end": "2026-12-27",
+      "url": "https://museums.toyamaken.jp/exhibition/%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%80%ef%bd%9e%e9%83%b7%e5%9c%9f%e3%81%ae%e7%94%bb%e5%ae%b6-%e5%a0%80%e6%b1%9f%e6%98%a5%e9%9c%bd%e5%b1%95%ef%bd%9e%ef%bc%88%e4%bb%ae%e9%a1%8c%ef%bc%89/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-2e466c8ccf80de350789"
+    },
+    {
+      "facilityId": "v3-028",
+      "title": "館蔵品後期展 まいぶんKAN新収蔵品展",
+      "start": "2026-10-31",
+      "end": "2027-03-28",
+      "url": "https://museums.toyamaken.jp/exhibition/%e9%a4%a8%e8%94%b5%e5%93%81%e5%be%8c%e6%9c%9f%e5%b1%95%e3%80%80%e3%81%be%e3%81%84%e3%81%b6%e3%82%93kan%e6%96%b0%e5%8f%8e%e8%94%b5%e5%93%81%e5%b1%95/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-bcca0555d80dc25aca29"
+    },
+    {
+      "facilityId": "v3-042",
+      "title": "柴川敏之展",
+      "start": "2026-10-17",
+      "end": "2027-03-22",
+      "url": "https://museums.toyamaken.jp/exhibition/%e6%9f%b4%e5%b7%9d%e6%95%8f%e4%b9%8b%e5%b1%95/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-c94d91d757ef5d45c9a6"
+    },
+    {
+      "facilityId": "v3-034",
+      "title": "松元悠展(仮称)",
+      "start": "2026-10-10",
+      "end": "2026-12-20",
+      "url": "https://museums.toyamaken.jp/exhibition/%e6%9d%be%e5%85%83%e6%82%a0%e5%b1%95%ef%bc%88%e4%bb%ae%e7%a7%b0%ef%bc%89/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-0a675ac9cf9bd129c42c"
+    },
+    {
+      "facilityId": "v3-052",
+      "title": "館蔵品展140牛人と般若「呉羽山の二画人」",
+      "start": "2026-10-10",
+      "end": "2027-02-18",
+      "url": "https://museums.toyamaken.jp/exhibition/%e9%a4%a8%e8%94%b5%e5%93%81%e5%b1%95140%e7%89%9b%e4%ba%ba%e3%81%a8%e8%88%ac%e8%8b%a5%e3%80%8c%e5%91%89%e7%be%bd%e5%b1%b1%e3%81%ae%e4%ba%8c%e7%94%bb%e4%ba%ba%e3%80%8d/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-e0f0e0a0c0e0201ea992"
+    },
+    {
+      "facilityId": "v3-049",
+      "title": "特別展「富山県からのお知らせ 転入転出―富山県民を作り上げた人たちの足跡―(仮)」",
+      "start": "2026-10-09",
+      "end": "2027-01-31",
+      "url": "https://museums.toyamaken.jp/exhibition/%e7%89%b9%e5%88%a5%e5%b1%95%e3%80%8c%e5%af%8c%e5%b1%b1%e7%9c%8c%e3%81%8b%e3%82%89%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-%e8%bb%a2%e5%85%a5%e8%bb%a2%e5%87%ba%e2%80%95%e5%af%8c%e5%b1%b1%e7%9c%8c/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-011d5357d0a8e40adf34"
+    },
+    {
+      "facilityId": "v3-052",
+      "title": "やきものと水運(仮)",
+      "start": "2026-09-25",
+      "end": "2027-02-21",
+      "url": "https://museums.toyamaken.jp/exhibition/%e3%82%84%e3%81%8d%e3%82%82%e3%81%ae%e3%81%a8%e6%b0%b4%e9%81%8b%ef%bc%88%e4%bb%ae%ef%bc%89/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-7fe49db2f2787f8b8121"
+    },
+    {
+      "facilityId": "v3-027",
+      "title": "企画展 見て触って聴いてみよう 蓄音器!展",
+      "start": "2026-09-19",
+      "end": "2026-12-13",
+      "url": "https://museums.toyamaken.jp/exhibition/%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%80%e8%a6%8b%e3%81%a6%e8%a7%a6%e3%81%a3%e3%81%a6%e8%81%b4%e3%81%84%e3%81%a6%e3%81%bf%e3%82%88%e3%81%86%e3%80%80%e8%93%84%e9%9f%b3%e5%99%a8%ef%bc%81%e5%b1%95/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-fcf18e299eaed4823370"
+    },
+    {
+      "facilityId": "v3-052",
+      "title": "水橋の遺跡3000年ものがたり",
+      "start": "2026-08-08",
+      "end": "2027-01-31",
+      "url": "https://museums.toyamaken.jp/exhibition/%e6%b0%b4%e6%a9%8b%e3%81%ae%e9%81%ba%e8%b7%a13000%e5%b9%b4%e3%82%82%e3%81%ae%e3%81%8c%e3%81%9f%e3%82%8a/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-8f16271a7f8fca771511"
+    },
+    {
+      "facilityId": "v3-045",
+      "title": "【常設展】「バルビゾン派と写実主義」",
+      "start": "2026-07-11",
+      "end": "2027-07-04",
+      "url": "https://museums.toyamaken.jp/exhibition/%e3%80%90%e5%b8%b8%e8%a8%ad%e5%b1%95%e3%80%91%e3%80%8c%e3%83%90%e3%83%ab%e3%83%93%e3%82%be%e3%83%b3%e6%b4%be%e3%81%a8%e5%86%99%e5%ae%9f%e4%b8%bb%e7%be%a9%e3%80%8d-2/",
+      "kind": "常設展",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-7a9fbe8e5de2860fdc90"
+    },
+    {
+      "facilityId": "v3-049",
+      "title": "常設展示「小竹貝塚展」",
+      "start": "2026-04-17",
+      "end": "2027-04-04",
+      "url": "https://museums.toyamaken.jp/exhibition/%e5%b8%b8%e8%a8%ad%e5%b1%95%e7%a4%ba%e3%80%8c%e5%b0%8f%e7%ab%b9%e8%b2%9d%e5%a1%9a%e5%b1%95%e3%80%8d-5/",
+      "kind": "常設展",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-4ba5cef7f9839244a4ec"
+    },
+    {
+      "facilityId": "v3-038",
+      "title": "常設展「立山の自然と人々のくらし」、「立山信仰の世界」",
+      "start": "2026-04-01",
+      "end": "2027-03-31",
+      "url": "https://museums.toyamaken.jp/exhibition/%e5%b8%b8%e8%a8%ad%e5%b1%95%e3%80%8c%e7%ab%8b%e5%b1%b1%e3%81%ae%e8%87%aa%e7%84%b6%e3%81%a8%e4%ba%ba%e3%80%85%e3%81%ae%e3%81%8f%e3%82%89%e3%81%97%e3%80%8d%e3%80%81%e3%80%8c%e7%ab%8b%e5%b1%b1%e4%bf%a1/",
+      "kind": "常設展",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-60ce9b88dcc237d7533d"
+    },
+    {
+      "facilityId": "v3-055",
+      "title": "常設展示「福岡町の歴史と文化」",
+      "start": "2026-04-01",
+      "end": "2027-03-31",
+      "url": "https://museums.toyamaken.jp/exhibition/%e5%b8%b8%e8%a8%ad%e5%b1%95%e7%a4%ba%e3%80%8c%e7%a6%8f%e5%b2%a1%e7%94%ba%e3%81%ae%e6%ad%b4%e5%8f%b2%e3%81%a8%e6%96%87%e5%8c%96%e3%80%8d-3/",
+      "kind": "常設展",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-db997cb5c2c0630af6c0"
+    },
+    {
+      "facilityId": "v3-063",
+      "title": "発掘された南砺",
+      "start": "2026-04-01",
+      "end": "2027-03-31",
+      "url": "https://museums.toyamaken.jp/exhibition/%e7%99%ba%e6%8e%98%e3%81%95%e3%82%8c%e3%81%9f%e5%8d%97%e7%a0%ba-5/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-d222f40111a16ac124b2"
+    },
+    {
+      "facilityId": "v3-036",
+      "title": "黒部峡谷 日本画展",
+      "start": "2026-04-01",
+      "end": "2027-03-31",
+      "url": "https://museums.toyamaken.jp/exhibition/%e9%bb%92%e9%83%a8%e5%b3%a1%e8%b0%b7-%e6%97%a5%e6%9c%ac%e7%94%bb%e5%b1%95-3/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-1c6539005d8eb3ae45df"
+    },
+    {
+      "facilityId": "v3-059",
+      "title": "おやべ*みんなのアート展2027",
+      "start": "2027-01-23",
+      "end": "2027-02-14",
+      "url": "https://museums.toyamaken.jp/exhibition/%e3%81%8a%e3%82%84%e3%81%b9%ef%bc%8a%e3%81%bf%e3%82%93%e3%81%aa%e3%81%ae%e3%82%a2%e3%83%bc%e3%83%88%e5%b1%952027/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-3d7db341fcbace6e9314"
+    },
+    {
+      "facilityId": "v3-062",
+      "title": "第25回なんと版画年賀状公募展",
+      "start": "2027-01-23",
+      "end": "2027-02-14",
+      "url": "https://museums.toyamaken.jp/exhibition/%e7%ac%ac25%e5%9b%9e%e3%81%aa%e3%82%93%e3%81%a8%e7%89%88%e7%94%bb%e5%b9%b4%e8%b3%80%e7%8a%b6%e5%85%ac%e5%8b%9f%e5%b1%95/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-03ebd2c87304b1cde846"
+    },
+    {
+      "facilityId": "v3-027",
+      "title": "朝日町小中学校書き初め展",
+      "start": "2027-01-14",
+      "end": "2027-01-24",
+      "url": "https://museums.toyamaken.jp/exhibition/%e6%9c%9d%e6%97%a5%e7%94%ba%e5%b0%8f%e4%b8%ad%e5%ad%a6%e6%a0%a1%e6%9b%b8%e3%81%8d%e5%88%9d%e3%82%81%e5%b1%95/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-0e9f7a8257c0cfa53842"
+    },
+    {
+      "facilityId": "v3-062",
+      "title": "筆に私欲なし―菊池素空 京都と福光に捧げた美の生涯",
+      "start": "2027-02-27",
+      "end": "2027-04-04",
+      "url": "https://museums.toyamaken.jp/exhibition/%e7%ad%86%e3%81%ab%e7%a7%81%e6%ac%b2%e3%81%aa%e3%81%97%e2%80%95%e8%8f%8a%e6%b1%a0%e7%b4%a0%e7%a9%ba%e3%80%80%e4%ba%ac%e9%83%bd%e3%81%a8%e7%a6%8f%e5%85%89%e3%81%ab%e6%8d%a7%e3%81%92%e3%81%9f%e7%be%8e/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-65005b23239c90ce4327"
+    },
+    {
+      "facilityId": "v3-056",
+      "title": "特別展「氷見の町の網元宅」―能登半島地震と文化財レスキューII―",
+      "start": "2027-02-19",
+      "end": "2027-03-14",
+      "url": "https://museums.toyamaken.jp/exhibition/%e7%89%b9%e5%88%a5%e5%b1%95%e3%80%8c%e6%b0%b7%e8%a6%8b%e3%81%ae%e7%94%ba%e3%81%ae%e7%b6%b2%e5%85%83%e5%ae%85%e3%80%8d%e2%80%95%e8%83%bd%e7%99%bb%e5%8d%8a%e5%b3%b6%e5%9c%b0%e9%9c%87%e3%81%a8%e6%96%87/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-f791b6582bef82f30cc1"
+    },
+    {
+      "facilityId": "v3-041",
+      "title": "ARTBOX―第19回―展 画家・YUIGA(仮称)",
+      "start": "2027-02-13",
+      "end": "2027-03-14",
+      "url": "https://museums.toyamaken.jp/exhibition/artbox%e2%80%95%e7%ac%ac19%e5%9b%9e%e2%80%95%e5%b1%95%e3%80%80%e7%94%bb%e5%ae%b6%e3%83%bbyuiga%ef%bc%88%e4%bb%ae%e7%a7%b0%ef%bc%89/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-05a48ee00d048249079e"
+    },
+    {
+      "facilityId": "v3-049",
+      "title": "1「市町村連携発掘速報展」2「春の虫干会−重要文化財の風通し−」",
+      "start": "2027-02-06",
+      "end": "2027-04-04",
+      "url": "https://museums.toyamaken.jp/exhibition/%e2%91%a0%e3%80%8c%e5%b8%82%e7%94%ba%e6%9d%91%e9%80%a3%e6%90%ba%e7%99%ba%e6%8e%98%e9%80%9f%e5%a0%b1%e5%b1%95%e3%80%8d%e2%91%a1%e3%80%8c%e6%98%a5%e3%81%ae%e8%99%ab%e5%b9%b2%e4%bc%9a%e2%88%92%e9%87%8d/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-dee8b5a8dbbc75c4263b"
+    },
+    {
+      "facilityId": "v3-027",
+      "title": "郷土作家企画展 町の版画家勢ぞろい! 特別展示 住吉由佳子小作品展[桜]",
+      "start": "2027-02-05",
+      "end": "2027-04-11",
+      "url": "https://museums.toyamaken.jp/exhibition/%e9%83%b7%e5%9c%9f%e4%bd%9c%e5%ae%b6%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%80%e7%94%ba%e3%81%ae%e7%89%88%e7%94%bb%e5%ae%b6%e5%8b%a2%e3%81%9e%e3%82%8d%e3%81%84%ef%bc%81%e3%80%80%e7%89%b9%e5%88%a5%e5%b1%95/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-548d3ed43bab46b90c9b"
+    },
+    {
+      "facilityId": "v3-001",
+      "title": "企画展「兎絵 ―泉名月コレクションI―」",
+      "start": "2026-11-14",
+      "end": "2027-02-21",
+      "url": "https://manabi-kanazawa.jp/archives/news/7781",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-18e59f57d1ccb79093e5"
+    },
+    {
+      "facilityId": "v3-002",
+      "title": "宇野千代没後30年記念展「千代と秋聲―ウノ式のゴチソウ―」",
+      "start": "2026-10-01",
+      "end": "2027-02-28",
+      "url": "https://manabi-kanazawa.jp/archives/news/7781",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-1f3ff34b219f7aa2596d"
+    },
+    {
+      "facilityId": "v3-004",
+      "title": "前田土佐守家資料館 令和8年度秋季企画展 藩主と一門~幕末の加賀前田家と前田土佐守家~",
+      "start": "2026-10-10",
+      "end": "2026-12-20",
+      "url": "https://manabi-kanazawa.jp/archives/event/8069",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-c3ac1ac30f79c2d4353c"
+    },
+    {
+      "facilityId": "v3-077",
+      "title": "令和8年度シンポジウム 地域みんなで考える遺跡の未来",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "url": "https://asakura-museum.pref.fukui.lg.jp/event/archives/213",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-7b9ff3b054e95f8d4e79"
     }
   ],
-  "checked": "2026-12-11",
-  "revision": 1796976163,
+  "checked": "2026-12-12",
+  "revision": 1797023905,
   "collection": {
-    "attempted": "2026-12-11T17:02:43+09:00",
+    "attempted": "2026-12-12T06:18:25+09:00",
     "facilities": {
-      "tate": {
-        "status": "取得あり",
-        "count": 4,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "shinminato": {
-        "status": "取得あり",
-        "count": 2,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "takaoka": {
-        "status": "取得あり",
-        "count": 3,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "glass": {
+      "v3-063": {
         "status": "取得あり",
         "count": 1,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
-      "toyamaart": {
-        "status": "取得あり",
-        "count": 6,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "ehon": {
-        "status": "取得あり",
-        "count": 2,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "plant": {
-        "status": "取得あり",
-        "count": 5,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "castle": {
-        "status": "取得あり",
-        "count": 2,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "suiboku": {
-        "status": "取得あり",
-        "count": 1,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "science": {
-        "status": "取得あり",
-        "count": 1,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "tonami": {
-        "status": "取得あり",
-        "count": 2,
-        "attempted": "2026-12-11",
-        "detail": "富山県博物館協会"
-      },
-      "manyou": {
-        "status": "取得あり",
-        "count": 3,
-        "attempted": "2026-12-11",
+      "v3-046": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
       "camera": {
         "status": "取得あり",
         "count": 3,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-034": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "castle": {
+        "status": "取得あり",
+        "count": 2,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-038": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "manyou": {
+        "status": "取得あり",
+        "count": 3,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "science": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-058": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-045": {
+        "status": "取得あり",
+        "count": 2,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-055": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "shinminato": {
+        "status": "取得あり",
+        "count": 2,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-041": {
+        "status": "取得あり",
+        "count": 2,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-057": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "tonami": {
+        "status": "取得あり",
+        "count": 2,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-049": {
+        "status": "取得あり",
+        "count": 3,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-056": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "plant": {
+        "status": "取得あり",
+        "count": 5,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-033": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-043": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-048": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "suiboku": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-052": {
+        "status": "取得あり",
+        "count": 3,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-039": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-042": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-059": {
+        "status": "取得あり",
+        "count": 2,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-062": {
+        "status": "取得あり",
+        "count": 2,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-028": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-050": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-044": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-061": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-060": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-051": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-029": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-037": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "glass": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-053": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "tate": {
+        "status": "取得あり",
+        "count": 4,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-031": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-027": {
+        "status": "取得あり",
+        "count": 4,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-035": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "takaoka": {
+        "status": "取得あり",
+        "count": 3,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-040": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-036": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-047": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "ehon": {
+        "status": "取得あり",
+        "count": 2,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-054": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-030": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "toyamaart": {
+        "status": "取得あり",
+        "count": 6,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-032": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
       "21": {
         "status": "取得あり",
         "count": 14,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "まなびの広場・個別情報・まなびの広場・施設一覧・公式ページ"
       },
       "ishibi": {
         "status": "取得あり",
         "count": 7,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "石川県立美術館・展覧会"
       },
       "rek": {
-        "status": "情報未確認",
-        "count": 0,
-        "attempted": "2026-12-11",
-        "detail": "対応形式で日付付き情報なし"
+        "status": "取得あり",
+        "count": 3,
+        "attempted": "2026-12-12",
+        "detail": "歴博・ゼミナール"
       },
       "honda": {
         "status": "取得あり",
         "count": 1,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "日本博物館協会（公式取得失敗、代替あり）"
       },
       "daisetz": {
         "status": "取得エラー",
         "count": 0,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "代替情報なし / HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_A"
       },
       "minzoku": {
         "status": "取得あり",
         "count": 1,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "まなびの広場・個別情報（公式取得失敗、代替あり）"
       },
       "nakamura": {
         "status": "取得あり",
         "count": 1,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "まなびの広場・施設一覧（公式取得失敗、代替あり）"
       },
       "gold": {
         "status": "取得あり",
         "count": 1,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "日本博物館協会（公式取得失敗、代替あり）"
       },
       "phon": {
         "status": "取得エラー",
         "count": 0,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "代替情報なし / HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_A"
       },
       "saisei": {
         "status": "取得あり",
         "count": 1,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "まなびの広場・個別情報（公式取得失敗、代替あり）"
       },
       "ijin": {
         "status": "取得エラー",
         "count": 0,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "代替情報なし / HTTPSConnectionPool(host='www.kanazawa-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_A"
       },
       "arch": {
         "status": "取得あり",
         "count": 1,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "日本博物館協会（公式取得失敗、代替あり）"
       },
       "yumeji": {
         "status": "取得あり",
         "count": 1,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "まなびの広場・施設一覧（公式取得失敗、代替あり）"
       },
       "edo": {
         "status": "取得あり",
         "count": 1,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "まなびの広場・個別情報（公式取得失敗、代替あり）"
       },
       "komatsu": {
         "status": "取得エラー",
         "count": 0,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "代替情報なし / HTTPSConnectionPool(host='komatsu-museum.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(hos"
       },
       "kutani": {
         "status": "取得あり",
         "count": 1,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "加賀市・文化施設イベント"
       },
       "kama": {
         "status": "取得あり",
         "count": 1,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "加賀市・文化施設イベント"
       },
       "kanazu": {
-        "status": "取得エラー",
-        "count": 0,
-        "attempted": "2026-12-11",
-        "detail": "代替情報なし / HTTPSConnectionPool(host='sosaku.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='sosak"
+        "status": "取得あり",
+        "count": 2,
+        "attempted": "2026-12-12",
+        "detail": "金津創作の森・年間予定"
       },
       "fukuihist": {
         "status": "取得あり",
         "count": 2,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "日本博物館協会"
       },
       "fukuiart": {
         "status": "取得あり",
         "count": 2,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "福井県立美術館・展覧会"
       },
       "fukuinat": {
         "status": "取得あり",
         "count": 1,
-        "attempted": "2026-12-11",
+        "attempted": "2026-12-12",
         "detail": "福井市・企画展"
+      },
+      "v3-001": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "まなびの広場・施設一覧"
+      },
+      "v3-002": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "まなびの広場・施設一覧"
+      },
+      "v3-003": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-004": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "まなびの広場・個別情報"
+      },
+      "v3-005": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-006": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-007": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-008": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-009": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-010": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-011": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-012": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-013": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-014": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-015": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-016": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-017": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-018": {
+        "status": "取得エラー",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "代替情報なし / HTTPSConnectionPool(host='www.ishikawazoo.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT"
+      },
+      "v3-019": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-020": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-021": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-022": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-023": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-024": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-025": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-026": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-064": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-065": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-066": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-067": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-068": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-069": {
+        "status": "取得エラー",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "代替情報なし / HTTPSConnectionPool(host='www.katsuyamajyou.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1,"
+      },
+      "v3-070": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-071": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-072": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-073": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-074": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-075": {
+        "status": "取得エラー",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "代替情報なし / HTTPSConnectionPool(host='www.art.museum.city.fukui.fukui.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerific"
+      },
+      "v3-076": {
+        "status": "取得エラー",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "代替情報なし / HTTPSConnectionPool(host='www.history.museum.city.fukui.fukui.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVer"
+      },
+      "v3-077": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "福井ミュージアムズ"
+      },
+      "v3-078": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-079": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
+      },
+      "v3-080": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "対応形式で日付付き情報なし"
       }
     },
-    "method": "weekly-github-actions-v2.2",
-    "sourceErrors": {
-      "kanazu": [
-        "金津創作の森・年間予定: HTTPSConnectionPool(host='sosaku.jp', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='sosaku.jp', port=443) at 0x70da6c29fe90>, 'Connection to sosaku.jp timed out. (connect timeout=12)'))"
-      ]
+    "method": "weekly-github-actions-v3.0",
+    "sourceErrors": {}
+  },
+  "closures": [
+    {
+      "facilityId": "ishibi",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "title": "全館臨時休館（メンテナンス）",
+      "url": "https://www.ishibi.pref.ishikawa.jp/news-detail/news-19066/",
+      "checked": "2026-12-12"
+    },
+    {
+      "facilityId": "rek",
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "title": "全館休館日",
+      "url": "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026022701",
+      "checked": "2026-12-12"
+    },
+    {
+      "facilityId": "rek",
+      "start": "2027-03-23",
+      "end": "2027-03-24",
+      "title": "全館休館日",
+      "url": "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026022701",
+      "checked": "2026-12-12"
+    },
+    {
+      "facilityId": "ishibi",
+      "start": "2026-12-29",
+      "end": "2027-01-03",
+      "title": "公式休館日（美術館は展示室閉室の場合あり）",
+      "url": "https://www.ishibi.pref.ishikawa.jp/guide/hours/",
+      "checked": "2026-12-12"
+    },
+    {
+      "facilityId": "ishibi",
+      "start": "2027-01-25",
+      "end": "2027-02-10",
+      "title": "公式休館日（美術館は展示室閉室の場合あり）",
+      "url": "https://www.ishibi.pref.ishikawa.jp/guide/hours/",
+      "checked": "2026-12-12"
+    },
+    {
+      "facilityId": "ishibi",
+      "start": "2027-03-25",
+      "end": "2027-03-29",
+      "title": "公式休館日（美術館は展示室閉室の場合あり）",
+      "url": "https://www.ishibi.pref.ishikawa.jp/guide/hours/",
+      "checked": "2026-12-12"
     }
-  }
+  ],
+  "v3SeedApplied": true
 }
