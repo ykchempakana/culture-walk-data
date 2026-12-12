@@ -9,7 +9,7 @@ from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parent
 JST=dt.timezone(dt.timedelta(hours=9))
 TODAY=dt.datetime.now(JST).date()
-AGENT='CultureWalkCatalog/3.0 (personal noncommercial exhibition index)'
+AGENT='CultureWalkCatalog/3.2 (personal noncommercial exhibition index)'
 TOYAMA='https://museums.toyamaken.jp/exhibition/'
 TOYAMA_IDS={'tonami','takaoka','manyou','camera','toyamaart','glass','suiboku','castle','science','shinminato','ehon','plant','tate'}
 # Adapted from the published page layout, rather than guessing dates from arbitrary text.
@@ -181,17 +181,21 @@ def merge(events, rows):
     for e in rows:
         key=titlekey(e['title']); same=[]
         for old in events:
-            if old['facilityId']!=e['facilityId'] or old.get('kind')!=e['kind']:continue
+            if old['facilityId']!=e['facilityId']:continue
+            if old.get('kind')!=e['kind'] and not (old['start']==e['start'] and titlekey(old['title'])==key):continue
             k=titlekey(old['title'])
             if k==key or (old['start']==e['start'] and min(len(k),len(key))>=7 and (k in key or key in k)):same.append(old)
         # Preserve the original id (favorites and visits); avoid merging repeated single-day events.
         exact=[o for o in same if o['start']==e['start']]
         old=exact[0] if len(exact)==1 else (same[0] if len(same)==1 and same[0]['end']==e['end'] else None)
         if old:
+            first=old.get('firstSeen')
             old.update({**e,'id':old['id'],'free':old.get('free',False) or e['free']})
+            if first:old['firstSeen']=first
+            else:old.pop('firstSeen',None)
         else:
             eid=e.get('id') or 'auto-'+hashlib.sha256(f"{e['facilityId']}|{key}|{e['start']}".encode()).hexdigest()[:20]
-            if not any(o['id']==eid for o in events):events.append({**e,'id':eid})
+            if not any(o['id']==eid for o in events):events.append({**e,'id':eid,'firstSeen':e.get('firstSeen',TODAY.isoformat())})
 
 # V2.1: additional public sources. No TLS downgrade, no search API.
 MANABI='https://manabi-kanazawa.jp'
@@ -253,7 +257,9 @@ def flexible(text,fiscal=None,single=False):
     return []
 
 def eventkind(title):
-    if re.search(r'講演|講座|ギャラリートーク|解説|トーク|聴き比べ|実演|体験|ワークショップ|茶会|思索への誘い',title):return '体験' if re.search(r'体験|ワークショップ|茶会',title) else '見学会'
+    if re.search(r'講演|講座|ギャラリートーク|解説会|展示解説|トーク|レクチャー|セミナー|ゼミナール|シンポジウム|座談会|対談|講義',title):return '講演'
+    if re.search(r'見学|ツアー|特別公開|バックヤード|思索への誘い',title):return '見学会'
+    if re.search(r'聴き比べ|実演|体験|ワークショップ|茶会',title):return '体験'
     return '展覧会'
 
 def valid_title(title):return not re.search(r'終了しました|開催中止|休館|募集|応募|入館料|開館時間|公式ホームページ',title)
@@ -275,7 +281,7 @@ def manabi_summary(soup,url,facilities):
     return rows
 
 def field_after(soup,labels):
-    for h in soup.find_all(['h2','h3','h4','dt','th','strong','p']):
+    for h in soup.find_all(['h2','h3','h4','h5','h6','dt','th','strong','p']):
         if compact(h.get_text(' ',strip=True)) not in {compact(x) for x in labels}:continue
         if h.name=='th':
             n=h.find_next_sibling('td')
@@ -284,7 +290,7 @@ def field_after(soup,labels):
             n=h.find_next_sibling('dd')
             if n:return clean(n.get_text(' ',strip=True))
         # Headings may have nested wrappers: take first following paragraph or block.
-        return section(h,('h1','h2','h3','h4','dt','th'))[:700]
+        return section(h,('h1','h2','h3','h4','h5','h6','dt','th'))[:700]
     return ''
 
 def page_title(soup):
@@ -298,7 +304,7 @@ def manabi_detail(soup,url,facilities):
     title=page_title(soup)
     if not fid or not title:return []
     ds=flexible(field_after(soup,['開催期間','開催日','日時']).split('休館日')[0],single=True)
-    return [e for a,b,_ in ds if (e:=row(fid,title,a,b,url,eventkind(title)))]
+    return [learning_meta(e,soup,field_after(soup,['開催期間','開催日','日時'])) if LEARN_RE.search(title) else e for a,b,_ in ds if (e:=row(fid,title,a,b,url,eventkind(title)))]
 
 def list_links(soup,url,pattern,limit=25,match=None):
     found=[]
@@ -390,6 +396,360 @@ def natural_detail(soup,url):
     if not title or '福井市自然史博物館' not in field_after(soup,['会場']):return []
     return [e for a,b,_ in flexible(field_after(soup,['開催期間'])) if (e:=row('fukuinat',title,a,b,url))]
 
+# V3.1: event-list-specific learning programs. No inferred deadlines or annual recurrence.
+LEARN_RE=re.compile(r'講演|講座|ギャラリートーク|展示解説|解説会|トーク|レクチャー|セミナー|ゼミナール|シンポジウム|座談会|対談|講義|見学|ツアー|特別公開|バックヤード|体験|ワークショップ')
+FULL_DAY=re.compile(r'(?<![\d/])(?:(?:20\d{2}|令和\s*\d{1,2})\s*年\s*\d{1,2}月\s*\d{1,2}日|20\d{2}[/.-]\d{1,2}[/.-]\d{1,2})')
+DAY_JP=re.compile(r'(?:(?P<year>20\d{2})年\s*)?(?P<month>\d{1,2})月\s*(?P<day>\d{1,2})日')
+
+def learning_kind(title,speaker=''):
+    t=clean(title+' '+speaker)
+    if re.search(r'学芸員|ギャラリートーク|展示解説|解説会',t):return 'curator'
+    if re.search(r'見学|ツアー|特別公開|バックヤード',t):return 'tour'
+    if re.search(r'ワークショップ|体験|実演',t):return 'workshop'
+    if re.search(r'作家|建築家|アーティスト|画家|彫刻家|デザイナー',t) and LEARN_RE.search(t):return 'artist'
+    if re.search(r'講座|セミナー|ゼミナール|講義',t):return 'course'
+    if LEARN_RE.search(t):return 'talk'
+    return None
+
+def learning_meta(e,soup=None,date_text=''):
+    speaker=field_after(soup,['講師','登壇者','出演者','ゲスト','解説者']) if soup else ''
+    if speaker and len(speaker)<=180:e['speaker']=speaker
+    if date_text:
+        times=re.search(r'(?<!\d)(?:午前|午後)?\s*\d{1,2}(?::[0-5]\d|時(?:\d{1,2}分)?)\s*(?:[~〜～−–—-]|から)\s*(?:午前|午後)?\s*\d{1,2}(?::[0-5]\d|時(?:\d{1,2}分)?)',clean(date_text))
+        if times:e['timeText']=times.group(0).strip()
+    if soup:
+        deadline=field_after(soup,['申込締切','申込期限','申込み締切','申込締切日','応募締切','申込期間','受付期間'])
+        if deadline:
+            ds=flexible(deadline,single=True)
+            if len(ds)==1:
+                a,b,_=ds[0]
+                if b<=e['start']:
+                    e['registrationDeadline']=b
+                    if a!=b:e['registrationStart']=a
+        begin=field_after(soup,['申込開始','申込開始日','受付開始','受付開始日'])
+        if begin:
+            ds=flexible(begin,single=True)
+            if len(ds)==1 and ds[0][0]<=e['start'] and ds[0][0]<=e.get('registrationDeadline',e['start']):e['registrationStart']=ds[0][0]
+        registration=field_after(soup,['申込方法','申し込み方法','申込み','参加申込','申込','事前申込'])
+        if registration and len(registration)<=180:e['registrationText']=registration
+        elif re.search(r'申込不要|申し込み不要|事前申込不要',clean(soup.get_text(' ',strip=True))[:5000]):
+            e['registrationText']='申込不要（公式案内を確認）'
+        fee=field_after(soup,['参加費','料金','受講料'])
+        if fee and len(fee)<=100:e['feeText']=fee
+    k=learning_kind(e['title'],e.get('speaker',''))
+    if k:e['learningType']=k
+    return e
+
+def learn_list(soup,url,fid,source):
+    out=[];seen=set()
+    for a in soup.find_all('a',href=True):
+        dest=urljoin(url,a['href']);u=urlparse(dest)
+        if u.netloc!=urlparse(url).netloc or not valid_url(dest):continue
+        if source=='ishibi' and not re.fullmatch(r'/event/event-[^/]+/?',u.path):continue
+        if source=='21' and not (u.path.endswith('/data_list.php') and re.search(r'(?:^|&)g=25(?:&|$)',u.query)):continue
+        if source=='tad' and not re.fullmatch(r'/exhibition-event/\d+/?',u.path):continue
+        t=clean(a.get_text(' ',strip=True))
+        if not LEARN_RE.search(t) or re.search(r'〖終了〗|【終了】|アーカイブ配信|動画配信中|開催中止',t):continue
+        if re.search(r'親子向け|小学生対象|中学生対象|幼児対象',t):continue
+        m=FULL_DAY.search(t)
+        if not m:continue
+        if source=='ishibi':
+            if m.start()>3:continue
+            if re.match(r'\s*(?:\([^)]{1,12}\))?\s*[~〜～−–—-]\s*\d',t[m.end():]):continue
+            title=re.sub(r'^\s*(?:\([^)]{1,12}\))?\s*開催\s*(?:展覧会関連|イベント)?\s*','',t[m.end():]).strip()
+            date_text=m.group(0)
+        else:
+            title=re.sub(r'^トーク・セミナー\s*','',t[:m.start()].strip())
+            date_text=re.split(r'開催予定|開催中|レクチャー・トーク|親子向け|ワークショップ|ツアー',t[m.start():],maxsplit=1)[0].strip()
+            if not LEARN_RE.search(title):continue
+        if not valid_title(title):continue
+        # For explicit comma-separated Japanese dates use only known years, and avoid converting a range into daily events.
+        dts=[]
+        if source=='tad':
+            y=None;prev_month=None
+            if re.search(r'[～〜~]|から',date_text) and not re.search(r'[,、・]',date_text):
+                # A time range after one day is allowed; a date range is not.
+                if len(list(DAY_JP.finditer(date_text)))>1:continue
+            for dm in DAY_JP.finditer(date_text):
+                if dm['year']:y=int(dm['year'])
+                if y is None:continue
+                mo=int(dm['month'])
+                if not dm['year'] and prev_month and mo<prev_month:continue
+                prev_month=mo
+                if (d:=date(y,mo,dm['day'])):dts.append(d)
+        else:
+            # These indexes have long descriptions. For now handle single date programs only.
+            tail=date_text[len(m.group(0)):]
+            if source=='21' and (re.search(r'(?:[~〜～−–—-]|から)\s*(?:\d+年)?\s*\d+月|[,、・]\s*(?:\d+年)?\s*\d+月',tail) or len(list(DAY_JP.finditer(date_text)))>1):continue
+            ds=flexible(m.group(0),single=True);dts=[x[0] for x in ds]
+        active=[d for d in dict.fromkeys(dts) if d>=TODAY.isoformat()]
+        if not active or dest in seen:continue
+        seen.add(dest)
+        # Detail reads limited to known upcoming events on same official site.
+        detail=None;actual=dest
+        if len(seen)<=12:
+            try:detail,actual=fetch(dest)
+            except Exception as ex:print('learning detail unavailable',str(ex)[:100])
+        for d in active:
+            e=row(fid,title,d,d,actual,eventkind(title))
+            if e:
+                # Series-wide information cannot be applied to each separate session.
+                dtfield=field_after(detail,['開催日時','日時','期間','開催日']) if detail and len(dts)==1 else date_text if len(dts)==1 else ''
+                learning_meta(e,detail if len(dts)==1 else None,dtfield)
+                if source=='tad' and detail and len(dts)>1:
+                    common=field_after(detail,['日時'])
+                    if '各回' in common:learning_meta(e,None,common.split('各回',1)[1])
+                    body=field_after(detail,['内容'])
+                    dd=dt.date.fromisoformat(d)
+                    # A date-specific session description in the official series table.
+                    pattern=rf'第\d+回[^月]{{0,8}}{dd.month}月{dd.day}日\s*(?:\([^)]{{1,8}}\))?\s*[「『]([^」』]{{1,120}})[」』]\s*講師[：:]\s*([^。]{{1,150}})'
+                    mm=re.search(pattern,body)
+                    if mm:
+                        # retain stable series title/id; optional detail text only.
+                        e['sessionTitle']=mm[1];e['speaker']=mm[2].split('氏',1)[0]+'氏' if '氏' in mm[2] else mm[2]
+                if e.get('learningType'):out.append(e)
+    return out
+
+# V3.2: explicit official schedules and conservative, bounded discovery.
+# Never treat publication dates or registration dates as event dates.
+from urllib.parse import urldefrag
+NANAO='v3-023'
+NANAO_HOME='https://nanao-art-museum.jp/'
+NANAO_SCHEDULE_RE=r'/20\d{2}-20\d{2}/?$'
+MONTH_DAY=r'(?:(?P<y>20\d{2})\s*[年/.-]\s*)?(?P<m>\d{1,2})\s*[月/]\s*(?P<d>\d{1,2})\s*日?'
+
+def printed_fiscal(soup,url):
+    # The schedule URL has the two explicit years; check consecutive years.
+    m=re.search(r'/((?:20)\d{2})-((?:20)\d{2})/?$',urlparse(url).path)
+    if m and int(m[2])==int(m[1])+1:return int(m[1])
+    m=re.search(r'(20\d{2})年\s*4月\s*[~〜～−–—-]\s*(20\d{2})年\s*3月',clean(soup.get_text(' ',strip=True)))
+    if m and int(m[2])==int(m[1])+1:return int(m[1])
+    return fiscal_year(soup)
+
+def context_range(text,fiscal=None):
+    # Include the Japanese omitted end month, e.g. 12月25日～27日.
+    t=clean(text)
+    m=re.search(r'(?<![\d/])'+MONTH_DAY+r'\s*(?:\([^)]{1,20}\))?\s*[~〜～−–—―-]\s*(?:(?P<ey>20\d{2})\s*[年/.-]\s*)?(?:(?P<em>\d{1,2})\s*[月/]\s*)?(?P<ed>\d{1,2})\s*日',t)
+    if m:
+        mo=int(m['m']); y=int(m['y']) if m['y'] else fiscal+(mo<4) if fiscal else None
+        if not y:return []
+        em=int(m['em'] or mo);ey=int(m['ey']) if m['ey'] else y+(em<mo)
+        a,b=date(y,mo,m['d']),date(ey,em,m['ed'])
+        if a and b and a<=b:return [(a,b,m)]
+    return flexible(t,fiscal)
+
+def text_lines(soup):
+    body=soup.select_one('main') or soup.select_one('article') or soup
+    return [clean(t) for t in body.stripped_strings if clean(t)]
+
+def nanao_schedule(soup,url):
+    fy=printed_fiscal(soup,url);out=[]
+    if not fy:return out
+    # The venue marks each schedule block with ●第…展示室; use only the
+    # title between that heading and ■会期. Never pick up the admission dates.
+    lines=text_lines(soup)
+    anchors={compact(a.get_text(' ',strip=True)):urljoin(url,a['href']) for a in soup.find_all('a',href=True) if valid_url(urljoin(url,a['href'])) and urlparse(urljoin(url,a['href'])).netloc==urlparse(url).netloc}
+    for i,line in enumerate(lines):
+        if not re.match(r'^●第[\d・･、]+展示室',line):continue
+        block=[]
+        for t in lines[i+1:i+14]:
+            if t.startswith('●'):break
+            block.append(t)
+        idx=next((j for j,t in enumerate(block) if re.match(r'^■\s*会\s*期',t)),None)
+        if idx is None or idx==0:continue
+        title=' '.join(block[:idx]); txt=' '.join(block[idx:idx+3]);
+        if not valid_title(title):continue
+        ds=context_range(txt,fy)
+        if len(ds)!=1:continue
+        a,b,_=ds[0]
+        if i==next((j for j,t in enumerate(lines) if re.match(r'^●第[\d・･、]+展示室',t)),i) and not re.search(r'20\d{2}年',txt):
+            # An exhibit spanning fiscal-year opening belongs to previous February/March.
+            if int(a[5:7])<4 and int(b[5:7])>=4:
+                a=date(fy,int(a[5:7]),int(a[8:10]));b=date(fy,int(b[5:7]),int(b[8:10]))
+                if not a or not b:continue
+        dest=anchors.get(compact(title),url)
+        # A linked title may be split into multiple text nodes.
+        if dest==url:
+            dest=next((v for k,v in anchors.items() if len(k)>6 and k==compact(title)),url)
+        e=row(NANAO,title,a,b,dest)
+        if e:out.append(e)
+    # Separate civic gallery list, not the duplicated collection table.
+    in_gallery=False
+    for i,line in enumerate(lines):
+        if '●市民ギャラリー●' in line:in_gallery=True;continue
+        if '●池田コレクション' in line:break
+        if not in_gallery or not re.match(r'^会\s*期\s*[:：]',line) or i==0:continue
+        title=lines[i-1];ds=context_range(line,fy)
+        if len(ds)==1 and valid_title(title):
+            a,b,_=ds[0];e=row(NANAO,title,a,b,url,free=bool(i+1<len(lines) and re.match(r'観覧料\s*[:：]\s*無料',lines[i+1])))
+            if e:out.append(e)
+    return out
+
+def nanao_related(soup,url,exhibit):
+    # Bound month/day to the parent exhibition's known date range, even over New Year.
+    out=[];lines=text_lines(soup);active=False
+    start=dt.date.fromisoformat(exhibit['start']);end=dt.date.fromisoformat(exhibit['end'])
+    for i,line in enumerate(lines):
+        if '関連イベント' in line:active=True;continue
+        if not active or not line.startswith('★'):continue
+        block=[]
+        for t in lines[i+1:i+70]:
+            if t.startswith(('★','♦','◆','●')):break
+            block.append(t)
+        title=re.split(r'\s*[【〖《]',line.lstrip('★ ').strip())[0]
+        if not valid_title(title) or any('開催中止' in t for t in block):continue
+        # Only the labeled date section or schedule table; no application dates.
+        j=next((j for j,t in enumerate(block) if re.match(r'^日時\s*[:：]?$',t)),None)
+        if j is None:continue
+        dates_text=[]
+        for t in block[j+1:j+25]:
+            if re.match(r'^(?:対象|定員|講師|出演|会場|ギャラリートークの所要時間|ギャラリートーク講師|申込|参加費|観覧料)\s*[:：]?$',t) or t.startswith('※'):break
+            dates_text.append(t)
+        days_found=set()
+        for m in re.finditer(MONTH_DAY,' '.join(dates_text)):
+            for y in range(start.year,end.year+1):
+                if m['y'] and int(m['y'])!=y:continue
+                d=date(y,m['m'],m['d'])
+                if d and start.isoformat()<=d<=end.isoformat():days_found.add(d)
+        for d in sorted(days_found):
+            kind='体験' if re.search(r'作ろう|作り|紙芝居|上映|劇場',title) else eventkind(title)
+            e=row(NANAO,title,d,d,url,kind)
+            if e:
+                if kind=='体験' and not LEARN_RE.search(title):e['learningType']='workshop'
+                speaker_idx=next((k for k,t in enumerate(block) if re.match(r'^(?:ギャラリートーク講師|講師|出演)\s*[:：]?$',t)),None)
+                if speaker_idx is not None and speaker_idx+1<len(block):e['speaker']=block[speaker_idx+1][:150]
+                learning_meta(e,None,' '.join(dates_text));e['parentTitle']=exhibit['title']
+                out.append(e)
+    return out
+
+def nanao_sources(soup,url):
+    out=nanao_schedule(soup,url)
+    for e in list(out):
+        if e['url']==url:continue
+        try:
+            detail,dest=fetch(e['url']);out.extend(nanao_related(detail,dest,e))
+        except Exception as ex:print('nanao related unavailable',str(ex)[:120])
+    return out
+
+def explicit_detail(soup,url,fid):
+    title=page_title(soup)
+    if not title:return []
+    # Recognize heading / table labels plus inline paragraph labels, not arbitrary dates.
+    label=r'^(?:■\s*)?(?:会\s*期|開催期間|開催日時|開催日|日\s*時|期\s*日)\s*[:：]\s*(.*)'
+    field=field_after(soup,['会期','開催期間','開催日','開催日時','日時','期日'])
+    if not field:
+        lines=text_lines(soup)
+        for i,l in enumerate(lines):
+            m=re.match(label,l)
+            if m:
+                field=m[1] or (lines[i+1] if i+1<len(lines) else '')
+                if field:break
+        if not field:
+            for tr in soup.find_all('tr'):
+                cells=tr.find_all(['th','td'],recursive=False)
+                if len(cells)>=2 and compact(cells[0].get_text(' ',strip=True)) in {'会期','開催期間','開催日','開催日時','日時','期日'}:
+                    field=clean(cells[1].get_text(' ',strip=True));break
+    ds=context_range(field) if field else []
+    if not ds and field and LEARN_RE.search(title):ds=flexible(field,single=True)
+    # Use dated heading link pattern for an explicitly dated dinosaur event path.
+    if not ds and fid=='v3-070' and LEARN_RE.search(title):
+        m=re.search(r'/event/(?:index\.php/)?20\d{2}/(20\d{2})(\d{2})(\d{2})/?$',urlparse(url).path)
+        if m:
+            d=date(*m.groups())
+            if d and re.search(r'日時|開催日|期日',clean(soup.get_text(' ',strip=True))):ds=[(d,d,None)]
+    if len(ds)!=1:return []
+    a,b,_=ds[0];e=row(fid,title,a,b,url,eventkind(title))
+    return [learning_meta(e,soup,field) if LEARN_RE.search(title) else e] if e else []
+
+def heading_ranges(soup,url,fid):
+    out=[]
+    for h in soup.find_all(['h2','h3','h4']):
+        title=clean(h.get_text(' ',strip=True));a=h.find('a',href=True)
+        if not a or not 5<=len(title)<=180 or not valid_title(title):continue
+        dest=urljoin(url,a['href'])
+        if not valid_url(dest) or urlparse(dest).netloc!=urlparse(url).netloc:continue
+        # Only the immediate following block or same-card sibling; not other headings.
+        nxt=h.find_next_sibling()
+        if nxt is None or nxt.name in ('h1','h2','h3','h4'):continue
+        ds=context_range(clean(nxt.get_text(' ',strip=True)))
+        if len(ds)==1:
+            x,y,_=ds[0];e=row(fid,title,x,y,dest,eventkind(title))
+            if e:out.append(e)
+    return out
+
+def wajima_index(soup,url):
+    out=[]
+    for a in soup.find_all('a',href=True):
+        t=clean(a.get_text(' ',strip=True));dest=urljoin(url,a['href'])
+        if not re.match(r'^(開催中の展覧会|次回開催の展覧会)',t) or '/events/event/' not in dest:continue
+        ds=context_range(t)
+        if len(ds)!=1:continue
+        x,y,m=ds[0];title=re.sub(r'^(開催中の展覧会|次回開催の展覧会)\s*','',t[:m.start()]).strip()
+        if (e:=row('v3-026',title,x,y,dest)):out.append(e)
+    return out
+
+def dinosaur_index(soup,url):
+    out=[]
+    for a in soup.find_all('a',href=True):
+        title=clean(a.get_text(' ',strip=True));dest=urljoin(url,a['href']);u=urlparse(dest)
+        m=re.fullmatch(r'/event/(20\d{2})(\d{2})(\d{2})\.jpg',u.path)
+        if not m or u.netloc!=urlparse(url).netloc or not LEARN_RE.search(title) or re.search('子ども|親子|中止|終了',title):continue
+        d=date(*m.groups());block=a.find_parent('dd') or a.find_parent('li') or a.parent
+        prev=block.find_previous_sibling('dt') if block else None
+        text=clean((prev.get_text(' ',strip=True)+' ' if prev else '')+(block.get_text(' ',strip=True) if block else ''))
+        if not d or not re.search(r'(?<!\d)'+str(int(m[2]))+r'月\s*'+str(int(m[3]))+r'日',text):continue
+        e=row('v3-070',title,d,d,dest,'講演')
+        if e:
+            learning_meta(e,None,text)
+            if '申し込み不要' in text:e['registrationText']='申込不要（公式案内を確認）'
+            out.append(e)
+    return out
+
+def nishida_index(soup,url):
+    out=[];lines=text_lines(soup);fy=printed_fiscal(soup,url)
+    if not fy:
+        m=re.search(r'(20\d{2})年度\s*西田幾多郎哲学講座',' '.join(lines));fy=int(m[1]) if m else None
+    for i,t in enumerate(lines):
+        if '特別展' not in t or not valid_title(t) or i+1>=len(lines):continue
+        nxt=lines[i+1];m=re.match(r'^会\s*期\s*[:：]\s*(.*)',nxt)
+        if not m:continue
+        ds=flexible(m[1] or (lines[i+2] if i+2<len(lines) else ''),fy)
+        if len(ds)==1:
+            a,b,_=ds[0];e=row('v3-008',t,a,b,url)
+            if e:out.append(e)
+    # The printed annual philosophy course table contains date, subject and speaker.
+    for table in soup.find_all('table'):
+        trs=table.find_all('tr');year=fy
+        if not year:continue
+        for tr in trs:
+            cells=[clean(c.get_text(' ',strip=True)) for c in tr.find_all(['td','th'],recursive=False)]
+            if len(cells)!=4 or not re.fullmatch(r'[①②③④⑤⑥⑦⑧⑨⑩\d]+',cells[0]):continue
+            if not ('時' in cells[1] or ':' in cells[1]) or '中止' in ' '.join(cells):continue
+            ds=flexible(cells[1],year,single=True)
+            if len(ds)!=1:continue
+            a,b,_=ds[0];e=row('v3-008','西田幾多郎哲学講座：'+cells[2],a,b,url,'講演')
+            if e:
+                e['learningType']='course'
+                if cells[3] not in ('^','〃',''):e['speaker']=cells[3]
+                out.append(learning_meta(e,None,cells[1]))
+    return out
+
+# Source coverage is intentionally bounded: only official same-host event links,
+# with an explicit title and a labeled date. Directories and shared portals excluded.
+DISCOVER_RE=re.compile(r'展覧会|企画展|特別展|コレクション展|講演会|講座|ギャラリートーク|展示解説|セミナー|ワークショップ|イベント|年間スケジュール')
+def discover_links(soup,url,limit=3):
+    out=[];seen=set()
+    for a in soup.find_all('a',href=True):
+        t=clean(a.get_text(' ',strip=True));dest=urldefrag(urljoin(url,a['href']))[0];u=urlparse(dest)
+        if not valid_url(dest) or u.netloc!=urlparse(url).netloc or dest==url or dest in seen:continue
+        if not DISCOVER_RE.search(t) or re.search(r'過去|終了|募集|中止|チケット|予約|PDF|ブログ',t) or u.path.lower().endswith(('.pdf','.jpg','.png','.zip')):continue
+        # Must look like an event detail/index path, not arbitrary website actions.
+        if not re.search(r'event|exhibit|exhibition|kikaku|special|lecture|schedule|program|kouza|/20\d{2}',u.path,re.I):continue
+        seen.add(dest);out.append(dest)
+        if len(out)>=limit:break
+    return out
+
+
 def extra_sources(facilities):
     rows=[]; attempted={};errors={}
     def run(ids,label,url,fn):
@@ -400,6 +760,29 @@ def extra_sources(facilities):
         except Exception as ex:
             for fid in ids:errors.setdefault(fid,[]).append(f'{label}: {ex}')
             print('source error',label,str(ex)[:180])
+    def nanao_home(s,u):
+        links=list_links(s,u,NANAO_SCHEDULE_RE,4)
+        if not links:raise RuntimeError('年間展覧会ページのリンク未確認')
+        for link in links:run({NANAO},'七尾美術館・年間展覧会と関連催事',link,nanao_sources)
+        return []
+    run({NANAO},'七尾美術館・年間予定の探索',NANAO_HOME,nanao_home)
+    # Current annual schedule is an explicit fallback, not a replacement for future discovery.
+    run({NANAO},'七尾美術館・年間展覧会と関連催事','https://nanao-art-museum.jp/2026-2027',nanao_sources)
+    run({'v3-026'},'輪島漆芸美術館・展覧会','https://www.art.city.wajima.ishikawa.jp/',wajima_index)
+    run({'v3-008'},'西田哲学館・企画展と講座','https://www.nishidatetsugakukan.org/',nishida_index)
+    run({'v3-020'},'加賀市美術館・展覧会一覧','https://kagabi.kagashi-ss.com/event/',lambda s,u:heading_ranges(s,u,'v3-020'))
+    def targeted_index(s,u,fid,pattern):
+        for link in list_links(s,u,pattern,10):
+            run({fid},'公式イベント詳細',link,lambda x,y:explicit_detail(x,y,fid))
+        return []
+    for url in ('https://nanao-af.jp/glass/','https://nanao-af.jp/glass/event-program/'):
+        run({'v3-024'},'能登島ガラス美術館・展覧会と教育普及',url,lambda s,u:targeted_index(s,u,'v3-024',r'/glass/(?:exhibition20\d{2}|event-program20\d{2})[^/]+/?$'))
+    run({'v3-070'},'恐竜博物館・学びの講座','https://www.dinosaur.pref.fukui.jp/event/',lambda s,u:dinosaur_index(s,u)+targeted_index(s,u,'v3-070',r'/event/(?:index\.php/)?20\d{2}/20\d{6}/?$'))
+    for fid,label,url,source in [
+        ('ishibi','石川県立美術館・講座イベント','https://www.ishibi.pref.ishikawa.jp/event/','ishibi'),
+        ('21','金沢21世紀美術館・トークイベント','https://www.kanazawa21.jp/event/','21'),
+        ('toyamaart','富山県美術館・トークセミナー','https://tad-toyama.jp/exhibition-event/category/event/seminar','tad')]:
+        run({fid},label,url,lambda s,u,fid=fid,source=source:learn_list(s,u,fid,source))
     run(MANABI_IDS,'まなびの広場・施設一覧',MANABI+'/archives/news/7781',lambda s,u:manabi_summary(s,u,facilities))
     # Discover new facility summary notices and event details, with a bounded request budget.
     def manabi_index(s,u):
@@ -412,7 +795,7 @@ def extra_sources(facilities):
             run(MANABI_IDS,'まなびの広場・施設一覧',link,lambda x,y:manabi_summary(x,y,facilities))
         return []
     run(MANABI_IDS,'まなびの広場・新着',MANABI+'/archives/news',news)
-    for fid,mid in {'honda':2325,'arch':5760,'gold':2278,'rek':2259,'fukuihist':2370,'kutani':2246}.items():
+    for fid,mid in {'honda':2325,'arch':5760,'gold':2278,'rek':2259,'fukuihist':2370,'kutani':2246,'v3-023':2248}.items():
         run({fid},'日本博物館協会',f'https://www.j-muse.or.jp/introduction/detail/?mid={mid}',lambda s,u,fid=fid:association(s,u,fid))
     run({'ishibi'},'石川県立美術館・展覧会','https://www.ishibi.pref.ishikawa.jp/',lambda s,u:dated_links(s,u,'ishibi',r'^/exhibition/[^/]+'))
     run({'kutani','kama'},'加賀市・文化施設イベント','https://www.city.kaga.ishikawa.jp/ed/bunka_shinko/16804.html',lambda s,u:kaga(s,u,facilities))
@@ -465,7 +848,8 @@ def rek_lectures(soup,url):
         a,b,_=ds[0]; title=cells[3]
         if not valid_title(title):continue
         e=row('rek','れきはくゼミナール：'+title,a,b,url,'講演',False)
-        if e:out.append(e)
+        if e:
+            e['speaker']=cells[2];e['learningType']='course';out.append(e)
     return out
 
 def rek_schedule(soup,url):
@@ -515,6 +899,19 @@ def main():
     seed=ROOT/'facilities-v3.json'
     if seed.exists():extend_facilities(data,json.loads(seed.read_text(encoding='utf-8')))
     else:raise RuntimeError('facilities-v3.json がありません')
+    patch=ROOT/'updates-v32.json'
+    if patch.exists():
+        v32=json.loads(patch.read_text(encoding='utf-8'))
+        for f in facilities:
+            f.update(v32.get('metadata',{}).get(f['id'],{}))
+        if not data.get('v32SeedApplied'):
+            for e in v32.get('events',[]):
+                if not any(o['facilityId']==e['facilityId'] and o['start']==e['start'] and titlekey(o['title'])==titlekey(e['title']) for o in events):merge(events,[e])
+            cm={(q['facilityId'],q['start'],q['end']):q for q in v32.get('closures',[])}
+            cm.update({(q['facilityId'],q['start'],q['end']):q for q in data.get('closures',[])})
+            data['closures']=list(cm.values())
+            data['v32SeedApplied']=True
+    else:raise RuntimeError('updates-v32.json がありません')
     def note(fid,state,count=0,detail=''):
         status[fid]={'status':state,'count':count,'attempted':TODAY.isoformat(),'detail':detail[:160]}
     # Three calendar months; never infer missing events are absent.
@@ -539,7 +936,13 @@ def main():
     extra,attempted,errors=extra_sources(facilities)
     for f in facilities:
         fid=f['id']
-        if fid in TOYAMA_IDS:continue
+        if fid in TOYAMA_IDS:
+            added=[e for e,label in extra if e['facilityId']==fid]
+            if added:
+                merge(events,added)
+                combined=[e for e in toy if e['facilityId']==fid]+added
+                note(fid,'取得あり',len({(titlekey(e['title']),e['start']) for e in combined}),'富山県博物館協会・専用イベントページ')
+            continue
         rs=[e for e,label in extra if e['facilityId']==fid]
         labels={label for e,label in extra if e['facilityId']==fid}
         # Retain primary sources; prefer their links when available.
@@ -558,6 +961,23 @@ def main():
         if n:note(fid,'取得あり',n,'・'.join(sorted(labels))+('（公式取得失敗、代替あり）' if direct_error else ''))
         elif direct_error:note(fid,'取得エラー',detail='代替情報なし / '+direct_error)
         else:note(fid,'情報未確認',detail='対応形式で日付付き情報なし'+('（代替サイト一部失敗）' if errors.get(fid) else ''))
+    discovery_budget=24
+    shared_urls={f['url'] for f in facilities if sum(g['url']==f['url'] for g in facilities)>1}
+    offset=(TODAY.toordinal()//7*17)%len(facilities) if facilities else 0
+    for f in facilities[offset:]+facilities[:offset]:
+        if discovery_budget<=0 or time.monotonic()-STARTED>850:break
+        fid=f['id']
+        if f.get('directory') or f['url'] in shared_urls or urlparse(f['url']).netloc in {'www.kanazawa-museum.jp','komatsu-museum.jp','museum.bunka.go.jp','fukui-archive.com'} or fid in TOYAMA_IDS or status.get(fid,{}).get('status')=='取得あり':continue
+        cached=PAGE_CACHE.get(f['url'])
+        if not cached:continue
+        soup,url=cached;found=[]
+        for link in discover_links(soup,url,min(3,discovery_budget)):
+            discovery_budget-=1
+            try:
+                detail,dest=fetch(link);found+=explicit_detail(detail,dest,fid)+structured(detail,dest,fid)
+            except Exception as ex:errors.setdefault(fid,[]).append('公式詳細探索: '+str(ex))
+        if found:
+            merge(events,found);note(fid,'取得あり',len({(titlekey(e['title']),e['start']) for e in found}),'公式イベント詳細（追加探索）')
     repair_event_urls(events,facilities)
     # Refresh only authoritative closure sections; preserve previous values on failure.
     closures=data.get('closures',[])
@@ -570,8 +990,11 @@ def main():
     data['closures']=closures
     for e in events:
         if re.search(r'^常設展|^常設展示',e['title']):e['kind']='常設展'
+        elif not e.get('learningType'):
+            k=learning_kind(e['title'],e.get('speaker',''))
+            if k:e['learningType']=k
     # Even a failed run publishes diagnostics, but never replaces previous event data with an empty list.
-    data['collection']={'attempted':dt.datetime.now(JST).isoformat(timespec='seconds'),'facilities':status,'method':'weekly-github-actions-v3.0','sourceErrors':{k:list(dict.fromkeys(v))[:5] for k,v in errors.items()}}
+    data['collection']={'attempted':dt.datetime.now(JST).isoformat(timespec='seconds'),'facilities':status,'method':'weekly-github-actions-v3.2','sourceErrors':{k:list(dict.fromkeys(v))[:5] for k,v in errors.items()}}
     if any(x['status']=='取得あり' for x in status.values()):data['checked']=TODAY.isoformat()
     data['revision']=max(int(data.get('revision',2))+1,int(time.time()))
     temp=path.with_suffix('.tmp');temp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');temp.replace(path)

@@ -94,4 +94,70 @@ class V3Tests(unittest.TestCase):
   from collector import extend_facilities
   d={'facilities':[{'id':'original','name':'旧施設'}],'events':[]};seed={'facilities':[{'id':'v3-001','name':'追加施設'}]}
   extend_facilities(d,seed);extend_facilities(d,seed);self.assertEqual(len(d['facilities']),2);self.assertEqual(d['facilities'][0]['id'],'original')
+class V31Tests(unittest.TestCase):
+ def setUp(self):
+  from unittest.mock import patch
+  self.p=patch('collector.TODAY',dt.date(2026,12,12));self.p.start();self.addCleanup(self.p.stop)
+ def soup(self,x):return BeautifulSoup(x,'html.parser')
+ def test_ishibi_learning(self):
+  from collector import learn_list
+  from unittest.mock import patch
+  index=self.soup('<a href="/event/event-18890-2/">2027年1月23日（土） 開催 展覧会関連 前田家の茶道具 ギャラリートーク</a>')
+  detail=self.soup('<table><tr><th>開催日時</th><td>1月23日（土）13時30分～14時</td></tr><tr><th>講師</th><td>当館学芸員</td></tr></table><p>申込不要</p>')
+  with patch('collector.fetch',return_value=(detail,'https://example.org/event/event-18890-2/')):
+   r=learn_list(index,'https://example.org/event/','ishibi','ishibi')
+  self.assertEqual(len(r),1);self.assertEqual(r[0]['learningType'],'curator');self.assertEqual(r[0]['start'],'2027-01-23');self.assertEqual(r[0]['speaker'],'当館学芸員');self.assertEqual(r[0]['timeText'],'13時30分~14時');self.assertIn('申込不要',r[0]['registrationText'])
+ def test_guest_and_deadline(self):
+  from collector import learn_list
+  from unittest.mock import patch
+  index=self.soup('<a href="/data_list.php?d=2366&amp;g=25">ゲストによる特別講演会 2027年1月16日(土) 開催予定 レクチャー・トーク 説明</a>')
+  detail=self.soup('<h5>期間：</h5><p>2027年1月16日(土) 14:00〜16:00</p><h5>申込期間：</h5><p>2026年12月15日～2027年1月10日</p><h5>申込方法</h5><p>公式サイトで申し込み</p>')
+  with patch('collector.fetch',return_value=(detail,'https://example.org/data_list.php?d=2366&g=25')):
+   r=learn_list(index,'https://example.org/event/','21','21')
+  self.assertEqual(len(r),1);self.assertEqual(r[0]['registrationDeadline'],'2027-01-10');self.assertEqual(r[0]['registrationStart'],'2026-12-15');self.assertEqual(r[0]['timeText'],'14:00〜16:00')
+ def test_series_no_fake_dates(self):
+  from collector import learn_list
+  from unittest.mock import patch
+  index=self.soup('<a href="/exhibition-event/20693">トーク・セミナー TADアート・レクチャー（全5回） 2026年9月6日、10月31日、11月28日、2027年2月7日、3月13日</a>')
+  with patch('collector.fetch',side_effect=RuntimeError('offline')):
+   r=learn_list(index,'https://example.org/exhibition-event/','toyamaart','tad')
+  self.assertEqual([e['start'] for e in r],['2027-02-07','2027-03-13']);self.assertTrue(all(e['start']==e['end'] for e in r))
+ def test_skip_ambiguous_and_cancelled(self):
+  from collector import learn_list
+  from unittest.mock import patch
+  index=self.soup('<a href="/data_list.php?d=1&amp;g=25">講演会 2027年1月16日(土)〜1月20日(水) 開催予定</a><a href="/data_list.php?d=2&amp;g=25">講演会 2027年1月16日(土) 開催中止</a>')
+  with patch('collector.fetch') as f:
+   self.assertEqual(learn_list(index,'https://example.org/event/','21','21'),[]);f.assert_not_called()
+ def test_preserve_id_and_first_seen(self):
+  from collector import merge
+  old=dict(id='old',facilityId='21',title='ギャラリートーク',start='2027-01-16',end='2027-01-16',kind='見学会',free=False,firstSeen='2026-12-01');e=[old]
+  merge(e,[dict(facilityId='21',title='ギャラリートーク',start='2027-01-16',end='2027-01-16',kind='講演',free=False,learningType='curator')]);self.assertEqual(len(e),1);self.assertEqual(e[0]['id'],'old');self.assertEqual(e[0]['firstSeen'],'2026-12-01')
+
+class V32Tests(unittest.TestCase):
+ def setUp(self):
+  import collector
+  self.c=collector;self.old=collector.TODAY;collector.TODAY=dt.date(2026,12,1)
+ def tearDown(self):self.c.TODAY=self.old
+ def soup(self,x):return BeautifulSoup(x,'html.parser')
+ def test_nanao_actual_layout(self):
+  s=self.soup('<main><h1>2026展覧会スケジュール</h1><p>●展覧会のご案内●</p><p>2026年4月〜2027年3月</p><p>●第1・2展示室［所蔵品展］<br>七美コレクションダイアリー<br>■会期<br>2月21日(土)～5月24日(日)</p><p>●第1・2・3展示室［特別展］<br><a href="/2026blgnip">2026イタリア・ボローニャ<br>国際絵本原画展</a><br>■会期<br>11月7日(土)～12月13日(日)《会期中無休》<br>■観覧料<br>一般1,000円</p><p>●第1・2展示室［所蔵品展］<br>暮らしを彩る<br>■会期<br>12月19日(土)～2027年2月14日(日)</p><p>●第1・2展示室［所蔵品展］<br>新収蔵作品公開<br>■会期<br>2月26日(金)～4月18日(日)</p><p>●市民ギャラリー●</p><p>北國写真展 七尾展<br>会　期：12月25日(金)～27日(日)<br>観覧料：無料</p><p>●池田コレクション展示期間●</p></main>')
+  r=self.c.nanao_schedule(s,'https://nanao-art-museum.jp/2026-2027');self.assertEqual(len(r),4);self.assertEqual(r[0]['start'],'2026-11-07');self.assertEqual(r[0]['url'],'https://nanao-art-museum.jp/2026blgnip');self.assertEqual(r[2]['end'],'2027-04-18');self.assertEqual(r[3]['end'],'2026-12-27');self.assertTrue(r[3]['free'])
+ def test_related_is_separate_single_day(self):
+  s=self.soup('<main><h2>～関連イベント～</h2><p>★おはなし鑑賞デー&ギャラリートーク</p><p>日時：<br>11/19(木)　※石川県民育児の日<br>12/6(日)</p><p>ギャラリートークの所要時間：<br>①10:00～10:30<br>②14:00～14:30</p><p>ギャラリートーク講師：<br>当館学芸員</p><p>会場：<br>展示室内</p><p>★展示解説（中止）</p><p>日時：<br>12/7(月)<br>開催中止</p></main>')
+  r=self.c.nanao_related(s,'https://nanao-art-museum.jp/2026blgnip',{'start':'2026-11-07','end':'2026-12-13','title':'ボローニャ国際絵本原画展'});self.assertEqual(len(r),1);self.assertEqual(r[0]['start'],'2026-12-06');self.assertEqual(r[0]['learningType'],'curator');self.assertEqual(r[0]['speaker'],'当館学芸員')
+ def test_glass_table_date(self):
+  s=self.soup('<h1>石川のガラス、その現在地</h1><table><tr><td>会期</td><td>2026年10月３日(土)～2027年１月11日(月・祝)<br>※休館日：毎月第3火曜日</td></tr></table>');r=self.c.explicit_detail(s,'https://nanao-af.jp/glass/exhibition2026-2/','v3-024');self.assertEqual(len(r),1);self.assertEqual(r[0]['end'],'2027-01-11')
+ def test_kaga_heading(self):
+  s=self.soup('<h2><a href="/event/a">北國写真連盟加賀支部会員展</a></h2><p>2027年 1月7日(木) ～ 1月17日(日)</p>');self.assertEqual(self.c.heading_ranges(s,'https://kagabi.kagashi-ss.com/event/','v3-020')[0]['end'],'2027-01-17')
+ def test_wajima(self):
+  s=self.soup('<a href="/events/event/2718">開催中の展覧会 アジアの漆芸展―うるしの国々― 2026年7月25日(土)～2027年1月17日(日) 説明</a>');self.assertEqual(self.c.wajima_index(s,'https://www.art.city.wajima.ishikawa.jp/')[0]['end'],'2027-01-17')
+ def test_discovery_excludes_external_archive(self):
+  s=self.soup('<a href="/event/1">展覧会</a><a href="https://other.example/event/2">展覧会</a><a href="/event/past">過去の展覧会</a><a href="/event/3.pdf">展覧会PDF</a>');self.assertEqual(self.c.discover_links(s,'https://example.org/'),['https://example.org/event/1'])
+ def test_no_news_date(self):
+  s=self.soup('<h1>企画展のお知らせ</h1><p>2026年12月12日 更新</p><p>申込締切：2027年1月5日</p>');self.assertEqual(self.c.explicit_detail(s,'https://example.org/event/1','v3-023'),[])
+ def test_dinosaur_flyer(self):
+  s=self.soup('<dl><dt>1月17日</dt><dd>14:00〜15:00 <a href="/event/20270117.jpg">セミナーPLUS「フクイティタンの前肢と後肢を復元する」</a></dd></dl>');r=self.c.dinosaur_index(s,'https://www.dinosaur.pref.fukui.jp/event/');self.assertEqual(r[0]['start'],'2027-01-17');self.assertEqual(r[0]['timeText'],'14:00〜15:00')
+ def test_nishida_course(self):
+  s=self.soup('<h2>2026年度 西田幾多郎哲学講座</h2><table><tr><td>⑧</td><td>2027年 1月9日(土) 13時30分～15時30分</td><td>近代日本の美学①</td><td>小田部 胤久</td></tr><tr><td>⑨</td><td>1月10日(日) 10時～12時</td><td>近代日本の美学②</td><td>^</td></tr></table>');r=self.c.nishida_index(s,'https://www.nishidatetsugakukan.org/');self.assertEqual(len(r),2);self.assertEqual(r[1]['start'],'2027-01-10')
+
 if __name__=='__main__':unittest.main()
