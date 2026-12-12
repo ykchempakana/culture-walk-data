@@ -565,8 +565,8 @@
       "region": "石川",
       "category": "文学・哲学",
       "minutes": 40,
-      "lat": null,
-      "lon": null,
+      "lat": 36.714346,
+      "lon": 136.693836,
       "url": "https://www.nishidatetsugakukan.org/",
       "hidden": true,
       "indoor": true,
@@ -805,14 +805,15 @@
       "region": "石川",
       "category": "美術・写真",
       "minutes": 90,
-      "lat": null,
-      "lon": null,
+      "lat": 37.044806,
+      "lon": 136.953549,
       "url": "https://nanao-art-museum.jp/",
       "hidden": false,
       "indoor": true,
       "directory": false,
       "timeEstimate": "市町村単位の概算",
-      "sourceGroup": "other"
+      "sourceGroup": "other",
+      "hoursUrl": "https://nanao-art-museum.jp/userguide"
     },
     {
       "id": "v3-024",
@@ -821,14 +822,15 @@
       "region": "石川",
       "category": "伝統工芸",
       "minutes": 100,
-      "lat": null,
-      "lon": null,
-      "url": "https://nanao-af.jp/",
+      "lat": 37.1373877,
+      "lon": 136.9964976,
+      "url": "https://nanao-af.jp/glass/",
       "hidden": true,
       "indoor": true,
       "directory": false,
       "timeEstimate": "市町村単位の概算",
-      "sourceGroup": "other"
+      "sourceGroup": "other",
+      "hoursUrl": "https://nanao-af.jp/glass/info/"
     },
     {
       "id": "v3-025",
@@ -1557,14 +1559,17 @@
       "region": "福井",
       "category": "自然",
       "minutes": 115,
-      "lat": null,
-      "lon": null,
+      "lat": 36.082846,
+      "lon": 136.506519,
       "url": "https://www.dinosaur.pref.fukui.jp/",
       "hidden": false,
       "indoor": false,
       "directory": false,
       "timeEstimate": "市町村単位の概算",
-      "sourceGroup": "fukui"
+      "sourceGroup": "fukui",
+      "permanent": "恐竜・地球の科学・生命の歴史の常設展示",
+      "permanentUrl": "https://www.dinosaur.pref.fukui.jp/guide/fee.html",
+      "hoursUrl": "https://www.dinosaur.pref.fukui.jp/guide/fee.html"
     },
     {
       "id": "v3-071",
@@ -2100,7 +2105,8 @@
       "url": "https://www.kanazawa-museum.jp/daisetz/activities_02.html",
       "kind": "見学会",
       "free": false,
-      "checked": "2026-12-11"
+      "checked": "2026-12-11",
+      "learningType": "tour"
     },
     {
       "id": "daisetz-2027-01-11",
@@ -2122,7 +2128,8 @@
       "url": "https://www.kanazawa-museum.jp/daisetz/activities_02.html",
       "kind": "見学会",
       "free": false,
-      "checked": "2026-12-11"
+      "checked": "2026-12-11",
+      "learningType": "tour"
     },
     {
       "id": "daisetz-2027-04-11",
@@ -2133,7 +2140,8 @@
       "url": "https://www.kanazawa-museum.jp/daisetz/activities_02.html",
       "kind": "見学会",
       "free": false,
-      "checked": "2026-12-11"
+      "checked": "2026-12-11",
+      "learningType": "tour"
     },
     {
       "facilityId": "manyou",
@@ -2198,7 +2206,7 @@
       "url": "https://museums.toyamaken.jp/exhibition/%e5%b8%b8%e8%a8%ad%e5%b1%95%e3%80%8c%e9%ab%98%e5%b2%a1%e3%82%82%e3%81%ae%e3%81%8c%e3%81%9f%e3%82%8a%e2%80%95%e6%a5%bd%e3%81%97%e3%81%8f%e7%9f%a5%e3%82%8d%e3%81%86%ef%bc%81%e3%81%b2%e3%82%89%e3%82%81-5/",
       "kind": "常設展",
       "free": false,
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": "auto-eb2ecacd9ce2fe352c1a"
     },
     {
@@ -2639,7 +2647,9 @@
       "url": "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026022706",
       "kind": "講演",
       "free": true,
-      "checked": "2026-12-12"
+      "checked": "2026-12-12",
+      "speaker": "林 亮太",
+      "learningType": "course"
     },
     {
       "id": "v3-rek-1",
@@ -2650,7 +2660,9 @@
       "url": "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026022706",
       "kind": "講演",
       "free": true,
-      "checked": "2026-12-12"
+      "checked": "2026-12-12",
+      "speaker": "野村 将之",
+      "learningType": "course"
     },
     {
       "id": "v3-rek-2",
@@ -2661,7 +2673,9 @@
       "url": "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026022706",
       "kind": "講演",
       "free": true,
-      "checked": "2026-12-12"
+      "checked": "2026-12-12",
+      "speaker": "岡崎 道子",
+      "learningType": "course"
     },
     {
       "facilityId": "v3-054",
@@ -3043,18 +3057,467 @@
       "start": "2026-12-12",
       "end": "2026-12-12",
       "url": "https://asakura-museum.pref.fukui.lg.jp/event/archives/213",
+      "kind": "講演",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-7b9ff3b054e95f8d4e79",
+      "learningType": "talk"
+    },
+    {
+      "id": "auto-d2b4f052bc874cf3d062",
+      "facilityId": "ishibi",
+      "title": "前田育徳会尊経閣文庫 ギャラリートーク 前田家の茶道具",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "url": "https://www.ishibi.pref.ishikawa.jp/event/event-18890-2/",
+      "kind": "講演",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "learningType": "curator",
+      "speaker": "当館学芸員",
+      "timeText": "13時30分~14時",
+      "registrationText": "申込不要（公式案内を確認）",
+      "feeText": "コレクション展観覧料が必要"
+    },
+    {
+      "id": "auto-1d4cf4e36676e52c7fb8",
+      "facilityId": "ishibi",
+      "title": "前田育徳会尊経閣文庫 ギャラリートーク 前田家の天神信仰と文房具",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "url": "https://www.ishibi.pref.ishikawa.jp/event/event-18890-3/",
+      "kind": "講演",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "learningType": "curator",
+      "speaker": "当館学芸員",
+      "timeText": "13時30分~14時",
+      "registrationText": "申込不要（公式案内を確認）",
+      "feeText": "コレクション展観覧料が必要"
+    },
+    {
+      "id": "auto-1c140566edff58a1e746",
+      "facilityId": "21",
+      "title": "フォーラム・アール これからを話そう 田村太郎 トーク&ディスカッション「あなたも、わたしも、安心できる美術館へ 〜もしものときのことを、一緒に考えよう」",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "url": "https://www.kanazawa21.jp/data_list.php?g=25&d=2366",
+      "kind": "講演",
+      "free": true,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "learningType": "talk",
+      "speaker": "田村太郎",
+      "timeText": "14:00〜16:00",
+      "registrationText": "Peatixよりお申込ください。 トークの申込はこちら(Peatix)",
+      "feeText": "無料"
+    },
+    {
+      "id": "auto-d08e6422b0e98708edd7",
+      "facilityId": "toyamaart",
+      "title": "開館10周年プレ企画 令和8年度 TADアート・レクチャー(全5回)",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "url": "https://tad-toyama.jp/exhibition-event/20693",
+      "kind": "講演",
+      "free": true,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "learningType": "talk",
+      "sessionTitle": "日本の近現代美術と女性の美術家たち",
+      "speaker": "中嶋泉氏",
+      "timeText": "14:00~15:30",
+      "registrationText": "申込不要（定員50名）",
+      "feeText": "無料"
+    },
+    {
+      "id": "auto-c06db56c5ef6190d37a0",
+      "facilityId": "toyamaart",
+      "title": "開館10周年プレ企画 令和8年度 TADアート・レクチャー(全5回)",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "url": "https://tad-toyama.jp/exhibition-event/20693",
+      "kind": "講演",
+      "free": true,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "learningType": "talk",
+      "sessionTitle": "セザンヌの林檎",
+      "speaker": "永井隆則氏",
+      "timeText": "14:00~15:30",
+      "registrationText": "申込不要（定員50名）",
+      "feeText": "無料"
+    },
+    {
+      "id": "v32-d6dea3ec933debcbaa",
+      "facilityId": "v3-023",
+      "title": "[特別展] 2026イタリア・ボローニャ 国際絵本原画展",
+      "start": "2026-11-07",
+      "end": "2026-12-13",
+      "url": "https://nanao-art-museum.jp/2026-2027",
       "kind": "展覧会",
       "free": false,
       "checked": "2026-12-12",
-      "id": "auto-7b9ff3b054e95f8d4e79"
+      "firstSeen": "2026-12-12",
+      "feeText": "一般1,000円、大学生350円、高校生以下無料"
+    },
+    {
+      "id": "v32-88827ef5ae78d70c09",
+      "facilityId": "v3-023",
+      "title": "[所蔵品展] 暮らしを彩る ~器と調度の美~ ~花によせて~",
+      "start": "2026-12-19",
+      "end": "2027-02-14",
+      "url": "https://nanao-art-museum.jp/2026-2027",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "v32-9325a17ac9b92d09d8",
+      "facilityId": "v3-023",
+      "title": "[所蔵品展] 新収蔵作品公開 ~長谷川派から狩野派・雲谷派・琳派まで~ ~彫刻を中心に~",
+      "start": "2027-02-26",
+      "end": "2027-04-18",
+      "url": "https://nanao-art-museum.jp/2026-2027",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "v32-acf2742e42dd318b6a",
+      "facilityId": "v3-023",
+      "title": "北國写真展 七尾展",
+      "start": "2026-12-25",
+      "end": "2026-12-27",
+      "url": "https://nanao-art-museum.jp/2026-2027",
+      "kind": "展覧会",
+      "free": true,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "v32-6d12d66674f32a6743",
+      "facilityId": "v3-023",
+      "title": "つちのこ1032体展",
+      "start": "2027-03-03",
+      "end": "2027-03-07",
+      "url": "https://nanao-art-museum.jp/2026-2027",
+      "kind": "展覧会",
+      "free": true,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "v32-f95bf314b8094d0ae3",
+      "facilityId": "v3-023",
+      "title": "「五つの部屋」+展",
+      "start": "2027-03-16",
+      "end": "2027-03-28",
+      "url": "https://nanao-art-museum.jp/2026-2027",
+      "kind": "展覧会",
+      "free": true,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "v32-0afd4db65e326c1e21",
+      "facilityId": "v3-023",
+      "title": "おはなし鑑賞デー＆ギャラリートーク",
+      "start": "2026-11-19",
+      "end": "2026-11-19",
+      "url": "https://nanao-art-museum.jp/2026blgnip",
+      "kind": "講演",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "learningType": "curator",
+      "speaker": "当館学芸員",
+      "timeText": "10:00～10:30／14:00～14:30"
+    },
+    {
+      "id": "v32-a4e2fb323255558c05",
+      "facilityId": "v3-023",
+      "title": "おはなし鑑賞デー＆ギャラリートーク",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "url": "https://nanao-art-museum.jp/2026blgnip",
+      "kind": "講演",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "learningType": "curator",
+      "speaker": "当館学芸員",
+      "timeText": "10:00～10:30／14:00～14:30"
+    },
+    {
+      "id": "v32-9753edbf055da236bb",
+      "facilityId": "v3-024",
+      "title": "石川のガラス、その現在地",
+      "start": "2026-10-03",
+      "end": "2027-01-11",
+      "url": "https://nanao-af.jp/glass/exhibition2026-2/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "v32-0d54f6900ad1142d39",
+      "facilityId": "v3-026",
+      "title": "アジアの漆芸展―うるしの国々―",
+      "start": "2026-07-25",
+      "end": "2027-01-17",
+      "url": "https://www.art.city.wajima.ishikawa.jp/events/event/2718",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "v32-acbd6af98c67d4af8e",
+      "facilityId": "v3-026",
+      "title": "第44回日本伝統漆芸展",
+      "start": "2027-02-06",
+      "end": "2027-02-28",
+      "url": "https://www.art.city.wajima.ishikawa.jp/events/event/2877",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "v32-a2e1f5fbb19bf2df5c",
+      "facilityId": "v3-008",
+      "title": "鈴木大拙没後60年記念特別展「幾多郎と大拙-億劫相別れて須臾も離れず-」",
+      "start": "2026-09-29",
+      "end": "2027-03-22",
+      "url": "https://www.nishidatetsugakukan.org/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "v32-9ce6927fe428748ccc",
+      "facilityId": "v3-008",
+      "title": "西田幾多郎哲学講座:近代日本の美学1 美的生活・芸道・汎律性",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "url": "https://www.nishidatetsugakukan.org/",
+      "kind": "講演",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "learningType": "course",
+      "timeText": "13時30分 ~ 15時30分",
+      "speaker": "小田部 胤久 氏 東京大学名誉教授 日本学士院会員",
+      "feeText": "対面1回500円",
+      "registrationText": "対面の各回受講は事前申込不要"
+    },
+    {
+      "id": "v32-04e0851d4dd5f66d86",
+      "facilityId": "v3-008",
+      "title": "西田幾多郎哲学講座：近代日本の美学② 型・気・自然",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "url": "https://www.nishidatetsugakukan.org/",
+      "kind": "講演",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "learningType": "course",
+      "timeText": "10:00～12:00",
+      "speaker": "小田部 胤久",
+      "feeText": "対面1回500円",
+      "registrationText": "対面の各回受講は事前申込不要"
+    },
+    {
+      "id": "v32-8d9066577ffecc7e8d",
+      "facilityId": "v3-008",
+      "title": "西田幾多郎哲学講座:アナログ世界とデジタル世界のあいだを歩む ――技術化された時代における人間性",
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "url": "https://www.nishidatetsugakukan.org/",
+      "kind": "講演",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "learningType": "course",
+      "timeText": "13時30分 ~ 15時30分",
+      "speaker": "Patrick Grüneberg 氏 (パトリック・グリューネベルク) 金沢大学准教授",
+      "feeText": "対面1回500円",
+      "registrationText": "対面の各回受講は事前申込不要"
+    },
+    {
+      "id": "v32-bd5dd8e701192ebc2c",
+      "facilityId": "v3-020",
+      "title": "北國写真連盟加賀支部会員展",
+      "start": "2027-01-07",
+      "end": "2027-01-17",
+      "url": "https://kagabi.kagashi-ss.com/event/%e5%8c%97%e5%9c%8b%e5%86%99%e7%9c%9f%e9%80%a3%e7%9b%9f%e5%8a%a0%e8%b3%80%e6%94%af%e9%83%a8%e4%bc%9a%e5%93%a1%e5%b1%95-15/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "v32-a17d7cad903b163143",
+      "facilityId": "v3-020",
+      "title": "第9回 加賀市美術館友の会 作品展",
+      "start": "2026-12-19",
+      "end": "2027-01-09",
+      "url": "https://kagabi.kagashi-ss.com/event/%e7%ac%ac9%e5%9b%9e-%e5%8a%a0%e8%b3%80%e5%b8%82%e7%be%8e%e8%a1%93%e9%a4%a8%e5%8f%8b%e3%81%ae%e4%bc%9a-%e4%bd%9c%e5%93%81%e5%b1%95/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "v32-d96639e0c520577d66",
+      "facilityId": "v3-020",
+      "title": "加賀市写真協会 秋の撮影旅行写真展",
+      "start": "2026-12-10",
+      "end": "2026-12-20",
+      "url": "https://kagabi.kagashi-ss.com/event/%e5%8a%a0%e8%b3%80%e5%b8%82%e5%86%99%e7%9c%9f%e5%8d%94%e4%bc%9a-%e7%a7%8b%e3%81%ae%e6%92%ae%e5%bd%b1%e6%97%85%e8%a1%8c%e5%86%99%e7%9c%9f%e5%b1%95/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "v32-de01da06eb5472a201",
+      "facilityId": "v3-020",
+      "title": "第2回 加賀市絵画クラブ小品展",
+      "start": "2026-12-06",
+      "end": "2026-12-13",
+      "url": "https://kagabi.kagashi-ss.com/event/%e7%ac%ac2%e5%9b%9e-%e5%8a%a0%e8%b3%80%e5%b8%82%e7%b5%b5%e7%94%bb%e3%82%af%e3%83%a9%e3%83%96%e5%b0%8f%e5%93%81%e5%b1%95/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "v32-b9de065809130c162d",
+      "facilityId": "v3-020",
+      "title": "加賀市美術館 名品展",
+      "start": "2026-11-20",
+      "end": "2027-02-14",
+      "url": "https://kagabi.kagashi-ss.com/event/%e5%8a%a0%e8%b3%80%e5%b8%82%e7%be%8e%e8%a1%93%e9%a4%a8-%e5%90%8d%e5%93%81%e5%b1%95-12/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "v32-055472dc58d3751703",
+      "facilityId": "v3-070",
+      "title": "博物館セミナー「分子から探る恐竜時代の植物~松ヤニや漢方薬の成分を手がかりに~」",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "url": "https://www.dinosaur.pref.fukui.jp/event/20261213.jpg",
+      "kind": "講演",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "learningType": "course",
+      "speaker": "中村 英人",
+      "timeText": "14:00〜15:00",
+      "registrationText": "申込不要（公式案内を確認）",
+      "feeText": "観覧券必要"
+    },
+    {
+      "id": "v32-7fad334d7afcbf6847",
+      "facilityId": "v3-070",
+      "title": "セミナーPLUS「フクイティタンの前肢と後肢を復元する」",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "url": "https://www.dinosaur.pref.fukui.jp/event/20270117.jpg",
+      "kind": "講演",
+      "free": false,
+      "checked": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "learningType": "course",
+      "speaker": "関谷 透",
+      "timeText": "14:00〜15:00",
+      "registrationText": "当日先着順",
+      "feeText": "観覧券必要"
+    },
+    {
+      "facilityId": "21",
+      "title": "「NEUTRAL COLORS NEW CIRCUIT / ニュー・サーキット」 関連イベント 石引パブリック × NEUTRAL COLORS 印刷レクチャー リソグラフ de CMYK",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "url": "https://www.kanazawa21.jp/data_list.php?g=25&d=2361",
+      "kind": "講演",
+      "free": false,
+      "checked": "2026-12-12",
+      "timeText": "17:30〜19:30",
+      "feeText": "無料",
+      "learningType": "talk",
+      "id": "auto-bea8d6e36321030667bd",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "facilityId": "21",
+      "title": "スペシャルこたつ座談会 IKIGAI〜幸せな人生のあり方って何だろう?",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "url": "https://www.kanazawa21.jp/data_list.php?g=25&d=2365",
+      "kind": "講演",
+      "free": false,
+      "checked": "2026-12-12",
+      "timeText": "15:00〜16:30",
+      "registrationText": "お申込はこちら WEBお申し込みフォーム",
+      "feeText": "無料",
+      "learningType": "talk",
+      "id": "auto-794e3b9c8f845e408eec",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "facilityId": "21",
+      "title": "フォーラム・アール これからを話そう 山岡瑞子 映画上映会&アフタートーク「大渦巻きを創作へ ―『Maelstrom』が描く世界」",
+      "start": "2027-02-11",
+      "end": "2027-02-11",
+      "url": "https://www.kanazawa21.jp/data_list.php?g=25&d=2367",
+      "kind": "講演",
+      "free": false,
+      "checked": "2026-12-12",
+      "timeText": "13:00〜14:20",
+      "registrationText": "Peatixよりお申込ください。 トークの申込はこちら(Peatix)",
+      "feeText": "無料",
+      "learningType": "talk",
+      "id": "auto-9e457fe4f797d163c071",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "facilityId": "v3-011",
+      "title": "特別企画展「ICONIC MOVIE CARS」フォトギャラリー追加",
+      "start": "2026-04-18",
+      "end": "2027-02-28",
+      "url": "https://www.motorcar-museum.jp/2026/08/31/11201/",
+      "kind": "展覧会",
+      "free": false,
+      "checked": "2026-12-12",
+      "id": "auto-c5337a190f7b76a35a8f",
+      "firstSeen": "2026-12-12"
     }
   ],
   "checked": "2026-12-12",
-  "revision": 1797023905,
+  "revision": 1797067764,
   "collection": {
-    "attempted": "2026-12-12T06:18:25+09:00",
+    "attempted": "2026-12-12T18:29:24+09:00",
     "facilities": {
-      "v3-063": {
+      "camera": {
+        "status": "取得あり",
+        "count": 3,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-042": {
         "status": "取得あり",
         "count": 1,
         "attempted": "2026-12-12",
@@ -3066,13 +3529,121 @@
         "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
-      "camera": {
+      "glass": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "takaoka": {
         "status": "取得あり",
         "count": 3,
         "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
-      "v3-034": {
+      "tonami": {
+        "status": "取得あり",
+        "count": 2,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-061": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-063": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-048": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-058": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-039": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-027": {
+        "status": "取得あり",
+        "count": 4,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-038": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-060": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-056": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-040": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-033": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "toyamaart": {
+        "status": "取得あり",
+        "count": 8,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会・専用イベントページ"
+      },
+      "v3-032": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "plant": {
+        "status": "取得あり",
+        "count": 5,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-062": {
+        "status": "取得あり",
+        "count": 2,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "tate": {
+        "status": "取得あり",
+        "count": 4,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "suiboku": {
         "status": "取得あり",
         "count": 1,
         "attempted": "2026-12-12",
@@ -3084,13 +3655,31 @@
         "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
-      "v3-038": {
+      "shinminato": {
         "status": "取得あり",
-        "count": 1,
+        "count": 2,
         "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
-      "manyou": {
+      "v3-030": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-051": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-029": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-052": {
         "status": "取得あり",
         "count": 3,
         "attempted": "2026-12-12",
@@ -3102,45 +3691,15 @@
         "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
-      "v3-058": {
+      "v3-043": {
         "status": "情報未確認",
         "count": 0,
         "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
-      "v3-045": {
-        "status": "取得あり",
-        "count": 2,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-055": {
+      "v3-047": {
         "status": "取得あり",
         "count": 1,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "shinminato": {
-        "status": "取得あり",
-        "count": 2,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-041": {
-        "status": "取得あり",
-        "count": 2,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-057": {
-        "status": "情報未確認",
-        "count": 0,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "tonami": {
-        "status": "取得あり",
-        "count": 2,
         "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
@@ -3150,57 +3709,39 @@
         "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
-      "v3-056": {
+      "v3-054": {
         "status": "取得あり",
         "count": 1,
         "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
-      "plant": {
-        "status": "取得あり",
-        "count": 5,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-033": {
+      "v3-053": {
         "status": "情報未確認",
         "count": 0,
         "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
-      "v3-043": {
-        "status": "情報未確認",
-        "count": 0,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-048": {
-        "status": "情報未確認",
-        "count": 0,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "suiboku": {
-        "status": "取得あり",
-        "count": 1,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-052": {
+      "manyou": {
         "status": "取得あり",
         "count": 3,
         "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
-      "v3-039": {
-        "status": "情報未確認",
-        "count": 0,
+      "v3-034": {
+        "status": "取得あり",
+        "count": 1,
         "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
-      "v3-042": {
+      "v3-041": {
         "status": "取得あり",
-        "count": 1,
+        "count": 2,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-045": {
+        "status": "取得あり",
+        "count": 2,
         "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
@@ -3210,7 +3751,37 @@
         "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
-      "v3-062": {
+      "v3-037": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-035": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-055": {
+        "status": "取得あり",
+        "count": 1,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-031": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "v3-057": {
+        "status": "情報未確認",
+        "count": 0,
+        "attempted": "2026-12-12",
+        "detail": "富山県博物館協会"
+      },
+      "ehon": {
         "status": "取得あり",
         "count": 2,
         "attempted": "2026-12-12",
@@ -3234,137 +3805,23 @@
         "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
-      "v3-061": {
-        "status": "情報未確認",
-        "count": 0,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-060": {
-        "status": "情報未確認",
-        "count": 0,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-051": {
-        "status": "情報未確認",
-        "count": 0,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-029": {
-        "status": "情報未確認",
-        "count": 0,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-037": {
-        "status": "取得あり",
-        "count": 1,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "glass": {
-        "status": "取得あり",
-        "count": 1,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-053": {
-        "status": "情報未確認",
-        "count": 0,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "tate": {
-        "status": "取得あり",
-        "count": 4,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-031": {
-        "status": "情報未確認",
-        "count": 0,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-027": {
-        "status": "取得あり",
-        "count": 4,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-035": {
-        "status": "取得あり",
-        "count": 1,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "takaoka": {
-        "status": "取得あり",
-        "count": 3,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-040": {
-        "status": "取得あり",
-        "count": 1,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
       "v3-036": {
         "status": "取得あり",
         "count": 1,
         "attempted": "2026-12-12",
         "detail": "富山県博物館協会"
       },
-      "v3-047": {
-        "status": "取得あり",
-        "count": 1,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "ehon": {
-        "status": "取得あり",
-        "count": 2,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-054": {
-        "status": "取得あり",
-        "count": 1,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-030": {
-        "status": "情報未確認",
-        "count": 0,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "toyamaart": {
-        "status": "取得あり",
-        "count": 6,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
-      "v3-032": {
-        "status": "情報未確認",
-        "count": 0,
-        "attempted": "2026-12-12",
-        "detail": "富山県博物館協会"
-      },
       "21": {
         "status": "取得あり",
-        "count": 14,
+        "count": 18,
         "attempted": "2026-12-12",
-        "detail": "まなびの広場・個別情報・まなびの広場・施設一覧・公式ページ"
+        "detail": "まなびの広場・個別情報・まなびの広場・施設一覧・公式ページ・金沢21世紀美術館・トークイベント"
       },
       "ishibi": {
         "status": "取得あり",
-        "count": 7,
+        "count": 9,
         "attempted": "2026-12-12",
-        "detail": "石川県立美術館・展覧会"
+        "detail": "石川県立美術館・展覧会・石川県立美術館・講座イベント"
       },
       "rek": {
         "status": "取得あり",
@@ -3523,10 +3980,10 @@
         "detail": "対応形式で日付付き情報なし"
       },
       "v3-008": {
-        "status": "情報未確認",
-        "count": 0,
+        "status": "取得あり",
+        "count": 3,
         "attempted": "2026-12-12",
-        "detail": "対応形式で日付付き情報なし"
+        "detail": "西田哲学館・企画展と講座"
       },
       "v3-009": {
         "status": "情報未確認",
@@ -3541,10 +3998,10 @@
         "detail": "対応形式で日付付き情報なし"
       },
       "v3-011": {
-        "status": "情報未確認",
-        "count": 0,
+        "status": "取得あり",
+        "count": 1,
         "attempted": "2026-12-12",
-        "detail": "対応形式で日付付き情報なし"
+        "detail": "公式イベント詳細（追加探索）"
       },
       "v3-012": {
         "status": "情報未確認",
@@ -3571,10 +4028,10 @@
         "detail": "対応形式で日付付き情報なし"
       },
       "v3-016": {
-        "status": "情報未確認",
+        "status": "取得エラー",
         "count": 0,
         "attempted": "2026-12-12",
-        "detail": "対応形式で日付付き情報なし"
+        "detail": "代替情報なし / HTTPSConnectionPool(host='www.kutaniyaki.or.jp', port=443): Read timed out. (read timeout=12)"
       },
       "v3-017": {
         "status": "情報未確認",
@@ -3595,10 +4052,10 @@
         "detail": "対応形式で日付付き情報なし"
       },
       "v3-020": {
-        "status": "情報未確認",
-        "count": 0,
+        "status": "取得あり",
+        "count": 5,
         "attempted": "2026-12-12",
-        "detail": "対応形式で日付付き情報なし"
+        "detail": "加賀市美術館・展覧会一覧"
       },
       "v3-021": {
         "status": "情報未確認",
@@ -3613,16 +4070,16 @@
         "detail": "対応形式で日付付き情報なし"
       },
       "v3-023": {
-        "status": "情報未確認",
-        "count": 0,
+        "status": "取得あり",
+        "count": 6,
         "attempted": "2026-12-12",
-        "detail": "対応形式で日付付き情報なし"
+        "detail": "七尾美術館・年間展覧会と関連催事"
       },
       "v3-024": {
-        "status": "情報未確認",
-        "count": 0,
+        "status": "取得あり",
+        "count": 1,
         "attempted": "2026-12-12",
-        "detail": "対応形式で日付付き情報なし"
+        "detail": "公式イベント詳細"
       },
       "v3-025": {
         "status": "情報未確認",
@@ -3631,10 +4088,10 @@
         "detail": "対応形式で日付付き情報なし"
       },
       "v3-026": {
-        "status": "情報未確認",
-        "count": 0,
+        "status": "取得あり",
+        "count": 2,
         "attempted": "2026-12-12",
-        "detail": "対応形式で日付付き情報なし"
+        "detail": "輪島漆芸美術館・展覧会"
       },
       "v3-064": {
         "status": "情報未確認",
@@ -3673,10 +4130,10 @@
         "detail": "代替情報なし / HTTPSConnectionPool(host='www.katsuyamajyou.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1,"
       },
       "v3-070": {
-        "status": "情報未確認",
-        "count": 0,
+        "status": "取得あり",
+        "count": 2,
         "attempted": "2026-12-12",
-        "detail": "対応形式で日付付き情報なし"
+        "detail": "恐竜博物館・学びの講座"
       },
       "v3-071": {
         "status": "情報未確認",
@@ -3739,10 +4196,18 @@
         "detail": "対応形式で日付付き情報なし"
       }
     },
-    "method": "weekly-github-actions-v3.0",
+    "method": "weekly-github-actions-v3.2",
     "sourceErrors": {}
   },
   "closures": [
+    {
+      "facilityId": "v3-023",
+      "start": "2026-12-28",
+      "end": "2027-01-04",
+      "title": "年末年始休館",
+      "url": "https://nanao-art-museum.jp/adcotoevli",
+      "checked": "2026-12-12"
+    },
     {
       "facilityId": "ishibi",
       "start": "2027-01-29",
@@ -3792,5 +4257,6 @@
       "checked": "2026-12-12"
     }
   ],
-  "v3SeedApplied": true
+  "v3SeedApplied": true,
+  "v32SeedApplied": true
 }
